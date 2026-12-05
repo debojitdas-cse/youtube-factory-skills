@@ -1,1 +1,52 @@
-LS0tCm5hbWU6IHl0LXNob3J0cwpkZXNjcmlwdGlvbjogV3JpdGUgdmVydGljYWwgU2hvcnRzL1JlZWxzIHNjcmlwdHMgKHVuZGVyIDYwIHNlY29uZHMpIGVuZ2luZWVyZWQgZm9yIGxvb3AgYW5kIGNvbXBsZXRpb24uIFVzZSB3aGVuIHRoZSB1c2VyIGFza3MgZm9yIGEgc2hvcnQtZm9ybSBzY3JpcHQsIGEgU2hvcnRzIGlkZWEsIG9yIHdhbnRzIGEgbG9uZyB2aWRlbyBtb21lbnQgYWRhcHRlZCB0byBzaG9ydCBmb3JtLgotLS0KCiMgL3l0LXNob3J0cyDigJQgU2hvcnQtRm9ybSBTY3JpcHRzCgpBIFNob3J0IGlzIG9uZSBpZGVhLCBkZWxpdmVyZWQgYmVmb3JlIHRoZSB2aWV3ZXIgY2FuIGxlYXZlLiBUYXJnZXQKMzUtNTUgc2Vjb25kcyAoOTAtMTQwIHNwb2tlbiB3b3JkcykuCgojIyBTdHJ1Y3R1cmUgKHRoZSA0LWJlYXQgc2hvcnQpCgoxLiAqKkZyYW1lIDEgPSB0aGUgaG9vayAoMC0ycykuKiogU3RhcnQgbWlkLWFjdGlvbiBvciBtaWQtY2xhaW0uIFRoZSBmaXJzdAogICBzZW50ZW5jZSBpcyB0aGUgYm9sZGVzdCB0cnVlIHN0YXRlbWVudCBpbiB0aGUgcGllY2U6IGEgcmVzdWx0LCBhCiAgIG1pc3Rha2UsIGEgbnVtYmVyLCBhIHF1ZXN0aW9uLiBObyBpbnRybywgbm8gImhleSBndXlzIiwgbm8gY29udGV4dCB5ZXQuCjIuICoqRXNjYWxhdGlvbiAoMi0yNXMpLioqIEVhY2ggc2VudGVuY2UgcmFpc2VzIHRoZSBzdGFrZXMgb3IgYWRkcyBhIG5ldwogICBmYWN0LiBSdWxlOiBldmVyeSBzZW50ZW5jZSBtdXN0IGVhcm4gdGhlIG5leHQgb25lLiBJZiBhIHNlbnRlbmNlIGNhbiBiZQogICBkZWxldGVkIHdpdGhvdXQgbG9zcywgZGVsZXRlIGl0LgozLiAqKlRoZSB0dXJuICgyNS00NXMpLioqIFRoZSB0d2lzdCwgdGhlIHByb29mLCB0aGUgcmV2ZWFsLCB0aGUgcHVuY2hsaW5lIOKAlAogICB0aGUgbW9tZW50IHRoZSBob29rIHByb21pc2VkLgo0LiAqKlRoZSBsb29wIChsYXN0IDItM3MpLioqIEVuZCBvbiBhIGxpbmUgdGhhdCBjb25uZWN0cyBiYWNrIHRvIHRoZSBmaXJzdAogICBsaW5lLCBzbyBhIHJld2F0Y2ggZmVlbHMgc2VhbWxlc3MuIEEgY2xlYW4gbG9vcCBiZWF0cyBhIGNhbGwgdG8gYWN0aW9uOwogICBpZiB5b3UgbXVzdCBhZGQgb25lLCBtYWtlIGl0IG9uZSB3b3JkIG9mIHZhbHVlICgiUGFydCAyIGhhcyB0aGUgbGlzdCIpLgoKIyMgRm9ybWF0cyB0aGF0IHdvcmsgKHBpY2sgb25lIHBlciBzY3JpcHQpCgotICoqT25lIGZhY3QsIGRlZXAqKjogc2luZ2xlIHN1cnByaXNpbmcgZmFjdCArIHdoeSBpdCdzIHRydWUKLSAqKk1pc3Rha2Ug4oaSIGZpeCoqOiB0aGUgd3Jvbmcgd2F5IChmYXN0KSwgdGhlIHJpZ2h0IHdheSAocHJvb2YpCi0gKipDb3VudGRvd24qKjogMyBpdGVtcywgZmFzdGVzdCBsYXN0LCBiZXN0IHNhdmVkIGZvciB0aGUgZW5kCi0gKipNeXRoIHZzIHJlYWxpdHkqKjogYmVsaWVmIHN0YXRlZCwgYmVsaWVmIGJyb2tlbiwgZXZpZGVuY2Ugc2hvd24KLSAqKkJlZm9yZS9hZnRlcioqOiBzdGF0ZSBBLCB0aGUgY2hhbmdlLCBzdGF0ZSBCCi0gKipQT1Yvc3RvcnkgYmVhdCoqOiBvbmUgdGlueSBzdG9yeSB3aXRoIGEgdHVybiBhdCB0aGUgZW5kCgojIyBDcmFmdCBydWxlcwoKLSBXcml0ZSB0aGUgb24tc2NyZWVuIHRleHQgc2VwYXJhdGVseSBmcm9tIHRoZSBzcG9rZW4gbGluZTsgdGhleSBzaG91bGQKICBjb21wbGVtZW50LCBub3QgZHVwbGljYXRlIChzYW1lIHJ1bGUgYXMgdGh1bWJuYWlscyDigJQgc2VlIC95dC1wYWNrYWdlKS4KLSBDYXB0aW9ucyBhcmUgbWFuZGF0b3J5IGluIHRoZSBwbGFuOiBub3RlIHdoZXJlIHRleHQgb3ZlcmxheXMgbGFuZC4KLSBPbmUgc2hvcnQgPSBvbmUgaWRlYS4gVHdvIGlkZWFzID0gdHdvIHNob3J0cyAoYW5kIGEgc2VyaWVzIOKAlCBub3RlIHRoZQogIHNlcmllcyBwb3RlbnRpYWwgaW4gdGhlIG91dHB1dCkuCi0gRXZlcnkgY2xhaW0gbXVzdCBiZSBmaWxtYWJsZSBvciBzaG93YWJsZSBpbiB1bmRlciBhIG1pbnV0ZS4gSWYgdGhlIHByb29mCiAgbmVlZHMgMyBtaW51dGVzLCBpdCdzIGEgbG9uZy1mb3JtIHZpZGVvIHdlYXJpbmcgYSBjb3N0dW1lLgoKIyMgT3V0cHV0IGZvcm1hdAoKYGBgClNIT1JUOiA8d29ya2luZyB0aXRsZT4KRk9STUFUOiA8b25lIG9mIHRoZSBzaXg+ICB8ICB+WFhzICh+WVlZIHdvcmRzKQpPTiBDQU1FUkEgLyBWTzogbGluZSBieSBsaW5lLCB3aXRoIFtPTiBTQ1JFRU46IC4uLl0gbm90ZXMKTE9PUCBMSU5FOiBob3cgdGhlIGVuZGluZyBjb25uZWN0cyB0byB0aGUgb3BlbmluZwpTRVJJRVMgUE9URU5USUFMOiAuLi4KYGBgCg==
+---
+name: yt-shorts
+description: Write vertical Shorts/Reels scripts (under 60 seconds) engineered for loop and completion. Use when the user asks for a short-form script, a Shorts idea, or wants a long video moment adapted to short form.
+---
+
+# /yt-shorts — Short-Form Scripts
+
+A Short is one idea, delivered before the viewer can leave. Target
+35-55 seconds (90-140 spoken words).
+
+## Structure (the 4-beat short)
+
+1. **Frame 1 = the hook (0-2s).** Start mid-action or mid-claim. The first
+   sentence is the boldest true statement in the piece: a result, a
+   mistake, a number, a question. No intro, no "hey guys", no context yet.
+2. **Escalation (2-25s).** Each sentence raises the stakes or adds a new
+   fact. Rule: every sentence must earn the next one. If a sentence can be
+   deleted without loss, delete it.
+3. **The turn (25-45s).** The twist, the proof, the reveal, the punchline —
+   the moment the hook promised.
+4. **The loop (last 2-3s).** End on a line that connects back to the first
+   line, so a rewatch feels seamless. A clean loop beats a call to action;
+   if you must add one, make it one word of value ("Part 2 has the list").
+
+## Formats that work (pick one per script)
+
+- **One fact, deep**: single surprising fact + why it's true
+- **Mistake → fix**: the wrong way (fast), the right way (proof)
+- **Countdown**: 3 items, fastest last, best saved for the end
+- **Myth vs reality**: belief stated, belief broken, evidence shown
+- **Before/after**: state A, the change, state B
+- **POV/story beat**: one tiny story with a turn at the end
+
+## Craft rules
+
+- Write the on-screen text separately from the spoken line; they should
+  complement, not duplicate (same rule as thumbnails — see /yt-package).
+- Captions are mandatory in the plan: note where text overlays land.
+- One short = one idea. Two ideas = two shorts (and a series — note the
+  series potential in the output).
+- Every claim must be filmable or showable in under a minute. If the proof
+  needs 3 minutes, it's a long-form video wearing a costume.
+
+## Output format
+
+```
+SHORT: <working title>
+FORMAT: <one of the six>  |  ~XXs (~YYY words)
+ON CAMERA / VO: line by line, with [ON SCREEN: ...] notes
+LOOP LINE: how the ending connects to the opening
+SERIES POTENTIAL: ...
+```
