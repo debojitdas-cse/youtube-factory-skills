@@ -1,1 +1,120 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJvdXRsaWVyX2ZpbmRlci5weSDigJQgZmluZCB0aGUgdmlkZW9zIHRoYXQgYmVhdCB5b3VyIGNoYW5uZWwncyBvd24gYXZlcmFnZS4KCk91dGxpZXIgcmVzZWFyY2ggaXMgdGhlIGhpZ2hlc3QtbGV2ZXJhZ2UgdG9waWMgdG9vbCBhIGNyZWF0b3IgaGFzOiBhIHZpZGVvCnRoYXQgZG9lcyA1LTEweCB5b3VyIGNoYW5uZWwncyB0eXBpY2FsIHZpZXdzIGlzIGEgcHJvdmVuIGRlbWFuZCBzaWduYWwuClRoaXMgdG9vbCByZWFkcyBhIENTViBleHBvcnQgb2YgYSBjaGFubmVsJ3MgdmlkZW9zIGFuZCByYW5rcyB0aGUgb3V0bGllcnMKYWdhaW5zdCB0aGUgY2hhbm5lbCBNRURJQU4gKHJvYnVzdCB0byB0aGUgb3V0bGllcnMgdGhlbXNlbHZlcyksIHRoZW4gbm90ZXMKdGhlIHZpc2libGUgZmFjdG9ycyBlYWNoIG91dGxpZXIgaGFzIOKAlCBudW1iZXJzIGluIHRoZSB0aXRsZSwgcXVlc3Rpb24gZm9ybSwKc2hvcnQtZm9ybSBkdXJhdGlvbiwgbmVnYXRpb24sIGFuZCBtb3JlIOKAlCBzbyB5b3UgY2FuIHN0dWR5IHBhdHRlcm5zIGluc3RlYWQKb2YgZ3Vlc3NpbmcuCgpDU1YgY29sdW1ucyAoaGVhZGVyIHJvdyByZXF1aXJlZCk6CiAgICB0aXRsZSAgICAgICAgKHJlcXVpcmVkKQogICAgdmlld3MgICAgICAgIChyZXF1aXJlZCwgcGxhaW4gbnVtYmVyIOKAlCBjb21tYXMgb2spCiAgICBkdXJhdGlvbl9zICAgKG9wdGlvbmFsLCBzZWNvbmRzKQogICAgcHVibGlzaGVkICAgIChvcHRpb25hbCwgYW55IHRleHQ7IHNob3duIGlmIHByZXNlbnQpCgpVc2FnZToKICAgIHB5dGhvbjMgb3V0bGllcl9maW5kZXIucHkgdmlkZW9zLmNzdgogICAgcHl0aG9uMyBvdXRsaWVyX2ZpbmRlci5weSB2aWRlb3MuY3N2IC0tbXVsdGlwbGllciA1IC0tdG9wIDEwCiIiIgoKZnJvbSBfX2Z1dHVyZV9fIGltcG9ydCBhbm5vdGF0aW9ucwoKaW1wb3J0IGFyZ3BhcnNlCmltcG9ydCBjc3YKaW1wb3J0IHJlCmltcG9ydCBzdGF0aXN0aWNzCmltcG9ydCBzeXMKCgpkZWYgbG9hZF92aWRlb3MocGF0aDogc3RyKSAtPiBsaXN0W2RpY3RdOgogICAgdmlkZW9zID0gW10KICAgIHdpdGggb3BlbihwYXRoLCBuZXdsaW5lPSIiLCBlbmNvZGluZz0idXRmLTgiKSBhcyBmaDoKICAgICAgICBmb3Igcm93IGluIGNzdi5EaWN0UmVhZGVyKGZoKToKICAgICAgICAgICAgdHJ5OgogICAgICAgICAgICAgICAgdmlld3MgPSBpbnQoc3RyKHJvdy5nZXQoInZpZXdzIiwgIiIpKS5yZXBsYWNlKCIsIiwgIiIpLnN0cmlwKCkpCiAgICAgICAgICAgIGV4Y2VwdCBWYWx1ZUVycm9yOgogICAgICAgICAgICAgICAgY29udGludWUKICAgICAgICAgICAgdGl0bGUgPSAocm93LmdldCgidGl0bGUiKSBvciAiIikuc3RyaXAoKQogICAgICAgICAgICBpZiBub3QgdGl0bGU6CiAgICAgICAgICAgICAgICBjb250aW51ZQogICAgICAgICAgICBkdXIgPSByb3cuZ2V0KCJkdXJhdGlvbl9zIikgb3IgIiIKICAgICAgICAgICAgdHJ5OgogICAgICAgICAgICAgICAgZHVyID0gZmxvYXQoZHVyKSBpZiBzdHIoZHVyKS5zdHJpcCgpIGVsc2UgTm9uZQogICAgICAgICAgICBleGNlcHQgVmFsdWVFcnJvcjoKICAgICAgICAgICAgICAgIGR1ciA9IE5vbmUKICAgICAgICAgICAgdmlkZW9zLmFwcGVuZCh7InRpdGxlIjogdGl0bGUsICJ2aWV3cyI6IHZpZXdzLCAiZHVyYXRpb25fcyI6IGR1ciwKICAgICAgICAgICAgICAgICAgICAgICAgICAgInB1Ymxpc2hlZCI6IChyb3cuZ2V0KCJwdWJsaXNoZWQiKSBvciAiIikuc3RyaXAoKX0pCiAgICByZXR1cm4gdmlkZW9zCgoKZGVmIHZpc2libGVfZmFjdG9ycyh2OiBkaWN0KSAtPiBsaXN0W3N0cl06CiAgICB0ID0gdlsidGl0bGUiXQogICAgbG93ID0gdC5sb3dlcigpCiAgICBmYWN0b3JzID0gW10KICAgIGlmIHJlLnNlYXJjaChyIlxkIiwgdCk6CiAgICAgICAgZmFjdG9ycy5hcHBlbmQoIm51bWJlciBpbiB0aXRsZSIpCiAgICBpZiB0LnJzdHJpcCgpLmVuZHN3aXRoKCI/Iik6CiAgICAgICAgZmFjdG9ycy5hcHBlbmQoInF1ZXN0aW9uIHRpdGxlIikKICAgIGlmIHJlLnNlYXJjaChyIlxiKGRvbid0fG5ldmVyfHN0b3B8bWlzdGFrZXx3cm9uZ3xmYWlsfHRydXRofHNlY3JldHxub2JvZHl8bm8gb25lKVxiIiwgbG93KToKICAgICAgICBmYWN0b3JzLmFwcGVuZCgibmVnYXRpb24vY3VyaW9zaXR5IHdvcmQiKQogICAgaWYgcmUuc2VhcmNoKHIiXGIoaG93fHdoeSlcYiIsIGxvdyk6CiAgICAgICAgZmFjdG9ycy5hcHBlbmQoImhvdy93aHkgZnJhbWluZyIpCiAgICBpZiB2WyJkdXJhdGlvbl9zIl0gaXMgbm90IE5vbmU6CiAgICAgICAgaWYgdlsiZHVyYXRpb25fcyJdIDw9IDYwOgogICAgICAgICAgICBmYWN0b3JzLmFwcGVuZCgic2hvcnQtZm9ybSAoPD02MHMpIikKICAgICAgICBlbGlmIHZbImR1cmF0aW9uX3MiXSA+PSAxMjAwOgogICAgICAgICAgICBmYWN0b3JzLmFwcGVuZCgibG9uZy1mb3JtICgyMG1pbispIikKICAgIGNhcHMgPSBbdyBmb3IgdyBpbiB0LnNwbGl0KCkgaWYgbGVuKHcpID4gMiBhbmQgdy5pc3VwcGVyKCldCiAgICBpZiBjYXBzOgogICAgICAgIGZhY3RvcnMuYXBwZW5kKGYic2hvdXRlZCB3b3JkKHMpOiB7JyAnLmpvaW4oY2Fwc1s6Ml0pfSIpCiAgICBpZiBsZW4odCkgPD0gNDA6CiAgICAgICAgZmFjdG9ycy5hcHBlbmQoInNob3J0IHRpdGxlICg8PTQwIGNoYXJzKSIpCiAgICByZXR1cm4gZmFjdG9ycwoKCmRlZiBmaW5kX291dGxpZXJzKHZpZGVvczogbGlzdFtkaWN0XSwgbXVsdGlwbGllcjogZmxvYXQgPSAzLjApIC0+IHR1cGxlW2Zsb2F0LCBsaXN0W2RpY3RdXToKICAgIGlmIG5vdCB2aWRlb3M6CiAgICAgICAgcmV0dXJuIDAuMCwgW10KICAgIG1lZGlhbiA9IHN0YXRpc3RpY3MubWVkaWFuKHZbInZpZXdzIl0gZm9yIHYgaW4gdmlkZW9zKQogICAgb3V0ID0gW10KICAgIGZvciB2IGluIHZpZGVvczoKICAgICAgICBtdWx0ID0gKHZbInZpZXdzIl0gLyBtZWRpYW4pIGlmIG1lZGlhbiBlbHNlIDAuMAogICAgICAgIGlmIG11bHQgPj0gbXVsdGlwbGllcjoKICAgICAgICAgICAgb3V0LmFwcGVuZCh7Kip2LCAibXVsdGlwbGllciI6IG11bHQsICJmYWN0b3JzIjogdmlzaWJsZV9mYWN0b3JzKHYpfSkKICAgIG91dC5zb3J0KGtleT1sYW1iZGEgdjogdlsidmlld3MiXSwgcmV2ZXJzZT1UcnVlKQogICAgcmV0dXJuIG1lZGlhbiwgb3V0CgoKZGVmIG1haW4oYXJndjogbGlzdFtzdHJdIHwgTm9uZSA9IE5vbmUpIC0+IGludDoKICAgIGFwID0gYXJncGFyc2UuQXJndW1lbnRQYXJzZXIoZGVzY3JpcHRpb249IlJhbmsgYSBjaGFubmVsJ3Mgb3V0bGllciB2aWRlb3MgYWdhaW5zdCBpdHMgbWVkaWFuIHZpZXdzLiIpCiAgICBhcC5hZGRfYXJndW1lbnQoImNzdmZpbGUiLCBoZWxwPSJDU1Ygd2l0aCB0aXRsZSx2aWV3c1ssZHVyYXRpb25fcyxwdWJsaXNoZWRdIGNvbHVtbnMiKQogICAgYXAuYWRkX2FyZ3VtZW50KCItLW11bHRpcGxpZXIiLCB0eXBlPWZsb2F0LCBkZWZhdWx0PTMuMCwKICAgICAgICAgICAgICAgICAgICBoZWxwPSJtaW5pbXVtIHZpZXdzL21lZGlhbiByYXRpbyBjb3VudGVkIGFzIGFuIG91dGxpZXIgKGRlZmF1bHQgMy4wKSIpCiAgICBhcC5hZGRfYXJndW1lbnQoIi0tdG9wIiwgdHlwZT1pbnQsIGRlZmF1bHQ9MjAsIGhlbHA9Im1heCBvdXRsaWVycyB0byBwcmludCAoZGVmYXVsdCAyMCkiKQogICAgYXJncyA9IGFwLnBhcnNlX2FyZ3MoYXJndikKCiAgICB2aWRlb3MgPSBsb2FkX3ZpZGVvcyhhcmdzLmNzdmZpbGUpCiAgICBpZiBsZW4odmlkZW9zKSA8IDM6CiAgICAgICAgcHJpbnQoIkVSUk9SOiBuZWVkIGF0IGxlYXN0IDMgdmlkZW9zIHdpdGggbnVtZXJpYyB2aWV3cyB0byBjb21wdXRlIGEgbWVkaWFuLiIsIGZpbGU9c3lzLnN0ZGVycikKICAgICAgICByZXR1cm4gMgogICAgbWVkaWFuLCBvdXRsaWVycyA9IGZpbmRfb3V0bGllcnModmlkZW9zLCBhcmdzLm11bHRpcGxpZXIpCgogICAgcHJpbnQoZiJDaGFubmVsIHNpemU6IHtsZW4odmlkZW9zKX0gdmlkZW9zICAgTWVkaWFuIHZpZXdzOiB7aW50KG1lZGlhbik6LH0gICAiCiAgICAgICAgICBmIk1lYW4gdmlld3M6IHtpbnQoc3RhdGlzdGljcy5tZWFuKHZbJ3ZpZXdzJ10gZm9yIHYgaW4gdmlkZW9zKSk6LH0iKQogICAgcHJpbnQoZiJPdXRsaWVycyAoPj0ge2FyZ3MubXVsdGlwbGllcjpnfXggbWVkaWFuKToge2xlbihvdXRsaWVycyl9XG4iKQogICAgaWYgbm90IG91dGxpZXJzOgogICAgICAgIHByaW50KCJObyBvdXRsaWVycyBhdCB0aGlzIG11bHRpcGxpZXIg4oCUIHRyeSBhIGxvd2VyIC0tbXVsdGlwbGllci4iKQogICAgICAgIHJldHVybiAwCiAgICBmb3IgaSwgdiBpbiBlbnVtZXJhdGUob3V0bGllcnNbOmFyZ3MudG9wXSwgMSk6CiAgICAgICAgcHJpbnQoZiIje2l9ICB7dlsnbXVsdGlwbGllciddOi4xZn14IG1lZGlhbiAge3ZbJ3ZpZXdzJ106LH0gdmlld3MiKQogICAgICAgIHByaW50KGYiICAgIHt2Wyd0aXRsZSddfSIpCiAgICAgICAgaWYgdlsiZmFjdG9ycyJdOgogICAgICAgICAgICBwcmludChmIiAgICBmYWN0b3JzOiB7JywgJy5qb2luKHZbJ2ZhY3RvcnMnXSl9IikKICAgIHJldHVybiAwCgoKaWYgX19uYW1lX18gPT0gIl9fbWFpbl9fIjoKICAgIHJhaXNlIFN5c3RlbUV4aXQobWFpbigpKQo=
+#!/usr/bin/env python3
+"""outlier_finder.py — find the videos that beat your channel's own average.
+
+Outlier research is the highest-leverage topic tool a creator has: a video
+that does 5-10x your channel's typical views is a proven demand signal.
+This tool reads a CSV export of a channel's videos and ranks the outliers
+against the channel MEDIAN (robust to the outliers themselves), then notes
+the visible factors each outlier has — numbers in the title, question form,
+short-form duration, negation, and more — so you can study patterns instead
+of guessing.
+
+CSV columns (header row required):
+    title        (required)
+    views        (required, plain number — commas ok)
+    duration_s   (optional, seconds)
+    published    (optional, any text; shown if present)
+
+Usage:
+    python3 outlier_finder.py videos.csv
+    python3 outlier_finder.py videos.csv --multiplier 5 --top 10
+"""
+
+from __future__ import annotations
+
+import argparse
+import csv
+import re
+import statistics
+import sys
+
+
+def load_videos(path: str) -> list[dict]:
+    videos = []
+    with open(path, newline="", encoding="utf-8") as fh:
+        for row in csv.DictReader(fh):
+            try:
+                views = int(str(row.get("views", "")).replace(",", "").strip())
+            except ValueError:
+                continue
+            title = (row.get("title") or "").strip()
+            if not title:
+                continue
+            dur = row.get("duration_s") or ""
+            try:
+                dur = float(dur) if str(dur).strip() else None
+            except ValueError:
+                dur = None
+            videos.append({"title": title, "views": views, "duration_s": dur,
+                           "published": (row.get("published") or "").strip()})
+    return videos
+
+
+def visible_factors(v: dict) -> list[str]:
+    t = v["title"]
+    low = t.lower()
+    factors = []
+    if re.search(r"\d", t):
+        factors.append("number in title")
+    if t.rstrip().endswith("?"):
+        factors.append("question title")
+    if re.search(r"\b(don't|never|stop|mistake|wrong|fail|truth|secret|nobody|no one)\b", low):
+        factors.append("negation/curiosity word")
+    if re.search(r"\b(how|why)\b", low):
+        factors.append("how/why framing")
+    if v["duration_s"] is not None:
+        if v["duration_s"] <= 60:
+            factors.append("short-form (<=60s)")
+        elif v["duration_s"] >= 1200:
+            factors.append("long-form (20min+)")
+    caps = [w for w in t.split() if len(w) > 2 and w.isupper()]
+    if caps:
+        factors.append(f"shouted word(s): {' '.join(caps[:2])}")
+    if len(t) <= 40:
+        factors.append("short title (<=40 chars)")
+    return factors
+
+
+def find_outliers(videos: list[dict], multiplier: float = 3.0) -> tuple[float, list[dict]]:
+    if not videos:
+        return 0.0, []
+    median = statistics.median(v["views"] for v in videos)
+    out = []
+    for v in videos:
+        mult = (v["views"] / median) if median else 0.0
+        if mult >= multiplier:
+            out.append({**v, "multiplier": mult, "factors": visible_factors(v)})
+    out.sort(key=lambda v: v["views"], reverse=True)
+    return median, out
+
+
+def main(argv: list[str] | None = None) -> int:
+    ap = argparse.ArgumentParser(description="Rank a channel's outlier videos against its median views.")
+    ap.add_argument("csvfile", help="CSV with title,views[,duration_s,published] columns")
+    ap.add_argument("--multiplier", type=float, default=3.0,
+                    help="minimum views/median ratio counted as an outlier (default 3.0)")
+    ap.add_argument("--top", type=int, default=20, help="max outliers to print (default 20)")
+    args = ap.parse_args(argv)
+
+    videos = load_videos(args.csvfile)
+    if len(videos) < 3:
+        print("ERROR: need at least 3 videos with numeric views to compute a median.", file=sys.stderr)
+        return 2
+    median, outliers = find_outliers(videos, args.multiplier)
+
+    print(f"Channel size: {len(videos)} videos   Median views: {int(median):,}   "
+          f"Mean views: {int(statistics.mean(v['views'] for v in videos)):,}")
+    print(f"Outliers (>= {args.multiplier:g}x median): {len(outliers)}\n")
+    if not outliers:
+        print("No outliers at this multiplier — try a lower --multiplier.")
+        return 0
+    for i, v in enumerate(outliers[:args.top], 1):
+        print(f"#{i}  {v['multiplier']:.1f}x median  {v['views']:,} views")
+        print(f"    {v['title']}")
+        if v["factors"]:
+            print(f"    factors: {', '.join(v['factors'])}")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
