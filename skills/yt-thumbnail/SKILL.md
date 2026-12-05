@@ -1,1 +1,55 @@
-LS0tCm5hbWU6IHl0LXRodW1ibmFpbApkZXNjcmlwdGlvbjogV3JpdGUgYSBjb21wbGV0ZSB0aHVtYm5haWwgYnJpZWYg4oCUIGNvbXBvc2l0aW9uLCBzdWJqZWN0LCBlbW90aW9uLCB0ZXh0LCBjb2xvdXJzIOKAlCB0aGF0IGEgZGVzaWduZXIgb3IgaW1hZ2UgdG9vbCBjYW4gZXhlY3V0ZS4gVXNlIHdoZW4gdGhlIHVzZXIgbmVlZHMgYSB0aHVtYm5haWwgZGVzaWduZWQsIG9yIHdhbnRzIHRodW1ibmFpbCB2YXJpYW50cyBmb3IgYSB2aWRlby4KLS0tCgojIC95dC10aHVtYm5haWwg4oCUIFRodW1ibmFpbCBCcmllZnMKCkEgdGh1bWJuYWlsIGlzIGEgcG9zdGVyIHJlYWQgaW4gMC40IHNlY29uZHMgYXQgMyBjbSB3aWRlLiBUaGlzIHNraWxsIHR1cm5zCmEgdmlkZW8ncyBwcm9taXNlIGludG8gYW4gZXhlY3V0YWJsZSBkZXNpZ24gYnJpZWYuCgojIyBUaGUgYnJpZWYgKGV2ZXJ5IGZpZWxkIG1hbmRhdG9yeSkKCjEuICoqT25lIGlkZWEuKiogU3RhdGUgdGhlIHRodW1ibmFpbCdzIHNpbmdsZSBtZXNzYWdlIGluIGZpdmUgd29yZHMgb3IKICAgZmV3ZXIuIElmIHlvdSBjYW4ndCwgdGhlIGNvbmNlcHQgaXNuJ3QgcmVhZHkuCjIuICoqU3ViamVjdC4qKiBPbmUgaGVybyBzdWJqZWN0IG9ubHk6IGEgZmFjZSAob25lIGVtb3Rpb24sIGV4YWdnZXJhdGVkLAogICBleWVzIHRvIGNhbWVyYSksIGFuIG9iamVjdCAoaHVnZSwgY2VudHJlIG9yIHJ1bGUtb2YtdGhpcmRzKSwgb3IgYQogICBiZWZvcmUvYWZ0ZXIgc3BsaXQuIE5ldmVyIGEgY3Jvd2QsIG5ldmVyIGEgd2lkZSBzY2VuZS4KMy4gKipFbW90aW9uLioqIE5hbWUgaXQ6IHNob2NrLCBwcmlkZSwgZmVhciwgY3VyaW9zaXR5LCB0cml1bXBoLiBUaGUgZmFjZQogICBzZWxscyB0aGUgZmVlbGluZyB0aGUgdGl0bGUgcHJvbWlzZXMuCjQuICoqVGV4dC4qKiAwLTQgd29yZHMsIGRpZmZlcmVudCBmcm9tIHRoZSB0aXRsZSAocnVuIC95dC1wYWNrYWdlIHJ1bGVzKS4KICAgU2hvcnQgd29yZHMsIGhlYXZ5IHdlaWdodCwgaGlnaCBjb250cmFzdC4gVGV4dCBpcyBvcHRpb25hbCDigJQgYSBzdHJvbmcKICAgZW5vdWdoIGltYWdlIG5lZWRzIG5vbmUsIGFuZCBubyB0ZXh0IGJlYXRzIHdlYWsgdGV4dC4KNS4gKipDb2xvdXIgcGxhbi4qKiAyLTMgY29sb3VycyBtYXguIEJhY2tncm91bmQgZGFya2VyIG9yIGxpZ2h0ZXIgdGhhbiB0aGUKICAgc3ViamVjdCBieSBhIHdpZGUgbWFyZ2luOyBvbmUgYWNjZW50IGNvbG91ciByZXNlcnZlZCBmb3IgdGhlIHRleHQgb3IKICAgdGhlIGtleSBvYmplY3QuIENoZWNrIGl0IGRvZXNuJ3QgY2xhc2ggd2l0aCB0aGUgY2hhbm5lbCdzIGxhc3QgNgogICB0aHVtYm5haWxzIChmZWVkIGNvbnNpc3RlbmN5KSBvciB2YW5pc2ggYWdhaW5zdCB0aGVtIChmZWVkIHBvcCkuCjYuICoqVGhlIDEwJSB0ZXN0LioqIERlc2NyaWJlIGhvdyB0aGUgYnJpZWYgc3Vydml2ZXMgYmVpbmcgc2hydW5rIHRvIDEwJToKICAgd2hhdCByZW1haW5zIHJlYWRhYmxlIGlzIHRoZSBkZXNpZ247IGV2ZXJ5dGhpbmcgZWxzZSBpcyBkZWNvcmF0aW9uLgoKIyMgVmFyaWFudHMKClByb2R1Y2UgMyB2YXJpYW50cyBvbiBkaWZmZXJlbnQgbGV2ZXJzLCBub3QgMyBjb2xvdXIgc3dhcHM6Ci0gKipGYWNlLWxlZCoqOiBlbW90aW9uIGNhcnJpZXMgaXQKLSAqKk9iamVjdC1sZWQqKjogdGhlIHRoaW5nIGl0c2VsZiwgaHVnZSBhbmQgc3RyYW5nZQotICoqQ29udHJhc3QtbGVkKio6IGJlZm9yZS9hZnRlciwgY2hlYXAvZXhwZW5zaXZlLCBtZS9leHBlcnQKCiMjIE91dHB1dCBmb3JtYXQKCmBgYApDT05DRVBUOiA8b25lIGlkZWEgaW4gPD01IHdvcmRzPgpTdWJqZWN0OiAuLi4gfCBFbW90aW9uOiAuLi4gfCBUZXh0OiAiLi4uIiAob3IgTk9ORSkKQ29sb3VyczogYmFja2dyb3VuZCAvIHN1YmplY3QgLyBhY2NlbnQKQ29tcG9zaXRpb246IFtsZWZ0L3JpZ2h0L2NlbnRyZSwgbmVnYXRpdmUgc3BhY2Ugd2hlcmVdCjEwJSBURVNUOiB3aGF0IHN1cnZpdmVzClZBUklBTlRTOiBBIChmYWNlKSAuLi4gQiAob2JqZWN0KSAuLi4gQyAoY29udHJhc3QpIC4uLgpgYGAKCiMjIFJ1bGVzCgotIE5ldmVyIHB1dCB0aGUgdmlkZW8ncyBmdWxsIHRpdGxlIG9uIHRoZSB0aHVtYm5haWwuCi0gTm8gcmVkIGFycm93cyBhbmQgY2lyY2xlcyB1bmxlc3MgdGhleSBwb2ludCBhdCBzb21ldGhpbmcgZ2VudWluZWx5CiAgc3VycHJpc2luZyBpbiBmcmFtZS4KLSBGYWNlczogbW91dGgvZXllcyByZWFkYWJsZSBhdCBzbWFsbCBzaXplIGJlYXRzIGEgIm5pY2UiIHBob3RvLgotIElmIHRoZSB2aWRlbyBpcyBmb3Igc2VhcmNoICh0dXRvcmlhbCksIGZhdm91ciBjbGFyaXR5IG92ZXIgbXlzdGVyeToKICB0aGUgb2JqZWN0ICsgdGhlIG91dGNvbWUsIG1pbmltYWwgZW1vdGlvbi4K
+---
+name: yt-thumbnail
+description: Write a complete thumbnail brief — composition, subject, emotion, text, colours — that a designer or image tool can execute. Use when the user needs a thumbnail designed, or wants thumbnail variants for a video.
+---
+
+# /yt-thumbnail — Thumbnail Briefs
+
+A thumbnail is a poster read in 0.4 seconds at 3 cm wide. This skill turns
+a video's promise into an executable design brief.
+
+## The brief (every field mandatory)
+
+1. **One idea.** State the thumbnail's single message in five words or
+   fewer. If you can't, the concept isn't ready.
+2. **Subject.** One hero subject only: a face (one emotion, exaggerated,
+   eyes to camera), an object (huge, centre or rule-of-thirds), or a
+   before/after split. Never a crowd, never a wide scene.
+3. **Emotion.** Name it: shock, pride, fear, curiosity, triumph. The face
+   sells the feeling the title promises.
+4. **Text.** 0-4 words, different from the title (run /yt-package rules).
+   Short words, heavy weight, high contrast. Text is optional — a strong
+   enough image needs none, and no text beats weak text.
+5. **Colour plan.** 2-3 colours max. Background darker or lighter than the
+   subject by a wide margin; one accent colour reserved for the text or
+   the key object. Check it doesn't clash with the channel's last 6
+   thumbnails (feed consistency) or vanish against them (feed pop).
+6. **The 10% test.** Describe how the brief survives being shrunk to 10%:
+   what remains readable is the design; everything else is decoration.
+
+## Variants
+
+Produce 3 variants on different levers, not 3 colour swaps:
+- **Face-led**: emotion carries it
+- **Object-led**: the thing itself, huge and strange
+- **Contrast-led**: before/after, cheap/expensive, me/expert
+
+## Output format
+
+```
+CONCEPT: <one idea in <=5 words>
+Subject: ... | Emotion: ... | Text: "..." (or NONE)
+Colours: background / subject / accent
+Composition: [left/right/centre, negative space where]
+10% TEST: what survives
+VARIANTS: A (face) ... B (object) ... C (contrast) ...
+```
+
+## Rules
+
+- Never put the video's full title on the thumbnail.
+- No red arrows and circles unless they point at something genuinely
+  surprising in frame.
+- Faces: mouth/eyes readable at small size beats a "nice" photo.
+- If the video is for search (tutorial), favour clarity over mystery:
+  the object + the outcome, minimal emotion.
