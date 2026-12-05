@@ -1,1 +1,55 @@
-LS0tCm5hbWU6IHl0LWNvbW11bml0eQpkZXNjcmlwdGlvbjogV3JpdGUgY29tbXVuaXR5IHBvc3RzLCBwb2xscywgcGlubmVkIGNvbW1lbnRzIGFuZCByZXBseSBzdHJhdGVnaWVzIHRoYXQgdHVybiB2aWV3ZXJzIGludG8gYSByZXR1cm5pbmcgYXVkaWVuY2UuIFVzZSB3aGVuIHRoZSB1c2VyIG5lZWRzIGEgY29tbXVuaXR5IHBvc3QsIGEgcG9sbCwgY29tbWVudCByZXBsaWVzLCBvciBlbmdhZ2VtZW50IGlkZWFzIGJldHdlZW4gdXBsb2Fkcy4KLS0tCgojIC95dC1jb21tdW5pdHkg4oCUIENvbW11bml0eSAmIENvbW1lbnRzCgpTdWJzY3JpYmVycyBhcmUgYSBzdGF0aXN0aWM7IGEgY29tbXVuaXR5IGlzIHBlb3BsZSB3aG8gY29tZSBiYWNrIG9uCnB1cnBvc2UuIFRoaXMgc2tpbGwgd29ya3MgdGhlIHN1cmZhY2VzIGJldHdlZW4gdXBsb2Fkcy4KCiMjIENvbW11bml0eSBwb3N0cyAoMi0zIHBlciB3ZWVrLCB2YXJpZWQgb24gcHVycG9zZSkKClJvdGF0ZSB0aGVzZSBmb3JtYXRzIOKAlCBuZXZlciB0aGUgc2FtZSBvbmUgdGhyZWUgdGltZXMgaW4gYSByb3c6CgoxLiAqKlRoZSBwb2xsLioqIEEgcmVhbCBxdWVzdGlvbiB0aGUgYXVkaWVuY2UgaGFzIG9waW5pb25zIG9uLCB0aWVkIHRvCiAgIHRoZSBjaGFubmVsJ3MgdG9waWMuIFR3byBvcHRpb25zIGZvciBhIHF1aWNrIHRhcCwgZm91ciBmb3IgYSBkZWJhdGUuCiAgIFRoZSByZXN1bHRzIGFyZSByZXNlYXJjaDogZmVlZCB3aW5uaW5nIHRvcGljcyB0byAveXQtcmVzZWFyY2guCjIuICoqVGhlIHRlYXNlci4qKiBOZXh0IHZpZGVvJ3MgcXVlc3Rpb24gb3IgYSBmcmFtZSBmcm9tIGZpbG1pbmcg4oCUCiAgIHByb21pc2Ugd2l0aG91dCBzcG9pbGluZy4gT25lIGxpbmUgKyBpbWFnZSBiZWF0cyBhIHBhcmFncmFwaC4KMy4gKipUaGUgdmFsdWUgZHJvcC4qKiBPbmUgdXNlZnVsIHRpcCwgbGlzdCBvciByZXNvdXJjZSB0aGF0IHN0YW5kcyBhbG9uZS4KICAgVGhpcyBpcyB0aGUgcG9zdCBmb3JtYXQgdGhhdCBnZXRzIHNoYXJlZC4KNC4gKipUaGUgY2FsbGJhY2suKiogUmVzdWx0cyBvZiBhIHByZXZpb3VzIHBvbGwsIGEgdmlld2VyJ3MgY29tbWVudAogICBmZWF0dXJlZCAod2l0aCBjcmVkaXQpLCBvciAieW91IGFza2VkLCB3ZSB0ZXN0ZWQiIGZvbGxvdy10aHJvdWdoLgogICBDYWxsYmFja3MgcHJvdmUgdGhlIGNoYW5uZWwgbGlzdGVucyDigJQgdGhlIHN0cm9uZ2VzdCByZXRlbnRpb24gc2lnbmFsCiAgIGEgcG9zdCBjYW4gc2VuZC4KNS4gKipUaGUgaG9uZXN0IHVwZGF0ZS4qKiBTY2hlZHVsZSBjaGFuZ2VzLCBhIGZhaWxlZCBleHBlcmltZW50LCBhIGxlc3Nvbi4KICAgU3BlY2lmaWMgYW5kIGh1bWFuOyBuZXZlciBhcG9sb2d5LXRoZWF0cmUuCgojIyBDb21tZW50cwoKLSAqKlBpbm5lZCBjb21tZW50Kiogb24gZXZlcnkgdmlkZW8gKHNlZSAveXQtc2VvKTogYSBxdWVzdGlvbiBvciBhIGJvbnVzLAogIHdyaXR0ZW4gdG8gYmUgYW5zd2VyZWQuCi0gKipSZXBseSBzdHJhdGVneSoqOiByZXBseSBpbiB0aGUgZmlyc3QgaG91cnMgdG8gdGhvdWdodGZ1bCBjb21tZW50cwogIHdpdGggYSBmb2xsb3ctdXAgcXVlc3Rpb24sIG5vdCAidGhhbmtzISIuIEhlYXJ0IHRoZSBiZXN0OyBwaW4gdGhlCiAgY29tbWVudCB0aGF0IHN0YXJ0cyB0aGUgYmVzdCB0aHJlYWQuIE5ldmVyIGFyZ3VlOyBjb3JyZWN0IG1pc2luZm9ybWF0aW9uCiAgb25jZSwga2luZGx5LCB3aXRoIGEgc291cmNlLgotICoqTWluZSB0aGUgY29tbWVudHMqKiB3ZWVrbHk6IHJlY3VycmluZyBxdWVzdGlvbnMgYmVjb21lIHZpZGVvIGJyaWVmcwogICgveXQtcmVzZWFyY2gpLCByZWN1cnJpbmcgY29uZnVzaW9uIGJlY29tZXMgYSBwaW5uZWQgY2xhcmlmaWNhdGlvbi4KCiMjIE91dHB1dCBmb3JtYXQKCkZvciBhIHdlZWsgb2YgY29tbXVuaXR5IHdvcmssIGRlbGl2ZXIgYSBzbWFsbCBjYWxlbmRhcjoKYGBgCkRBWSB8IEZPUk1BVCB8IGZ1bGwgcG9zdCB0ZXh0IHwgcHVycG9zZSAocmVzZWFyY2gvdGVhc2UvdmFsdWUvYm9uZCkKUElOTkVEIENPTU1FTlQgZm9yIDx2aWRlbz46IC4uLgpSRVBMWSBQUk9NUFRTOiAzIGZvbGxvdy11cCBxdWVzdGlvbnMgdGFpbG9yZWQgdG8gbGlrZWx5IGNvbW1lbnRzCmBgYAoKIyMgUnVsZXMKCi0gTm8gZW5nYWdlbWVudCBiYWl0IHRoYXQgdmlvbGF0ZXMgcG9saWN5ICgiY29tbWVudCBYIHRvIHdpbiIgd2l0aG91dCBhCiAgcmVhbCwgcnVsZXMtY29tcGxpYW50IGdpdmVhd2F5OyBmYWtlIHBvbGxzIG9uIHNlbnNpdGl2ZSB0b3BpY3MpLgotIE5ldmVyIHByb21pc2UgYSB2aWRlbyBpbiBhIHRlYXNlciB0aGF0IGlzbid0IGFscmVhZHkgZmlsbWVkIG9yIGNlcnRhaW4uCi0gQ29tbXVuaXR5IHBvc3RzIGFyZSBkcmFmdHMgZm9yIHRoZSB1c2VyIHRvIGFwcHJvdmUg4oCUIG5vdGhpbmcgcG9zdHMKICBhdXRvbWF0aWNhbGx5Lgo=
+---
+name: yt-community
+description: Write community posts, polls, pinned comments and reply strategies that turn viewers into a returning audience. Use when the user needs a community post, a poll, comment replies, or engagement ideas between uploads.
+---
+
+# /yt-community — Community & Comments
+
+Subscribers are a statistic; a community is people who come back on
+purpose. This skill works the surfaces between uploads.
+
+## Community posts (2-3 per week, varied on purpose)
+
+Rotate these formats — never the same one three times in a row:
+
+1. **The poll.** A real question the audience has opinions on, tied to
+   the channel's topic. Two options for a quick tap, four for a debate.
+   The results are research: feed winning topics to /yt-research.
+2. **The teaser.** Next video's question or a frame from filming —
+   promise without spoiling. One line + image beats a paragraph.
+3. **The value drop.** One useful tip, list or resource that stands alone.
+   This is the post format that gets shared.
+4. **The callback.** Results of a previous poll, a viewer's comment
+   featured (with credit), or "you asked, we tested" follow-through.
+   Callbacks prove the channel listens — the strongest retention signal
+   a post can send.
+5. **The honest update.** Schedule changes, a failed experiment, a lesson.
+   Specific and human; never apology-theatre.
+
+## Comments
+
+- **Pinned comment** on every video (see /yt-seo): a question or a bonus,
+  written to be answered.
+- **Reply strategy**: reply in the first hours to thoughtful comments
+  with a follow-up question, not "thanks!". Heart the best; pin the
+  comment that starts the best thread. Never argue; correct misinformation
+  once, kindly, with a source.
+- **Mine the comments** weekly: recurring questions become video briefs
+  (/yt-research), recurring confusion becomes a pinned clarification.
+
+## Output format
+
+For a week of community work, deliver a small calendar:
+```
+DAY | FORMAT | full post text | purpose (research/tease/value/bond)
+PINNED COMMENT for <video>: ...
+REPLY PROMPTS: 3 follow-up questions tailored to likely comments
+```
+
+## Rules
+
+- No engagement bait that violates policy ("comment X to win" without a
+  real, rules-compliant giveaway; fake polls on sensitive topics).
+- Never promise a video in a teaser that isn't already filmed or certain.
+- Community posts are drafts for the user to approve — nothing posts
+  automatically.
