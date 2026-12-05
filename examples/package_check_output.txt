@@ -1,1 +1,36 @@
-VElUTEUgOiBJIEJ1aWx0IGEgU3RhcnR1cCBpbiAyNCBIb3VycwpUSFVNQiA6IElUIFdPUktFRD8hCiAgW1BBU1NdIGR1cGxpY2F0aW9uOiBvbmx5IDAlIHdvcmQgb3ZlcmxhcCDigJQgdGl0bGUgYW5kIHRodW1ibmFpbCBjYXJyeSBkaWZmZXJlbnQgaWRlYXMKICBbUEFTU10gdGl0bGUgbGVuZ3RoOiAyOSBjaGFycyAobGltaXQgNjApCiAgW1BBU1NdIHRodW1ibmFpbCBsZW5ndGg6IDIgd29yZHMgKGxpbWl0IDQpCiAgW1BBU1NdIGZyb250LWxvYWQ6IHRvcGljIGtleXdvcmQgJ2J1aWx0JyBpbnNpZGUgdGhlIGZpcnN0IDMgdGl0bGUgd29yZHMKICBbUEFTU10gdGh1bWJuYWlsIHJlYWRhYmlsaXR5OiBhbGwgdGh1bWJuYWlsIHdvcmRzIGFyZSBzaG9ydApWRVJESUNUOiBQQVNTCgpUSVRMRSA6IEkgQnVpbHQgYSBTdGFydHVwIGluIDI0IEhvdXJzClRIVU1CIDogSSBCVUlMVCBBIFNUQVJUVVAKICBbRkFJTF0gZHVwbGljYXRpb246IDEwMCUgb2YgdGh1bWJuYWlsIHdvcmRzIHJlcGVhdCB0aGUgdGl0bGUgKGJ1aWx0LCBzdGFydHVwKSDigJQgdGhlIHRodW1ibmFpbCBzaG91bGQgYWRkIGEgTkVXIGlkZWEsIG5vdCBlY2hvCiAgW1BBU1NdIHRpdGxlIGxlbmd0aDogMjkgY2hhcnMgKGxpbWl0IDYwKQogIFtQQVNTXSB0aHVtYm5haWwgbGVuZ3RoOiA0IHdvcmRzIChsaW1pdCA0KQogIFtQQVNTXSBmcm9udC1sb2FkOiB0b3BpYyBrZXl3b3JkICdidWlsdCcgaW5zaWRlIHRoZSBmaXJzdCAzIHRpdGxlIHdvcmRzCiAgW1BBU1NdIHRodW1ibmFpbCByZWFkYWJpbGl0eTogYWxsIHRodW1ibmFpbCB3b3JkcyBhcmUgc2hvcnQKVkVSRElDVDogRkFJTAoKVElUTEUgOiBXaHkgWW91ciBWaWRlb3MgR2V0IE5vIFZpZXdzClRIVU1CIDogTk9CT0RZIFdBVENIRVMKICBbUEFTU10gZHVwbGljYXRpb246IG9ubHkgMCUgd29yZCBvdmVybGFwIOKAlCB0aXRsZSBhbmQgdGh1bWJuYWlsIGNhcnJ5IGRpZmZlcmVudCBpZGVhcwogIFtQQVNTXSB0aXRsZSBsZW5ndGg6IDI4IGNoYXJzIChsaW1pdCA2MCkKICBbUEFTU10gdGh1bWJuYWlsIGxlbmd0aDogMiB3b3JkcyAobGltaXQgNCkKICBbUEFTU10gZnJvbnQtbG9hZDogdG9waWMga2V5d29yZCAndmlkZW9zJyBpbnNpZGUgdGhlIGZpcnN0IDMgdGl0bGUgd29yZHMKICBbUEFTU10gdGh1bWJuYWlsIHJlYWRhYmlsaXR5OiBhbGwgdGh1bWJuYWlsIHdvcmRzIGFyZSBzaG9ydApWRVJESUNUOiBQQVNTCgpUSVRMRSA6IFRoaXMgSXMgdGhlIExvbmdlc3QgVmlkZW8gVGl0bGUgSSBIYXZlIEV2ZXIgV3JpdHRlbiBmb3IgVGhpcyBDaGFubmVsIEV2ZXIKVEhVTUIgOiBUT09MT05HVElUTEVXT1JECiAgW1BBU1NdIGR1cGxpY2F0aW9uOiBvbmx5IDAlIHdvcmQgb3ZlcmxhcCDigJQgdGl0bGUgYW5kIHRodW1ibmFpbCBjYXJyeSBkaWZmZXJlbnQgaWRlYXMKICBbRkFJTF0gdGl0bGUgbGVuZ3RoOiA3MyBjaGFycyA+IDYwIOKAlCBpdCB3aWxsIHRydW5jYXRlIG9uIG1vYmlsZQogIFtQQVNTXSB0aHVtYm5haWwgbGVuZ3RoOiAxIHdvcmRzIChsaW1pdCA0KQogIFtXQVJOXSBmcm9udC1sb2FkOiBubyB0b3BpYyBrZXl3b3JkIGluIHRoZSBmaXJzdCAzIHRpdGxlIHdvcmRzIOKAlCBjb25zaWRlciBtb3ZpbmcgaXQgZWFybGllcgogIFtXQVJOXSB0aHVtYm5haWwgcmVhZGFiaWxpdHk6IGxvbmcgd29yZHMgc2hyaW5rIGJhZGx5IGF0IHNtYWxsIHNpemU6IFRPT0xPTkdUSVRMRVdPUkQKVkVSRElDVDogRkFJTAoK
+TITLE : I Built a Startup in 24 Hours
+THUMB : IT WORKED?!
+  [PASS] duplication: only 0% word overlap — title and thumbnail carry different ideas
+  [PASS] title length: 29 chars (limit 60)
+  [PASS] thumbnail length: 2 words (limit 4)
+  [PASS] front-load: topic keyword 'built' inside the first 3 title words
+  [PASS] thumbnail readability: all thumbnail words are short
+VERDICT: PASS
+
+TITLE : I Built a Startup in 24 Hours
+THUMB : I BUILT A STARTUP
+  [FAIL] duplication: 100% of thumbnail words repeat the title (built, startup) — the thumbnail should add a NEW idea, not echo
+  [PASS] title length: 29 chars (limit 60)
+  [PASS] thumbnail length: 4 words (limit 4)
+  [PASS] front-load: topic keyword 'built' inside the first 3 title words
+  [PASS] thumbnail readability: all thumbnail words are short
+VERDICT: FAIL
+
+TITLE : Why Your Videos Get No Views
+THUMB : NOBODY WATCHES
+  [PASS] duplication: only 0% word overlap — title and thumbnail carry different ideas
+  [PASS] title length: 28 chars (limit 60)
+  [PASS] thumbnail length: 2 words (limit 4)
+  [PASS] front-load: topic keyword 'videos' inside the first 3 title words
+  [PASS] thumbnail readability: all thumbnail words are short
+VERDICT: PASS
+
+TITLE : This Is the Longest Video Title I Have Ever Written for This Channel Ever
+THUMB : TOOLONGTITLEWORD
+  [PASS] duplication: only 0% word overlap — title and thumbnail carry different ideas
+  [FAIL] title length: 73 chars > 60 — it will truncate on mobile
+  [PASS] thumbnail length: 1 words (limit 4)
+  [WARN] front-load: no topic keyword in the first 3 title words — consider moving it earlier
+  [WARN] thumbnail readability: long words shrink badly at small size: TOOLONGTITLEWORD
+VERDICT: FAIL
+
