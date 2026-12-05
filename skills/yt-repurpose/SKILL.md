@@ -1,1 +1,57 @@
-LS0tCm5hbWU6IHl0LXJlcHVycG9zZQpkZXNjcmlwdGlvbjogVHVybiBvbmUgbG9uZyB2aWRlbyBpbnRvIGEgZmFtaWx5IG9mIHNob3J0cywgcG9zdHMgYW5kIGZvbGxvdy11cHMgd2l0aG91dCBuZXcgZmlsbWluZy4gVXNlIHdoZW4gdGhlIHVzZXIgaGFzIGEgcHVibGlzaGVkIHZpZGVvIG9yIHNjcmlwdCBhbmQgd2FudHMgbW9yZSBjb250ZW50IGZyb20gaXQuCi0tLQoKIyAveXQtcmVwdXJwb3NlIOKAlCBPbmUgVmlkZW8sIE1hbnkgQXNzZXRzCgpBIGdvb2QgbG9uZyB2aWRlbyBjb250YWlucyAzLTUgc2hvcnRzIGhpZGluZyBpbnNpZGUgaXQuIFRoaXMgc2tpbGwgZmluZHMKdGhlbSBhbmQgcGxhbnMgdGhlIGZ1bGwgYXNzZXQgZmFtaWx5LgoKIyMgTWluaW5nIGEgbG9uZyB2aWRlbyBmb3Igc2hvcnRzCgpMb29rIGZvciBtb21lbnRzIHRoYXQgcGFzcyB0aGUgKipzdGFuZGFsb25lIHRlc3QqKiDigJQgdW5kZXJzdGFuZGFibGUgYW5kCnNhdGlzZnlpbmcgd2l0aCB6ZXJvIGNvbnRleHQgZnJvbSB0aGUgcmVzdCBvZiB0aGUgdmlkZW86CgotICoqVGhlIHJldmVhbCoqOiB0aGUgbW9tZW50IGEgcmVzdWx0LCBhbnN3ZXIgb3IgdHJhbnNmb3JtYXRpb24gbGFuZHMKLSAqKlRoZSBtaXN0YWtlIGNhbGwtb3V0Kio6ICJzdG9wIGRvaW5nIFgiIHNlZ21lbnRzIHdpdGggYSBjbGVhciBmaXgKLSAqKlRoZSBudW1iZXJlZCBsaXN0Kio6IGFueSAiMyB0aGluZ3MiIHNlY3Rpb24g4oCUIGVhY2ggaXRlbSBjYW4gc3RhbmQKICBhbG9uZSwgYW5kIHRoZSBmdWxsIGxpc3QgYmVjb21lcyBhIGNvbXBpbGF0aW9uIHNob3J0Ci0gKipUaGUgaG90IHRha2UqKjogdGhlIG1vc3Qgb3BpbmlvbmF0ZWQgMjAgc2Vjb25kcwotICoqVGhlIHN0b3J5IGJlYXQqKjogYSBjb21wbGV0ZSBtaW5pLXN0b3J5IHdpdGggYSB0dXJuCi0gKipUaGUgZGVtbyoqOiBhIGJlZm9yZS9hZnRlciB2aXNpYmxlIG9uIHNjcmVlbgoKRm9yIGVhY2ggY2FuZGlkYXRlOiBzb3VyY2UgdGltZXN0YW1wLCB0aGUgZXhhY3QgaW4vb3V0IGxpbmVzLCB0aGUgbmV3CnN0YW5kYWxvbmUgaG9vayAod3JpdHRlbiBmcmVzaCDigJQgYSBjbGlwJ3MgZmlyc3QgbGluZSBpcyByYXJlbHkgaXRzIGJlc3QKaG9vazsgc2VlIC95dC1zaG9ydHMpLCBhbmQgdGhlIGxvb3AgbGluZS4KCiMjIFRoZSBhc3NldCBmYW1pbHkgKHBsYW4gYWxsIG9mIGl0KQoKMS4gKipTaG9ydHMqKjogMy01IGNsaXBzIGFzIGFib3ZlLCBlYWNoIHJlLWhvb2tlZCBhbmQgcmUtY2FwdGlvbmVkCjIuICoqQ29tbXVuaXR5IHBvc3QqKjogdGhlIHZpZGVvJ3MgY29yZSBxdWVzdGlvbiBhcyBhIHBvbGwgKHNlZSAveXQtY29tbXVuaXR5KQozLiAqKlBpbi13b3J0aHkgY29tbWVudCB0aHJlYWQqKjogdGhlIGRlYmF0ZSB0aGUgdmlkZW8gaW1wbGllcwo0LiAqKkZvbGxvdy11cCB2aWRlbyBicmllZioqOiB0aGUgc3Ryb25nZXN0IHVuYW5zd2VyZWQgcXVlc3Rpb24gZnJvbQogICBjb21tZW50cyBiZWNvbWVzIHRoZSBzZXF1ZWwncyBicmllZiDigJQgZmVlZCBpdCB0byAveXQtcmVzZWFyY2gKNS4gKipEZXNjcmlwdGlvbiB1cGRhdGUqKjogbGluayB0aGUgc2hvcnRzIGJhY2sgdG8gdGhlIGxvbmcgdmlkZW8gYW5kCiAgIHZpY2UgdmVyc2Egb25jZSBwdWJsaXNoZWQKCiMjIFJ1bGVzCgotIFJlLWhvb2tpbmcgaXMgbWFuZGF0b3J5OiBhIHJhdyBtaWQtdmlkZW8gY2xpcCBzdGFydHMgd2l0aCBjb250ZXh0IHRoZQogIG5ldyB2aWV3ZXIgZG9lc24ndCBoYXZlLiBUaGUgZmlyc3QgMiBzZWNvbmRzIG11c3QgYmUgcmUtYnVpbHQuCi0gTmV2ZXIgc2xpY2UgYSBwYXlvZmYgYXdheSBmcm9tIGl0cyBzZXR1cCBzbyB0aGUgc2hvcnQgbWlzcmVwcmVzZW50cyB0aGUKICBsb25nIHZpZGVvJ3MgY2xhaW0uIFRoZSBzaG9ydCBtdXN0IGJlIHRydWUgb24gaXRzIG93bi4KLSBSZXNwZWN0IHBsYXRmb3JtIHJ1bGVzIG9uIHJldXNlZCBjb250ZW50OiBzaG9ydHMgbXVzdCBhZGQgbmV3IGZyYW1pbmcsCiAgY2FwdGlvbnMgYW5kIGhvb2tzIOKAlCB0aGV5IGFyZSBuZXcgZWRpdHMsIG5vdCByZS11cGxvYWRzIChzZWUgL3l0LXNhZmV0eSkuCi0gU3RhZ2dlciB0aGUgZmFtaWx5OiBzaG9ydHMgbGFuZCBhY3Jvc3MgdGhlIHdlZWssIGVhY2ggcG9pbnRpbmcgYmFjayB0bwogIHRoZSBsb25nIHZpZGVvIHdoaWxlIGl0J3Mgc3RpbGwgZnJlc2guCgojIyBPdXRwdXQgZm9ybWF0CgpgYGAKU09VUkNFOiA8dmlkZW8+ICh+bGVuZ3RoKQpTSE9SVFM6ICMgfCBzb3VyY2UgW21tOnNzLW1tOnNzXSB8IG5ldyBob29rIHwgc3RhbmRhbG9uZSBpZGVhClBPU1RTOiBwb2xsIHF1ZXN0aW9uICsgb3B0aW9ucwpTRVFVRUwgQlJJRUY6IHRoZSBmb2xsb3ctdXAgdGhpcyB2aWRlbyBlYXJucwpQVUJMSVNIIE9SREVSOiBkYXktYnktZGF5IGZvciB0aGUgd2VlawpgYGAK
+---
+name: yt-repurpose
+description: Turn one long video into a family of shorts, posts and follow-ups without new filming. Use when the user has a published video or script and wants more content from it.
+---
+
+# /yt-repurpose — One Video, Many Assets
+
+A good long video contains 3-5 shorts hiding inside it. This skill finds
+them and plans the full asset family.
+
+## Mining a long video for shorts
+
+Look for moments that pass the **standalone test** — understandable and
+satisfying with zero context from the rest of the video:
+
+- **The reveal**: the moment a result, answer or transformation lands
+- **The mistake call-out**: "stop doing X" segments with a clear fix
+- **The numbered list**: any "3 things" section — each item can stand
+  alone, and the full list becomes a compilation short
+- **The hot take**: the most opinionated 20 seconds
+- **The story beat**: a complete mini-story with a turn
+- **The demo**: a before/after visible on screen
+
+For each candidate: source timestamp, the exact in/out lines, the new
+standalone hook (written fresh — a clip's first line is rarely its best
+hook; see /yt-shorts), and the loop line.
+
+## The asset family (plan all of it)
+
+1. **Shorts**: 3-5 clips as above, each re-hooked and re-captioned
+2. **Community post**: the video's core question as a poll (see /yt-community)
+3. **Pin-worthy comment thread**: the debate the video implies
+4. **Follow-up video brief**: the strongest unanswered question from
+   comments becomes the sequel's brief — feed it to /yt-research
+5. **Description update**: link the shorts back to the long video and
+   vice versa once published
+
+## Rules
+
+- Re-hooking is mandatory: a raw mid-video clip starts with context the
+  new viewer doesn't have. The first 2 seconds must be re-built.
+- Never slice a payoff away from its setup so the short misrepresents the
+  long video's claim. The short must be true on its own.
+- Respect platform rules on reused content: shorts must add new framing,
+  captions and hooks — they are new edits, not re-uploads (see /yt-safety).
+- Stagger the family: shorts land across the week, each pointing back to
+  the long video while it's still fresh.
+
+## Output format
+
+```
+SOURCE: <video> (~length)
+SHORTS: # | source [mm:ss-mm:ss] | new hook | standalone idea
+POSTS: poll question + options
+SEQUEL BRIEF: the follow-up this video earns
+PUBLISH ORDER: day-by-day for the week
+```
