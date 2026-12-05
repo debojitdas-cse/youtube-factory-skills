@@ -1,1 +1,12 @@
-Q1VUIExJU1QKLS0tLS0tLS0KW0ZJTExFUiAgXSAwMDowMCAgNC4xIGZpbGxlcnMgcGVyIDEwMCB3b3JkcyAoNiB0b3RhbDsgd29yc3Q6IGxpa2UgeDIsIHVtIHgxLCB5b3Uga25vdyB4MSwgYmFzaWNhbGx5IHgxKSDigJQgdGlnaHRlbiBkZWxpdmVyeSBvciBjdXQgaW4gZWRpdApbREVBRCBBSVJdIDAwOjA3ICAyLjZzIHNpbGVuY2UgZnJvbSAwMDowNyB0byAwMDowOSDigJQgdHJpbSB0byB+MC4zcwpbUkVUQUtFICBdIDAwOjE3ICBsaW5lIGF0IDAwOjE3IHJlcGVhdHMgYXQgMDA6MjAgKHNpbWlsYXJpdHkgOTUlKSDigJQgY3V0IHRoZSBmaXJzdCB0YWtlCltERUFEIEFJUl0gMDA6MjggIDQuNXMgc2lsZW5jZSBmcm9tIDAwOjI4IHRvIDAwOjMyIOKAlCB0cmltIHRvIH4wLjNzCgpTVU1NQVJZCi0tLS0tLS0KQ3VlczogMTAgICBEdXJhdGlvbjogMDA6NDQgICBXb3JkczogMTQ1CkRlYWQgYWlyOiAyIGdhcHMsIDcuMXMgdG90YWwKUmV0YWtlczogMSAgIEZpbGxlcjogNC4xIHBlciAxMDAgd29yZHMK
+CUT LIST
+--------
+[FILLER  ] 00:00  4.1 fillers per 100 words (6 total; worst: like x2, um x1, you know x1, basically x1) — tighten delivery or cut in edit
+[DEAD AIR] 00:07  2.6s silence from 00:07 to 00:09 — trim to ~0.3s
+[RETAKE  ] 00:17  line at 00:17 repeats at 00:20 (similarity 95%) — cut the first take
+[DEAD AIR] 00:28  4.5s silence from 00:28 to 00:32 — trim to ~0.3s
+
+SUMMARY
+-------
+Cues: 10   Duration: 00:44   Words: 145
+Dead air: 2 gaps, 7.1s total
+Retakes: 1   Filler: 4.1 per 100 words
