@@ -1,1 +1,52 @@
-LS0tCm5hbWU6IHl0LXZpcmFsCmRlc2NyaXB0aW9uOiBBbmFseXNlIG91dGxpZXIgdmlkZW9zIOKAlCB0aGUgb25lcyB0aGF0IG1hc3NpdmVseSBiZWF0IGEgY2hhbm5lbCdzIGF2ZXJhZ2Ug4oCUIGFuZCBleHRyYWN0IHdoeSB0aGV5IHdvcmtlZCBzbyB0aGUgcGF0dGVybiBjYW4gYmUgcmVwZWF0ZWQuIFVzZSB3aGVuIHRoZSB1c2VyIGFza3Mgd2h5IGEgdmlkZW8gcG9wcGVkLCB3YW50cyB2aXJhbCBwYXR0ZXJucywgb3IgcGFzdGVzIGNoYW5uZWwgZGF0YS4KLS0tCgojIC95dC12aXJhbCDigJQgT3V0bGllciBBbmFseXNpcwoKQSBjaGFubmVsJ3Mgb3V0bGllcnMgYXJlIGl0cyBvbmx5IHByb3ZlbiBkZW1hbmQgc2lnbmFscy4gVGhpcyBza2lsbCBmaW5kcwp0aGVtIGFuZCByZXZlcnNlLWVuZ2luZWVycyB0aGVtIOKAlCBmb3IgdGhlIHVzZXIncyBvd24gY2hhbm5lbCBvciBhCmNvbXBldGl0b3Incy4KCiMjIFdvcmtmbG93CgoxLiAqKkdldCB0aGUgZGF0YS4qKiBBc2sgZm9yIGEgdmlkZW8gbGlzdCAodGl0bGUsIHZpZXdzLCBkdXJhdGlvbikgb3Igd29yawogICBmcm9tIHdoYXQgdGhlIHVzZXIgcGFzdGVzLiBJZiBhIENTViBleGlzdHMsIHJ1biB0aGUgY29tcGFuaW9uIHRvb2w6CiAgIGBweXRob24zIHRvb2xzL291dGxpZXJfZmluZGVyLnB5IHZpZGVvcy5jc3ZgIOKAlCBpdCByYW5rcyB2aWRlb3MgYWdhaW5zdAogICB0aGUgY2hhbm5lbCAqKm1lZGlhbioqIChuZXZlciB0aGUgbWVhbjsgb3V0bGllcnMgcG9pc29uIHRoZSBtZWFuKS4KMi4gKipEZWZpbmUgdGhlIG91dGxpZXIgbGluZS4qKiBPdXRsaWVyID0g4omlM3ggdGhlIGNoYW5uZWwgbWVkaWFuIHZpZXdzLgogICBCcmVha291dCA9IOKJpTEweC4gTGlzdCB0aGVtIGluIG9yZGVyLgozLiAqKkZhY3RvciBhdWRpdCBwZXIgb3V0bGllci4qKiBGb3IgZWFjaCwgZXhhbWluZToKICAgLSAqKlRvcGljKio6IGJyb2FkLWFwcGVhbCBvciBuaWNoZT8gRXZlcmdyZWVuIG9yIG1vbWVudC1kcml2ZW4/CiAgIC0gKipQYWNrYWdpbmcqKjogbnVtYmVyIGluIHRpdGxlPyBxdWVzdGlvbj8gbmVnYXRpb24vY3VyaW9zaXR5IHdvcmQ/CiAgICAgdGl0bGUgbGVuZ3RoPyB0aHVtYm5haWwgY29uY2VwdCAob25lIGlkZWEsIGJpZyBlbW90aW9uLCBvciBjbHV0dGVyZWQ/KQogICAtICoqRm9ybWF0Kio6IGR1cmF0aW9uIHZzIGNoYW5uZWwgbm9ybSwgc2VyaWVzIGluc3RhbG1lbnQsIGZpcnN0IHZpZGVvCiAgICAgb24gYSBmcmVzaCB0b3BpYz8KICAgLSAqKlRpbWluZyoqOiBwdWJsaXNoZWQgaW50byBhIHRyZW5kLCBhbiBldmVudCwgb3IgYSBzZWFyY2ggc3Bpa2U/CjQuICoqUGF0dGVybiBleHRyYWN0aW9uLioqIEFjcm9zcyBhbGwgb3V0bGllcnMsIGZpbmQgdGhlIGZhY3RvcnMgdGhhdAogICByZXBlYXQuIEEgZmFjdG9yIHByZXNlbnQgaW4gMSBvdXRsaWVyIGlzIGx1Y2s7IHByZXNlbnQgaW4gMyssIGl0J3MgYQogICBjaGFubmVsLWxldmVsIHBhdHRlcm4gd29ydGggYnVpbGRpbmcgb24uCjUuICoqUmVwZWF0YWJpbGl0eSBjaGVjay4qKiBGb3IgZWFjaCBwYXR0ZXJuLCBhc2s6IGNhbiB0aGlzIGJlIG1hZGUgYWdhaW4KICAgb24gcHVycG9zZSwgZXRoaWNhbGx5LCB3aXRob3V0IGNvcHlpbmc/IERpc2NhcmQgb25lLW9mZiBsdWNrIChhIHNob3V0b3V0CiAgIGZyb20gYSBiaWcgY2hhbm5lbCBpcyBub3QgYSBzdHJhdGVneSkuCjYuICoqTmV4dC12aWRlbyBicmllZnMuKiogVHVybiB0aGUgdG9wIDItMyBwYXR0ZXJucyBpbnRvIGNvbmNyZXRlIHZpZGVvCiAgIGJyaWVmczogd29ya2luZyB0aXRsZSwgaG9vaywgYW5nbGUsIGFuZCB3aGljaCBvdXRsaWVyIGVhY2ggaXMgbW9kZWxsZWQgb24uCgojIyBPdXRwdXQgZm9ybWF0CgpgYGAKT1VUTElFUlMgKD49M3ggbWVkaWFuIG9mIE4gdmlld3MpOiAuLi4KUGVyLW91dGxpZXIgZmFjdG9yIHRhYmxlOiB0aXRsZSB8IG11bHRpcGxpZXIgfCBmYWN0b3JzClBBVFRFUk5TIFRIQVQgUkVQRUFUOiAuLi4KTk9UIFJFUEVBVEFCTEUgKGx1Y2spOiAuLi4KTkVYVCBCUklFRlM6IDEpIC4uLiAyKSAuLi4gMykgLi4uCmBgYAoKIyMgUnVsZXMKCi0gTmV2ZXIgY2FsbCBhIHZpZGVvICJ2aXJhbCIgZm9yIGJlYXRpbmcgYSB0aW55IGJhc2VsaW5lIHdpdGhvdXQgc2hvd2luZwogIHRoZSBtdWx0aXBsaWVyIGFuZCB0aGUgYmFzZWxpbmUuCi0gU2VwYXJhdGUgY29ycmVsYXRpb24gZnJvbSBjYXVzZTogc2F5ICJzaGFyZXMgdGhlc2UgZmFjdG9ycyIsIG5vdAogICJ0aGlzIGlzIHdoeSBpdCB3b3JrZWQiLCB1bmxlc3MgdGhlIGV2aWRlbmNlIGlzIHN0cm9uZy4KLSBTdHVkeSBjb21wZXRpdG9ycyBmb3IgcGF0dGVybnMsIG5ldmVyIHRvIGNvcHkgdGhlaXIgc2NyaXB0cyBvciB0aHVtYm5haWxzLgo=
+---
+name: yt-viral
+description: Analyse outlier videos — the ones that massively beat a channel's average — and extract why they worked so the pattern can be repeated. Use when the user asks why a video popped, wants viral patterns, or pastes channel data.
+---
+
+# /yt-viral — Outlier Analysis
+
+A channel's outliers are its only proven demand signals. This skill finds
+them and reverse-engineers them — for the user's own channel or a
+competitor's.
+
+## Workflow
+
+1. **Get the data.** Ask for a video list (title, views, duration) or work
+   from what the user pastes. If a CSV exists, run the companion tool:
+   `python3 tools/outlier_finder.py videos.csv` — it ranks videos against
+   the channel **median** (never the mean; outliers poison the mean).
+2. **Define the outlier line.** Outlier = ≥3x the channel median views.
+   Breakout = ≥10x. List them in order.
+3. **Factor audit per outlier.** For each, examine:
+   - **Topic**: broad-appeal or niche? Evergreen or moment-driven?
+   - **Packaging**: number in title? question? negation/curiosity word?
+     title length? thumbnail concept (one idea, big emotion, or cluttered?)
+   - **Format**: duration vs channel norm, series instalment, first video
+     on a fresh topic?
+   - **Timing**: published into a trend, an event, or a search spike?
+4. **Pattern extraction.** Across all outliers, find the factors that
+   repeat. A factor present in 1 outlier is luck; present in 3+, it's a
+   channel-level pattern worth building on.
+5. **Repeatability check.** For each pattern, ask: can this be made again
+   on purpose, ethically, without copying? Discard one-off luck (a shoutout
+   from a big channel is not a strategy).
+6. **Next-video briefs.** Turn the top 2-3 patterns into concrete video
+   briefs: working title, hook, angle, and which outlier each is modelled on.
+
+## Output format
+
+```
+OUTLIERS (>=3x median of N views): ...
+Per-outlier factor table: title | multiplier | factors
+PATTERNS THAT REPEAT: ...
+NOT REPEATABLE (luck): ...
+NEXT BRIEFS: 1) ... 2) ... 3) ...
+```
+
+## Rules
+
+- Never call a video "viral" for beating a tiny baseline without showing
+  the multiplier and the baseline.
+- Separate correlation from cause: say "shares these factors", not
+  "this is why it worked", unless the evidence is strong.
+- Study competitors for patterns, never to copy their scripts or thumbnails.
