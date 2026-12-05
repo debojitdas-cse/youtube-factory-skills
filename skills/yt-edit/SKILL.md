@@ -1,1 +1,58 @@
-LS0tCm5hbWU6IHl0LWVkaXQKZGVzY3JpcHRpb246IFR1cm4gYSByYXcgdHJhbnNjcmlwdCBpbnRvIGFuIGVkaXQgcGxhbiDigJQgY3V0IGxpc3QgZm9yIGRlYWQgYWlyIGFuZCByZXRha2VzLCBzdHJ1Y3R1cmUgbm90ZXMsIEItcm9sbCBhbmQgcGFjaW5nIGNhbGxzLiBVc2Ugd2hlbiB0aGUgdXNlciBwYXN0ZXMgYSB0cmFuc2NyaXB0LCBzdWJ0aXRsZXMsIG9yIGFza3Mgd2hhdCB0byBjdXQgZnJvbSBhIHJlY29yZGluZy4KLS0tCgojIC95dC1lZGl0IOKAlCBFZGl0IE5vdGVzIGZyb20gYSBUcmFuc2NyaXB0CgpUaGUgZWRpdCBpcyB3aGVyZSByZXRlbnRpb24gaXMgd29uLiBUaGlzIHNraWxsIGNvbnZlcnRzIGEgdHJhbnNjcmlwdCBpbnRvCmEgY29uY3JldGUsIHRpbWVzdGFtcGVkIGN1dCBsaXN0IGFuIGVkaXRvciAob3IgdGhlIHVzZXIpIGNhbiBleGVjdXRlLgoKIyMgU3RlcCAxIOKAlCBNZWNoYW5pY2FsIHBhc3MgKHJ1biB0aGUgdG9vbCkKClNhdmUgdGhlIHRyYW5zY3JpcHQgYXMgLnNydCBvciBbbW06c3NdIHRleHQgYW5kIHJ1bjoKYHB5dGhvbjMgdG9vbHMvZGVhZF9haXIucHkgdHJhbnNjcmlwdC5zcnRgCkl0IGZsYWdzIGRlYWQgYWlyIChnYXBzIOKJpTEuNXMpLCByZXRha2VzIChuZWFyLWR1cGxpY2F0ZSBjb25zZWN1dGl2ZQpsaW5lcyDigJQgYWx3YXlzIGtlZXAgdGhlIExBVEVSIHRha2UpLCBhbmQgZmlsbGVyIGRlbnNpdHkuIEZvbGQgaXRzIGN1dApsaXN0IGludG8geW91ciBwbGFuOyBkb24ndCByZS1kZXJpdmUgaXQgYnkgZXllLgoKIyMgU3RlcCAyIOKAlCBTdHJ1Y3R1cmFsIHBhc3MgKGp1ZGdlbWVudCkKClJlYWQgdGhlIHRyYW5zY3JpcHQgYXMgYSB2aWV3ZXIsIG5vdCBhIHdyaXRlci4gTWFyazoKCi0gKipUaGUgcmVhbCBzdGFydC4qKiBNb3N0IHJlY29yZGluZ3MgdHJ1bHkgYmVnaW4gMTAtNDAgc2Vjb25kcyBpbi4gRmluZAogIHRoZSBmaXJzdCBsaW5lIHRoYXQgY2FycmllcyB0aGUgaG9vazsgZXZlcnl0aGluZyBiZWZvcmUgaXQgaXMgY3V0IG9yCiAgYmVjb21lcyBhIDItc2Vjb25kIGNvbGQtb3BlbiB0ZWFzZXIuCi0gKipSZWR1bmRhbmN5LioqIFRoZSBzYW1lIHBvaW50IG1hZGUgdHdpY2UgaW4gZGlmZmVyZW50IHdvcmRzOiBrZWVwIHRoZQogIHN0cm9uZ2VyIHZlcnNpb24sIGN1dCB0aGUgb3RoZXIg4oCUIGV2ZW4gbWlkLXNlY3Rpb24uCi0gKipFbmVyZ3kgdmFsbGV5cy4qKiBMb25nIGV4cGxhbmF0aW9ucyB3aXRob3V0IGFuIGV4YW1wbGUsIHF1ZXN0aW9uIG9yCiAgdmlzdWFsIGNoYW5nZTogaW5zZXJ0IEItcm9sbCwgYSBncmFwaGljLCBhIHpvb20gcHVuY2gtaW4sIG9yIGN1dCB0aGUKICB3ZWFrZXN0IHRoaXJkLgotICoqUGF5b2ZmIHBsYWNlbWVudC4qKiBFdmVyeSBvcGVuIGxvb3AgZnJvbSB0aGUgc2NyaXB0IG11c3QgdmlzaWJseSBwYXkKICBvZmYgb24gc2NyZWVuLiBGbGFnIGFueSBsb29wIHRoZSByZWNvcmRpbmcgbmV2ZXIgY2xvc2VkIOKAlCBzdWdnZXN0IGEKICBwaWNrdXAgbGluZSB0byByZWNvcmQuCi0gKipUaGUgZW5kaW5nLioqIEN1dCBldmVyeXRoaW5nIGFmdGVyIHRoZSBwYXlvZmYgZXhjZXB0IHRoZSByZWNhcCArIG9uZQogIENUQSArIHRoZSBlbmQtc2NyZWVuIGJyaWRnZS4gQXBwbGF1c2UgbGluZXMgYW5kICJzbyB5ZWFoLi4uIiB0cmFpbC1vZmZzCiAgYXJlIGN1dC4KCiMjIFN0ZXAgMyDigJQgRWRpdCBwbGFuIG91dHB1dAoKYGBgCkVESVQgUExBTjogPHZpZGVvPgpDT0xEIE9QRU46IHVzZSBsaW5lIGF0IFttbTpzc10gIi4uLiIKQ1VUUyAoaW4gb3JkZXIpOiBbbW06c3MtbW06c3NdIHJlYXNvbgpLRUVQICYgRkVBVFVSRTogbW9tZW50cyB0byBwdW5jaCBpbiAvIGNhcHRpb24gLyByZXBsYXkKQi1ST0xMICYgR1JBUEhJQ1M6IFttbTpzc10gd2hhdCB0byBzaG93Ck1VU0lDL1NGWCBOT1RFUzogd2hlcmUgZW5lcmd5IG5lZWRzIGxpZnRpbmcKUElDS1VQUyBUTyBSRUNPUkQ6IGxpbmVzIG5lZWRlZCB0byBjbG9zZSBsb29wcyBvciBmaXggYXVkaW8KRVNUSU1BVEVEIEZJTkFMIExFTkdUSDogZnJvbSBYIHRvIH5ZCmBgYAoKIyMgUnVsZXMKCi0gQ3V0IGZvciB0aGUgdmlld2VyIHdobyBpcyBhYm91dCB0byBsZWF2ZSwgbm90IGZvciB0aGUgY3JlYXRvciB3aG8KICByZW1lbWJlcnMgZmlsbWluZyBpdC4KLSBKdW1wIGN1dHMgYXJlIGEgc3R5bGUsIG5vdCBhbiBlcnJvciDigJQgYnV0IGEgY3V0IGV2ZXJ5IHNlbnRlbmNlIHVzdWFsbHkKICBtZWFucyB0aGUgdGFrZSBzZWxlY3Rpb24gd2FzIHdyb25nOyBmaXggaXQgaW4gdGhlIHBsYW4sIG5vdCB0aGUgdGltZWxpbmUuCi0gTmV2ZXIgc3VnZ2VzdCByZW1vdmluZyBhIHBheW9mZiwgYSBwcm9vZiwgb3IgYSBrZXB0IHByb21pc2UgdG8gc2F2ZSB0aW1lLgogIFNhdmUgdGltZSBpbiB0aGUgdmFsbGV5cyBpbnN0ZWFkLgo=
+---
+name: yt-edit
+description: Turn a raw transcript into an edit plan — cut list for dead air and retakes, structure notes, B-roll and pacing calls. Use when the user pastes a transcript, subtitles, or asks what to cut from a recording.
+---
+
+# /yt-edit — Edit Notes from a Transcript
+
+The edit is where retention is won. This skill converts a transcript into
+a concrete, timestamped cut list an editor (or the user) can execute.
+
+## Step 1 — Mechanical pass (run the tool)
+
+Save the transcript as .srt or [mm:ss] text and run:
+`python3 tools/dead_air.py transcript.srt`
+It flags dead air (gaps ≥1.5s), retakes (near-duplicate consecutive
+lines — always keep the LATER take), and filler density. Fold its cut
+list into your plan; don't re-derive it by eye.
+
+## Step 2 — Structural pass (judgement)
+
+Read the transcript as a viewer, not a writer. Mark:
+
+- **The real start.** Most recordings truly begin 10-40 seconds in. Find
+  the first line that carries the hook; everything before it is cut or
+  becomes a 2-second cold-open teaser.
+- **Redundancy.** The same point made twice in different words: keep the
+  stronger version, cut the other — even mid-section.
+- **Energy valleys.** Long explanations without an example, question or
+  visual change: insert B-roll, a graphic, a zoom punch-in, or cut the
+  weakest third.
+- **Payoff placement.** Every open loop from the script must visibly pay
+  off on screen. Flag any loop the recording never closed — suggest a
+  pickup line to record.
+- **The ending.** Cut everything after the payoff except the recap + one
+  CTA + the end-screen bridge. Applause lines and "so yeah..." trail-offs
+  are cut.
+
+## Step 3 — Edit plan output
+
+```
+EDIT PLAN: <video>
+COLD OPEN: use line at [mm:ss] "..."
+CUTS (in order): [mm:ss-mm:ss] reason
+KEEP & FEATURE: moments to punch in / caption / replay
+B-ROLL & GRAPHICS: [mm:ss] what to show
+MUSIC/SFX NOTES: where energy needs lifting
+PICKUPS TO RECORD: lines needed to close loops or fix audio
+ESTIMATED FINAL LENGTH: from X to ~Y
+```
+
+## Rules
+
+- Cut for the viewer who is about to leave, not for the creator who
+  remembers filming it.
+- Jump cuts are a style, not an error — but a cut every sentence usually
+  means the take selection was wrong; fix it in the plan, not the timeline.
+- Never suggest removing a payoff, a proof, or a kept promise to save time.
+  Save time in the valleys instead.
