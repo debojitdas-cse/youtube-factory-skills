@@ -1,1 +1,57 @@
-LS0tCm5hbWU6IHl0LWFuYWx5dGljcwpkZXNjcmlwdGlvbjogUnVuIGEgcGVyZm9ybWFuY2UgcmV2aWV3IGxvb3Ag4oCUIHJlYWQgYSB2aWRlbydzIG9yIGNoYW5uZWwncyBudW1iZXJzLCBkaWFnbm9zZSB3aGF0IHRoZXkgbWVhbiwgYW5kIHNldCB0aGUgbmV4dCBleHBlcmltZW50LiBVc2Ugd2hlbiB0aGUgdXNlciBzaGFyZXMgYW5hbHl0aWNzLCBhc2tzIHdoeSBhIHZpZGVvIHVuZGVycGVyZm9ybWVkLCBvciB3YW50cyBhIHdlZWtseSByZXZpZXcuCi0tLQoKIyAveXQtYW5hbHl0aWNzIOKAlCBQZXJmb3JtYW5jZSBSZXZpZXcgTG9vcAoKTnVtYmVycyB3aXRob3V0IGEgZGVjaXNpb24gYXJlIGVudGVydGFpbm1lbnQuIEV2ZXJ5IHJldmlldyBlbmRzIGluIE9ORQpleHBlcmltZW50IGZvciB0aGUgbmV4dCB2aWRlby4KCiMjIFRoZSByZXZpZXcgKHBlciB2aWRlbywgYXQgNDhoIGFuZCA3ZCkKClJlYWQgaW4gZnVubmVsIG9yZGVyIOKAlCBlYWNoIG1ldHJpYyBkaWFnbm9zZXMgYSBkaWZmZXJlbnQgc3RhZ2U6CgoxLiAqKkltcHJlc3Npb25zIOKGkiBDVFIuKiogTG93IGltcHJlc3Npb25zID0gdGhlIHRvcGljIHdhc24ndCBwdXNoZWQKICAgKGF1ZGllbmNlL3RvcGljIHByb2JsZW0pLiBIZWFsdGh5IGltcHJlc3Npb25zICsgQ1RSIHVuZGVyIHRoZQogICBjaGFubmVsJ3Mgb3duIG5vcm0gPSBwYWNrYWdpbmcgcHJvYmxlbSDihpIgL3l0LXBhY2thZ2UsIGFuZCBjb25zaWRlcgogICB0aGUgcHJlLXBsYW5uZWQgdGl0bGUvdGh1bWJuYWlsIHN3YXAgKG9uZSBjaGFuZ2Ugb25seSwgdGhlbiB3YWl0IDQ4aCkuCjIuICoqQ1RSIOKGkiBmaXJzdC0zMC1zZWNvbmRzIHJldGVudGlvbi4qKiBHb29kIENUUiArIGEgY2xpZmYgYXQgMDozMCA9CiAgIHByb21pc2UgbWlzbWF0Y2g6IHRoZSBvcGVuaW5nIGRpZG4ndCBjb25maXJtIHRoZSBwYWNrYWdpbmcuIOKGkgogICAveXQtcmV0ZW50aW9uIGNsaWZmIDEuCjMuICoqUmV0ZW50aW9uIHNoYXBlLioqIFN0ZWFkeSBzbG9wZSA9IGhlYWx0aHkuIEEgc2luZ2xlIHNoYXJwIGRyb3AgPQogICBmaW5kIHRoYXQgdGltZXN0YW1wLCBuYW1lIHdoYXQgaGFwcGVucyB0aGVyZS4gQSBtaWQtdmlkZW8gc2FnID0KICAgcGFjaW5nLiBFbmQtc2NyZWVuIGNsaWNrcyBuZWFyIHplcm8gPSB3ZWFrIGJyaWRnZS4KNC4gKipUcmFmZmljIHNvdXJjZXMuKiogQnJvd3NlIHZzIHNlYXJjaCB2cyBzdWdnZXN0ZWQgdGVsbCB5b3Ugd2hpY2gKICAgZ2FtZSB0aGUgdmlkZW8gaXMgcGxheWluZzsganVkZ2UgaXQgYnkgdGhhdCBnYW1lJ3MgcnVsZXMgKHNlYXJjaCA9CiAgIGtleXdvcmQgY2xhcml0eTsgYnJvd3NlID0gcGFja2FnaW5nOyBzdWdnZXN0ZWQgPSB0b3BpYyBhZGphY2VuY3kpLgo1LiAqKlJldHVybmluZyB2cyBuZXcgdmlld2Vycy4qKiBOZXctaGVhdnkgPSBkaXNjb3Zlcnkgd29ya2VkLiBSZXR1cm5pbmcKICAgc2hhcmUgZmFsbGluZyBhY3Jvc3MgdmlkZW9zID0gdGhlIGNvcmUgYXVkaWVuY2UgaXMgZHJpZnRpbmcg4oCUIGEgdG9waWMKICAgcHJvYmxlbSwgbm90IGEgcGFja2FnaW5nIHByb2JsZW0uCgojIyBDaGFubmVsLWxldmVsICh3ZWVrbHkpCgotIFJ1biBgcHl0aG9uMyB0b29scy9vdXRsaWVyX2ZpbmRlci5weWAgb24gdGhlIHVwZGF0ZWQgdmlkZW8gQ1NWOgogIGRpZCB0aGlzIHdlZWsncyB2aWRlbyBiZWF0IHRoZSBtZWRpYW4/IERpZCB0aGUgbWVkaWFuIGl0c2VsZiBtb3ZlPwotIENvbXBhcmUgYWdhaW5zdCB0aGUgY2hhbm5lbCdzIE9XTiBiYXNlbGluZXMsIG5ldmVyIGFnYWluc3QgYW5vdGhlcgogIGNoYW5uZWwncyBzY3JlZW5zaG90cy4KLSBUcmFjayB0aGUgMyBudW1iZXJzIHRoYXQgbWF0dGVyIGZvciB0aGlzIGNoYW5uZWwncyBzdGFnZTogQ1RSLAogIGF2ZXJhZ2UgdmlldyBkdXJhdGlvbiAob3IgJSB2aWV3ZWQpLCBhbmQgcmV0dXJuaW5nLXZpZXdlciBzaGFyZS4KCiMjIE91dHB1dCBmb3JtYXQKCmBgYApSRVZJRVc6IDx2aWRlbz4gYXQgNDhoLzdkCkZVTk5FTDogaW1wcmVzc2lvbnMgXyB8IENUUiBfJSAoY2hhbm5lbCBub3JtIF8lKSB8IEFWRCBfIHwgdmVyZGljdCBwZXIgc3RhZ2UKRElBR05PU0lTOiB0aGUgb25lIHN0YWdlIHRoYXQgZmFpbGVkIGFuZCB0aGUgZXZpZGVuY2UKRVhQRVJJTUVOVCBGT1IgTkVYVCBWSURFTzogY2hhbmdlIGV4YWN0bHkgLi4uIGJlY2F1c2UgLi4uCldBVENILU9VVDogd2hhdCB3b3VsZCBwcm92ZSB0aGUgZXhwZXJpbWVudCB3cm9uZwpgYGAKCiMjIFJ1bGVzCgotIE5ldmVyIGRpYWdub3NlIGZyb20gb25lIG1ldHJpYywgYW5kIG5ldmVyIGZyb20gdGhlIGZpcnN0IDI0IGhvdXJzIG9mIGEKICBzbG93LWJ1cm4gc2VhcmNoIHZpZGVvLgotIENoYW5nZSBPTkUgdmFyaWFibGUgcGVyIGV4cGVyaW1lbnQgb3IgdGhlIHJlc3VsdCB0ZWFjaGVzIG5vdGhpbmcuCi0gU21hbGwgY2hhbm5lbHM6IGp1ZGdlIHRyZW5kcyBvdmVyIDUtMTAgdmlkZW9zLCBub3Qgc2luZ2xlIHVwbG9hZHMuCiAgVmFyaWFuY2UgaXMgbm90IHNpZ25hbC4K
+---
+name: yt-analytics
+description: Run a performance review loop — read a video's or channel's numbers, diagnose what they mean, and set the next experiment. Use when the user shares analytics, asks why a video underperformed, or wants a weekly review.
+---
+
+# /yt-analytics — Performance Review Loop
+
+Numbers without a decision are entertainment. Every review ends in ONE
+experiment for the next video.
+
+## The review (per video, at 48h and 7d)
+
+Read in funnel order — each metric diagnoses a different stage:
+
+1. **Impressions → CTR.** Low impressions = the topic wasn't pushed
+   (audience/topic problem). Healthy impressions + CTR under the
+   channel's own norm = packaging problem → /yt-package, and consider
+   the pre-planned title/thumbnail swap (one change only, then wait 48h).
+2. **CTR → first-30-seconds retention.** Good CTR + a cliff at 0:30 =
+   promise mismatch: the opening didn't confirm the packaging. →
+   /yt-retention cliff 1.
+3. **Retention shape.** Steady slope = healthy. A single sharp drop =
+   find that timestamp, name what happens there. A mid-video sag =
+   pacing. End-screen clicks near zero = weak bridge.
+4. **Traffic sources.** Browse vs search vs suggested tell you which
+   game the video is playing; judge it by that game's rules (search =
+   keyword clarity; browse = packaging; suggested = topic adjacency).
+5. **Returning vs new viewers.** New-heavy = discovery worked. Returning
+   share falling across videos = the core audience is drifting — a topic
+   problem, not a packaging problem.
+
+## Channel-level (weekly)
+
+- Run `python3 tools/outlier_finder.py` on the updated video CSV:
+  did this week's video beat the median? Did the median itself move?
+- Compare against the channel's OWN baselines, never against another
+  channel's screenshots.
+- Track the 3 numbers that matter for this channel's stage: CTR,
+  average view duration (or % viewed), and returning-viewer share.
+
+## Output format
+
+```
+REVIEW: <video> at 48h/7d
+FUNNEL: impressions _ | CTR _% (channel norm _%) | AVD _ | verdict per stage
+DIAGNOSIS: the one stage that failed and the evidence
+EXPERIMENT FOR NEXT VIDEO: change exactly ... because ...
+WATCH-OUT: what would prove the experiment wrong
+```
+
+## Rules
+
+- Never diagnose from one metric, and never from the first 24 hours of a
+  slow-burn search video.
+- Change ONE variable per experiment or the result teaches nothing.
+- Small channels: judge trends over 5-10 videos, not single uploads.
+  Variance is not signal.
