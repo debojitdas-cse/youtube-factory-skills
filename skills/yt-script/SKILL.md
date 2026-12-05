@@ -1,1 +1,64 @@
-LS0tCm5hbWU6IHl0LXNjcmlwdApkZXNjcmlwdGlvbjogV3JpdGUgYSBjb21wbGV0ZSBsb25nLWZvcm0gWW91VHViZSBzY3JpcHQg4oCUIGhvb2ssIHN0cnVjdHVyZSwgb3BlbiBsb29wcywgcGF5b2ZmIOKAlCBtYXRjaGVkIHRvIGEgdGFyZ2V0IGxlbmd0aC4gVXNlIHdoZW4gdGhlIHVzZXIgYXNrcyBmb3IgYSB2aWRlbyBzY3JpcHQsIGEgbmFycmF0aW9uIHNjcmlwdCwgb3Igd2FudHMgYW4gb3V0bGluZSB0dXJuZWQgaW50byBhIGZ1bGwgc2NyaXB0LgotLS0KCiMgL3l0LXNjcmlwdCDigJQgTG9uZy1Gb3JtIFNjcmlwdHdyaXRpbmcKCldyaXRlIHNjcmlwdHMgdGhhdCBhcmUgZmlsbWVkLCBub3QgcmVhZC4gRXZlcnkgbGluZSBtdXN0IHNvdW5kIG5hdHVyYWwKc3Bva2VuIGFsb3VkIGF0IH4xNTAgd29yZHMgcGVyIG1pbnV0ZS4KCiMjIEJlZm9yZSB3cml0aW5nCgpDb25maXJtIChvciBzdGF0ZSB5b3VyIGFzc3VtcHRpb25zKTogdG9waWMgKyBhbmdsZSwgdGFyZ2V0IGxlbmd0aCBpbgptaW51dGVzLCBhdWRpZW5jZSBsZXZlbCAoYmVnaW5uZXIvaW50ZXJtZWRpYXRlL2FkdmFuY2VkKSwgdG9uZSwgYW5kIHRoZQpPTkUgcHJvbWlzZSB0aGUgdmlkZW8gbWFrZXMuIElmIGEgaG9vayBpc24ndCBjaG9zZW4geWV0LCBydW4gL3l0LWhvb2tzCmZpcnN0IGFuZCB1c2UgdGhlIHdpbm5lciBhcyBsaW5lIDEuCgojIyBTdHJ1Y3R1cmUKCjEuICoqSG9vayAoMC0zMHMsIH43NSB3b3JkcykuKiogVGhlIGNob3NlbiBob29rLCB0aGVuIGEgcHJvbWlzZSBzdGFjazoKICAgd2hhdCB0aGV5J2xsIGxlYXJuLCB3aHkgaXQncyBjcmVkaWJsZSwgYW5kIG9uZSBvcGVuIGxvb3AgZm9yIGxhdGVyLgogICBOZXZlciBvcGVuIHdpdGggYSBncmVldGluZywgYSBsb2dvIGxpbmUsIG9yICJpbiB0aGlzIHZpZGVvIHdlIHdpbGwuLi4iCiAgIGJlZm9yZSB0aGUgaG9vayBoYXMgbGFuZGVkLgoyLiAqKlNldHVwICgzMC02MHMpLioqIFN0YWtlcyBhbmQgcm9hZG1hcDogd2h5IHRoaXMgbWF0dGVycyBub3csIHdoYXQgdGhlCiAgIHZpZGVvIHdpbGwgcHJvdmUsIGluIHdoYXQgb3JkZXIuIEtlZXAgaXQgdW5kZXIgMTAlIG9mIHRvdGFsIGxlbmd0aC4KMy4gKipCb2R5IHNlY3Rpb25zLioqIEVhY2ggc2VjdGlvbjogb25lIGlkZWEsIG9wZW5lZCB3aXRoIGEgbWluaS1ob29rIG9yCiAgIHF1ZXN0aW9uLCBjbG9zZWQgd2l0aCBhIGJyaWRnZSBpbnRvIHRoZSBuZXh0ICgiLi4uYnV0IHRoYXQgb25seSB3b3JrcwogICBpZi4uLiIpLiBBIHBhdHRlcm4gaW50ZXJydXB0IChxdWVzdGlvbiwgdHVybiwgZXhhbXBsZSwgcmV2ZWFsKSBhdCBsZWFzdAogICBldmVyeSA0NS02MCBzZWNvbmRzIG9mIHNwb2tlbiB0ZXh0Lgo0LiAqKk9wZW4gbG9vcHMuKiogUGxhbnQgMi0zIGxvb3BzIGluIHRoZSBmaXJzdCB0aGlyZDsgcGF5IGV2ZXJ5IG9uZSBvZmYuCiAgIFRyYWNrIHRoZW0gZXhwbGljaXRseSDigJQgYW4gdW5wYWlkIGxvb3AgcmVhZHMgYXMgYSBicm9rZW4gcHJvbWlzZS4KNS4gKipQYXlvZmYuKiogRGVsaXZlciB0aGUgdGl0bGUncyBwcm9taXNlIGNvbXBsZXRlbHkgYW5kIHZpc2libHkuIElmIHRoZQogICBob29rIHByb21pc2VkIGEgbnVtYmVyLCBhIHJlc3VsdCwgb3IgYSByZXZlYWwg4oCUIHNob3cgaXQsIGRvbid0IGltcGx5IGl0Lgo2LiAqKkNsb3NlIChsYXN0IDIwLTMwcykuKiogT25lLWxpbmUgcmVjYXAsIHRoZW4gYSBzaW5nbGUgY2FsbCB0byBhY3Rpb24sCiAgIHRoZW4gYW4gZW5kLXNjcmVlbiBicmlkZ2UgdG8gT05FIHNwZWNpZmljIG5leHQgdmlkZW8gKCJpZiB5b3UgbGlrZWQKICAgdGhpcywgdGhlIG5leHQgcGllY2UgaXMuLi4iKSwgbmV2ZXIgYSBnZW5lcmljICJsaWtlIGFuZCBzdWJzY3JpYmUiIHN0YWNrLgoKIyMgQ3JhZnQgcnVsZXMKCi0gV3JpdGUgZm9yIHRoZSBlYXI6IHNob3J0IHNlbnRlbmNlcywgY29udHJhY3Rpb25zLCBzcG9rZW4gdHJhbnNpdGlvbnMuCiAgUmVhZCBldmVyeSBwYXJhZ3JhcGggYWxvdWQgaW4geW91ciBoZWFkOyBpZiB5b3UnZCBydW4gb3V0IG9mIGJyZWF0aCwKICBzcGxpdCBpdC4KLSBDb25jcmV0ZSBiZWF0cyBhYnN0cmFjdDogbnVtYmVycywgbmFtZXMsIGV4YW1wbGVzLCBiZWZvcmUvYWZ0ZXIuCi0gQWx0ZXJuYXRlIHJoeXRobTogZXhwbGFuYXRpb24g4oaSIGV4YW1wbGUg4oaSIGltcGxpY2F0aW9uLiBOZXZlciB0aHJlZQogIGV4cGxhbmF0aW9uIGJsb2NrcyBpbiBhIHJvdy4KLSBNYXJrIHByb2R1Y3Rpb24gbm90ZXMgaW4gW2JyYWNrZXRzXTogW0ItUk9MTDogLi4uXSwgW09OIFNDUkVFTjogLi4uXSwKICBbUEFVU0VdLiBLZWVwIHRoZW0gb3V0IG9mIHRoZSBzcG9rZW4gdGV4dC4KLSBXb3JkIGNvdW50IHRhcmdldHM6IG1pbnV0ZXMgw5cgMTUwLiBTdGF0ZSB0aGUgZXN0aW1hdGUgYXQgdGhlIHRvcC4KCiMjIE91dHB1dCBmb3JtYXQKCmBgYApUSVRMRTogLi4uClRBUkdFVDogflggbWluICh+WSB3b3JkcykgfCBQUk9NSVNFOiAuLi4KWzAwOjAwXSBIT09LCi4uLgpbbW06c3NdIFNFQ1RJT04gTkFNRQouLi4KT1BFTiBMT09QUzogcGxhbnRlZCAtPiBwYWlkIG9mZiAoY2hlY2tsaXN0KQpgYGAKCkFmdGVyIGRyYWZ0aW5nLCBydW4gdGhlIGNvbXBhbmlvbiBhdWRpdDoKYHB5dGhvbjMgdG9vbHMvcmV0ZW50aW9uX2F1ZGl0LnB5IHNjcmlwdC50eHRgIGFuZCBmaXggd2hhdCBpdCBmbGFncwpiZWZvcmUgcHJlc2VudGluZyB0aGUgc2NyaXB0IGFzIGZpbmFsLgo=
+---
+name: yt-script
+description: Write a complete long-form YouTube script — hook, structure, open loops, payoff — matched to a target length. Use when the user asks for a video script, a narration script, or wants an outline turned into a full script.
+---
+
+# /yt-script — Long-Form Scriptwriting
+
+Write scripts that are filmed, not read. Every line must sound natural
+spoken aloud at ~150 words per minute.
+
+## Before writing
+
+Confirm (or state your assumptions): topic + angle, target length in
+minutes, audience level (beginner/intermediate/advanced), tone, and the
+ONE promise the video makes. If a hook isn't chosen yet, run /yt-hooks
+first and use the winner as line 1.
+
+## Structure
+
+1. **Hook (0-30s, ~75 words).** The chosen hook, then a promise stack:
+   what they'll learn, why it's credible, and one open loop for later.
+   Never open with a greeting, a logo line, or "in this video we will..."
+   before the hook has landed.
+2. **Setup (30-60s).** Stakes and roadmap: why this matters now, what the
+   video will prove, in what order. Keep it under 10% of total length.
+3. **Body sections.** Each section: one idea, opened with a mini-hook or
+   question, closed with a bridge into the next ("...but that only works
+   if..."). A pattern interrupt (question, turn, example, reveal) at least
+   every 45-60 seconds of spoken text.
+4. **Open loops.** Plant 2-3 loops in the first third; pay every one off.
+   Track them explicitly — an unpaid loop reads as a broken promise.
+5. **Payoff.** Deliver the title's promise completely and visibly. If the
+   hook promised a number, a result, or a reveal — show it, don't imply it.
+6. **Close (last 20-30s).** One-line recap, then a single call to action,
+   then an end-screen bridge to ONE specific next video ("if you liked
+   this, the next piece is..."), never a generic "like and subscribe" stack.
+
+## Craft rules
+
+- Write for the ear: short sentences, contractions, spoken transitions.
+  Read every paragraph aloud in your head; if you'd run out of breath,
+  split it.
+- Concrete beats abstract: numbers, names, examples, before/after.
+- Alternate rhythm: explanation → example → implication. Never three
+  explanation blocks in a row.
+- Mark production notes in [brackets]: [B-ROLL: ...], [ON SCREEN: ...],
+  [PAUSE]. Keep them out of the spoken text.
+- Word count targets: minutes × 150. State the estimate at the top.
+
+## Output format
+
+```
+TITLE: ...
+TARGET: ~X min (~Y words) | PROMISE: ...
+[00:00] HOOK
+...
+[mm:ss] SECTION NAME
+...
+OPEN LOOPS: planted -> paid off (checklist)
+```
+
+After drafting, run the companion audit:
+`python3 tools/retention_audit.py script.txt` and fix what it flags
+before presenting the script as final.
