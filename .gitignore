@@ -1,1 +1,8 @@
-X19weWNhY2hlX18vCioucHljCi5weXRlc3RfY2FjaGUvCi52ZW52Lwp2ZW52LwouZW52CioubG9jYWwKLkRTX1N0b3JlCg==
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+.env
+*.local
+.DS_Store
