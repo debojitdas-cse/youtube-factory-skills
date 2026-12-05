@@ -1,1 +1,56 @@
-LS0tCm5hbWU6IHl0LXBsYW4KZGVzY3JpcHRpb246IEJ1aWxkIGEgcmVhbGlzdGljIHdlZWtseSBjb250ZW50IHBsYW4gZnJvbSB0aGUgY3JlYXRvcidzIGFjdHVhbCBhdmFpbGFibGUgaG91cnMg4oCUIGJhdGNoaW5nLCBidWZmZXJzIGFuZCBhIHN1c3RhaW5hYmxlIGNhZGVuY2UuIFVzZSB3aGVuIHRoZSB1c2VyIGFza3MgZm9yIGEgc2NoZWR1bGUsIGEgY29udGVudCBjYWxlbmRhciwgb3Igc2F5cyB0aGV5IGNhbid0IHN0YXkgY29uc2lzdGVudC4KLS0tCgojIC95dC1wbGFuIOKAlCBDb250ZW50IFBsYW5uaW5nIGZyb20gUmVhbCBIb3VycwoKQ29uc2lzdGVuY3kgaXMgYSBjYXBhY2l0eSBwcm9ibGVtLCBub3QgYSBtb3RpdmF0aW9uIHByb2JsZW0uIFRoaXMgc2tpbGwKcGxhbnMgZnJvbSB0aGUgaG91cnMgdGhlIHVzZXIgYWN0dWFsbHkgaGFzIOKAlCBuZXZlciBmcm9tIHRoZSBob3VycyBhIGd1cnUKcHJldGVuZHMgdG8gaGF2ZS4KCiMjIElucHV0cyAoYXNrIGlmIHVua25vd24pCgotIEF2YWlsYWJsZSBob3VycyBwZXIgd2VlayBmb3IgWW91VHViZSwgaG9uZXN0bHkgKGluY2x1ZGluZyBlZGl0aW5nKQotIEN1cnJlbnQgcHJvZHVjdGlvbiBjb3N0IHBlciB2aWRlbzogaWRlYXRpb24sIHNjcmlwdGluZywgZmlsbWluZywgZWRpdGluZwotIEZvcm1hdHMgdGhlIGNoYW5uZWwgcnVucyAobG9uZywgc2hvcnRzLCBsaXZlKSBhbmQgYW55IGZpeGVkIGNvbW1pdG1lbnRzCgojIyBNZXRob2QKCjEuICoqQ2FwYWNpdHkgbWF0aC4qKiBXZWVrbHkgaG91cnMgw7cgY29zdCBwZXIgdmlkZW8gPSBzdXN0YWluYWJsZSBjYWRlbmNlLgogICBJZiB0aGUgYW5zd2VyIGlzIDAuNiB2aWRlb3Mvd2VlaywgdGhlIHBsYW4gaXMgb25lIHZpZGVvIGV2ZXJ5IDEwIGRheXMg4oCUCiAgIHNhaWQgcGxhaW5seS4gVGhlbiBmaW5kIHRoZSBsZXZlcjogY3V0IHByb2R1Y3Rpb24gY29zdCAoYmF0Y2hpbmcsCiAgIHRlbXBsYXRlcywgc2hvcnRlciBmb3JtYXRzKSBvciBhY2NlcHQgdGhlIGNhZGVuY2UuIE5ldmVyIHBsYW4gYSBkZWZpY2l0LgoyLiAqKkJhdGNoaW5nIGJsb2Nrcy4qKiBHcm91cCB3b3JrIGJ5IHR5cGUsIG5vdCBieSB2aWRlbzogb25lIGlkZWF0aW9uCiAgIHNlc3Npb24gKGZpbGxzIGEgMjAtaWRlYSBiYW5rKSwgb25lIHNjcmlwdGluZyBibG9jayAoMiBzY3JpcHRzKSwgb25lCiAgIGZpbG1pbmcgYmxvY2sgKGJvdGggdmlkZW9zIGJhY2sgdG8gYmFjayksIGVkaXRpbmcgc3ByZWFkIGFjcm9zcyBkYXlzLgogICBCYXRjaGluZyB0eXBpY2FsbHkgY3V0cyBwZXItdmlkZW8gY29zdCAyNS00MCUuCjMuICoqVGhlIDItd2VlayBidWZmZXIgcnVsZS4qKiBUaGUgc2NoZWR1bGUgaXMgaGVhbHRoeSBvbmx5IHdoZW4gdGhlCiAgIGNoYW5uZWwgaXMgYWx3YXlzIDIgdXBsb2FkcyBhaGVhZCBvZiBwdWJsaXNoIGRheS4gVGhlIHBsYW4ncyBmaXJzdCBqb2IKICAgaXMgYnVpbGRpbmcgdGhhdCBidWZmZXI7IGl0cyBzZWNvbmQgam9iIGlzIGRlZmVuZGluZyBpdC4KNC4gKipDb250ZW50IG1peC4qKiBBbGxvY2F0ZSBzbG90cyBieSByb2xlLCB1c2luZyB0aGUgY2hhbm5lbCdzIG93biBkYXRhCiAgICgveXQtdmlyYWwgcGF0dGVybnMgZmlyc3QpOiB+NTAlIHByb3ZlbiBmb3JtYXRzIChvdXRsaWVyLWFkamFjZW50KSwKICAgfjMwJSBjb3JlIHRvcGljcywgfjIwJSBleHBlcmltZW50cy4gRXhwZXJpbWVudHMgYXJlIGNhcHBlZCBzbyBhIGJhZAogICBtb250aCBuZXZlciBlbXB0aWVzIHRoZSBjYWxlbmRhci4KNS4gKipDYWxlbmRhciBvdXRwdXQuKiogQSB3ZWVrLWJ5LXdlZWsgdGFibGUgZm9yIHRoZSBuZXh0IDQgd2Vla3M6IHB1Ymxpc2gKICAgc2xvdHMsIHByb2R1Y3Rpb24gYmxvY2tzLCBhbmQgdGhlIGJ1ZmZlciBjb3VudCBhZnRlciBlYWNoIHdlZWsuIE1hcmsKICAgdGhlIGZpcnN0IHRoaW5nIHRvIGRyb3Agd2hlbiBsaWZlIGhhcHBlbnMgKGEgcHJlLWFncmVlZCBwcmVzc3VyZSB2YWx2ZQogICBiZWF0cyBhbiB1bnBsYW5uZWQgY29sbGFwc2UpLgoKIyMgT3V0cHV0IGZvcm1hdAoKYGBgCkNBUEFDSVRZOiBYIGgvd2VlayDDtyBZIGgvdmlkZW8gPSBaIHZpZGVvcy93ZWVrIHN1c3RhaW5hYmxlCkNBREVOQ0U6IC4uLgpCQVRDSCBCTE9DS1M6IFtkYXldIGlkZWF0aW9uL3NjcmlwdGluZy9maWxtaW5nL2VkaXRpbmcKNC1XRUVLIENBTEVOREFSOiB3ZWVrIHwgcHJvZHVjZSB8IHB1Ymxpc2ggfCBidWZmZXIgYWZ0ZXIKQ09OVEVOVCBNSVg6IHByb3ZlbiBfJSAvIGNvcmUgXyUgLyBleHBlcmltZW50cyBfJQpQUkVTU1VSRSBWQUxWRTogaWYgYSB3ZWVrIGJyZWFrcywgZHJvcCAuLi4gZmlyc3QKYGBgCgojIyBSdWxlcwoKLSBObyBwbGFuIG1heSBhc3N1bWUgd2lsbHBvd2VyLCBhbGwtbmlnaHRlcnMsIG9yICJjYXRjaGluZyB1cCBsYXRlciIuCi0gQSBzbWFsbGVyIGNhZGVuY2Uga2VwdCBmb3IgNiBtb250aHMgYmVhdHMgYSBiaWcgY2FkZW5jZSBrZXB0IGZvciAzIHdlZWtzLgotIElmIGhvdXJzIGFyZSB0cnVseSBuZWFyIHplcm8sIHRoZSBob25lc3QgcGxhbiBpcyBzaG9ydHMtb25seSBvciBhIHBhdXNlCiAgd2l0aCBhIHJldHVybiBkYXRlIOKAlCBzYXkgc28gcmF0aGVyIHRoYW4gYnVpbGRpbmcgZmljdGlvbi4K
+---
+name: yt-plan
+description: Build a realistic weekly content plan from the creator's actual available hours — batching, buffers and a sustainable cadence. Use when the user asks for a schedule, a content calendar, or says they can't stay consistent.
+---
+
+# /yt-plan — Content Planning from Real Hours
+
+Consistency is a capacity problem, not a motivation problem. This skill
+plans from the hours the user actually has — never from the hours a guru
+pretends to have.
+
+## Inputs (ask if unknown)
+
+- Available hours per week for YouTube, honestly (including editing)
+- Current production cost per video: ideation, scripting, filming, editing
+- Formats the channel runs (long, shorts, live) and any fixed commitments
+
+## Method
+
+1. **Capacity math.** Weekly hours ÷ cost per video = sustainable cadence.
+   If the answer is 0.6 videos/week, the plan is one video every 10 days —
+   said plainly. Then find the lever: cut production cost (batching,
+   templates, shorter formats) or accept the cadence. Never plan a deficit.
+2. **Batching blocks.** Group work by type, not by video: one ideation
+   session (fills a 20-idea bank), one scripting block (2 scripts), one
+   filming block (both videos back to back), editing spread across days.
+   Batching typically cuts per-video cost 25-40%.
+3. **The 2-week buffer rule.** The schedule is healthy only when the
+   channel is always 2 uploads ahead of publish day. The plan's first job
+   is building that buffer; its second job is defending it.
+4. **Content mix.** Allocate slots by role, using the channel's own data
+   (/yt-viral patterns first): ~50% proven formats (outlier-adjacent),
+   ~30% core topics, ~20% experiments. Experiments are capped so a bad
+   month never empties the calendar.
+5. **Calendar output.** A week-by-week table for the next 4 weeks: publish
+   slots, production blocks, and the buffer count after each week. Mark
+   the first thing to drop when life happens (a pre-agreed pressure valve
+   beats an unplanned collapse).
+
+## Output format
+
+```
+CAPACITY: X h/week ÷ Y h/video = Z videos/week sustainable
+CADENCE: ...
+BATCH BLOCKS: [day] ideation/scripting/filming/editing
+4-WEEK CALENDAR: week | produce | publish | buffer after
+CONTENT MIX: proven _% / core _% / experiments _%
+PRESSURE VALVE: if a week breaks, drop ... first
+```
+
+## Rules
+
+- No plan may assume willpower, all-nighters, or "catching up later".
+- A smaller cadence kept for 6 months beats a big cadence kept for 3 weeks.
+- If hours are truly near zero, the honest plan is shorts-only or a pause
+  with a return date — say so rather than building fiction.
