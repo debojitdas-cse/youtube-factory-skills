@@ -1,1 +1,92 @@
-IzEgIFsgNjEvMTAwXSAgSSB3YXN0ZWQgJDQsMDAwIG9uIEZhY2Vib29rIGFkcyBiZWZvcmUgSSBsZWFybmVkIHRoaXMgb25lIHRoaW5nCiAgICAgIGN1cmlvc2l0eV9nYXAgICAgMjUgIG9wZW4tbG9vcCBwaHJhc2luZzogWyd0aGlzIG9uZSB0aGluZycsICdiZWZvcmUgaSBsZWFybmVkJywgJ2xlYXJuZWQgdGhpcyddCiAgICAgIHNwZWNpZmljaXR5ICAgICAgMTYgIGNvbmNyZXRlIGZpZ3VyZXM6IFsnJDQsMDAwICddCiAgICAgIGF1ZGllbmNlICAgICAgICAgIDAgIGRvZXMgbm90IGFkZHJlc3MgdGhlIHZpZXdlciBvciBhIG5hbWVkIGF1ZGllbmNlCiAgICAgIHRlbnNpb24gICAgICAgICAgMTAgIHRlbnNpb24gd29yZHM6IFsnd2FzdGUnLCAnd2FzdGVkJ10KICAgICAgcG93ZXJfd29yZHMgICAgICAgMCAgbm8gcG93ZXIgd29yZHMKICAgICAgbGVuZ3RoICAgICAgICAgICAxMCAgMTIgd29yZHMg4oCUIGluIHRoZSA1LTEyIHN3ZWV0IHNwb3QKICAgICAgcXVlc3Rpb24gICAgICAgICAgMCAgc3RhdGVtZW50IGZvcm0KCiMyICBbIDU5LzEwMF0gIFdoYXQgaGFwcGVucyB3aGVuIHlvdSB1cGxvYWQgZXZlcnkgZGF5IGZvciAzMCBkYXlzPwogICAgICBjdXJpb3NpdHlfZ2FwICAgIDE1ICBvcGVuLWxvb3AgcGhyYXNpbmc6IFsnd2hhdCBoYXBwZW5zIHdoZW4nXQogICAgICBzcGVjaWZpY2l0eSAgICAgIDEyICBjb25jcmV0ZSBmaWd1cmVzOiBbJzMwIGRheXMnXQogICAgICBhdWRpZW5jZSAgICAgICAgIDE1ICBzcGVha3MgZGlyZWN0bHkgdG8gdGhlIHZpZXdlciAoJ3lvdScpCiAgICAgIHRlbnNpb24gICAgICAgICAgIDAgIG5vIG5lZ2F0aW9uLCBtaXN0YWtlIG9yIGNvbnRyYXN0CiAgICAgIHBvd2VyX3dvcmRzICAgICAgIDIgIHBvd2VyIHdvcmRzOiBbJ2V2ZXJ5J10KICAgICAgbGVuZ3RoICAgICAgICAgICAxMCAgMTAgd29yZHMg4oCUIGluIHRoZSA1LTEyIHN3ZWV0IHNwb3QKICAgICAgcXVlc3Rpb24gICAgICAgICAgNSAgcXVlc3Rpb24gZm9ybSBpbnZpdGVzIGFuIGFuc3dlcgoKIzMgIFsgNTMvMTAwXSAgU3RvcCBtYWtpbmcgdGhpcyBtaXN0YWtlIGluIHlvdXIgZmlyc3QgMTAgc2Vjb25kcwogICAgICBjdXJpb3NpdHlfZ2FwICAgICAwICBubyBvcGVuLWxvb3AgcGhyYXNpbmcKICAgICAgc3BlY2lmaWNpdHkgICAgICAxMiAgY29uY3JldGUgZmlndXJlczogWycxMCBzZWNvbmRzJ10KICAgICAgYXVkaWVuY2UgICAgICAgICAxNSAgc3BlYWtzIGRpcmVjdGx5IHRvIHRoZSB2aWV3ZXIgKCd5b3UnKQogICAgICB0ZW5zaW9uICAgICAgICAgIDEwICB0ZW5zaW9uIHdvcmRzOiBbJ3N0b3AnLCAnbWlzdGFrZSddCiAgICAgIHBvd2VyX3dvcmRzICAgICAgIDYgIHBvd2VyIHdvcmRzOiBbJ2ZpcnN0JywgJ21pc3Rha2UnLCAnc3RvcCddCiAgICAgIGxlbmd0aCAgICAgICAgICAgMTAgIDkgd29yZHMg4oCUIGluIHRoZSA1LTEyIHN3ZWV0IHNwb3QKICAgICAgcXVlc3Rpb24gICAgICAgICAgMCAgc3RhdGVtZW50IGZvcm0KCiM0ICBbIDQyLzEwMF0gIFdoeSB5b3VyIHRpdGxlcyBmYWlsIOKAlCBhbmQgdGhlIDEwLXNlY29uZCBmaXgKICAgICAgY3VyaW9zaXR5X2dhcCAgICAgMCAgbm8gb3Blbi1sb29wIHBocmFzaW5nCiAgICAgIHNwZWNpZmljaXR5ICAgICAgMTIgIGNvbmNyZXRlIGZpZ3VyZXM6IFsnMTAnXQogICAgICBhdWRpZW5jZSAgICAgICAgIDE1ICBzcGVha3MgZGlyZWN0bHkgdG8gdGhlIHZpZXdlciAoJ3lvdScpCiAgICAgIHRlbnNpb24gICAgICAgICAgIDUgIHRlbnNpb24gd29yZHM6IFsnZmFpbCddCiAgICAgIHBvd2VyX3dvcmRzICAgICAgIDAgIG5vIHBvd2VyIHdvcmRzCiAgICAgIGxlbmd0aCAgICAgICAgICAgMTAgIDkgd29yZHMg4oCUIGluIHRoZSA1LTEyIHN3ZWV0IHNwb3QKICAgICAgcXVlc3Rpb24gICAgICAgICAgMCAgc3RhdGVtZW50IGZvcm0KCiM1ICBbIDM3LzEwMF0gIE5vYm9keSB0ZWxscyBiZWdpbm5lcnMgdGhlIHJlYWwgcmVhc29uIHRoZWlyIHZpZGVvcyBnZXQgbm8gdmlld3MKICAgICAgY3VyaW9zaXR5X2dhcCAgICAxNSAgb3Blbi1sb29wIHBocmFzaW5nOiBbJ3RoZSByZWFsIHJlYXNvbiddCiAgICAgIHNwZWNpZmljaXR5ICAgICAgIDAgIG5vIG51bWJlcnMgb3IgY29uY3JldGUgZmlndXJlcwogICAgICBhdWRpZW5jZSAgICAgICAgIDEwICBuYW1lcyBhIHNwZWNpZmljIGF1ZGllbmNlCiAgICAgIHRlbnNpb24gICAgICAgICAgIDAgIG5vIG5lZ2F0aW9uLCBtaXN0YWtlIG9yIGNvbnRyYXN0CiAgICAgIHBvd2VyX3dvcmRzICAgICAgIDIgIHBvd2VyIHdvcmRzOiBbJ3JlYWwnXQogICAgICBsZW5ndGggICAgICAgICAgIDEwICAxMSB3b3JkcyDigJQgaW4gdGhlIDUtMTIgc3dlZXQgc3BvdAogICAgICBxdWVzdGlvbiAgICAgICAgICAwICBzdGF0ZW1lbnQgZm9ybQoKIzYgIFsgMzIvMTAwXSAgVGhlIHRydXRoIGFib3V0IHRoZSBhbGdvcml0aG0gbm9ib2R5IHRhbGtzIGFib3V0CiAgICAgIGN1cmlvc2l0eV9nYXAgICAgMjAgIG9wZW4tbG9vcCBwaHJhc2luZzogWyd0aGUgdHJ1dGggYWJvdXQnLCAnbm9ib2R5IHRhbGtzIGFib3V0J10KICAgICAgc3BlY2lmaWNpdHkgICAgICAgMCAgbm8gbnVtYmVycyBvciBjb25jcmV0ZSBmaWd1cmVzCiAgICAgIGF1ZGllbmNlICAgICAgICAgIDAgIGRvZXMgbm90IGFkZHJlc3MgdGhlIHZpZXdlciBvciBhIG5hbWVkIGF1ZGllbmNlCiAgICAgIHRlbnNpb24gICAgICAgICAgIDAgIG5vIG5lZ2F0aW9uLCBtaXN0YWtlIG9yIGNvbnRyYXN0CiAgICAgIHBvd2VyX3dvcmRzICAgICAgIDIgIHBvd2VyIHdvcmRzOiBbJ3RydXRoJ10KICAgICAgbGVuZ3RoICAgICAgICAgICAxMCAgOCB3b3JkcyDigJQgaW4gdGhlIDUtMTIgc3dlZXQgc3BvdAogICAgICBxdWVzdGlvbiAgICAgICAgICAwICBzdGF0ZW1lbnQgZm9ybQoKIzcgIFsgMjgvMTAwXSAgNSBwcm92ZW4gaG9va3MgdGhhdCBkb3VibGVkIG15IHdhdGNoIHRpbWUgaW4gMiB3ZWVrcwogICAgICBjdXJpb3NpdHlfZ2FwICAgICAwICBubyBvcGVuLWxvb3AgcGhyYXNpbmcKICAgICAgc3BlY2lmaWNpdHkgICAgICAxNiAgY29uY3JldGUgZmlndXJlczogWyc1ICcsICcyIHdlZWtzJ10KICAgICAgYXVkaWVuY2UgICAgICAgICAgMCAgZG9lcyBub3QgYWRkcmVzcyB0aGUgdmlld2VyIG9yIGEgbmFtZWQgYXVkaWVuY2UKICAgICAgdGVuc2lvbiAgICAgICAgICAgMCAgbm8gbmVnYXRpb24sIG1pc3Rha2Ugb3IgY29udHJhc3QKICAgICAgcG93ZXJfd29yZHMgICAgICAgMiAgcG93ZXIgd29yZHM6IFsncHJvdmVuJ10KICAgICAgbGVuZ3RoICAgICAgICAgICAxMCAgMTEgd29yZHMg4oCUIGluIHRoZSA1LTEyIHN3ZWV0IHNwb3QKICAgICAgcXVlc3Rpb24gICAgICAgICAgMCAgc3RhdGVtZW50IGZvcm0KCiM4ICBbIDIwLzEwMF0gIE15IG1vcm5pbmcgcm91dGluZSBhcyBhIGNyZWF0b3IKICAgICAgY3VyaW9zaXR5X2dhcCAgICAgMCAgbm8gb3Blbi1sb29wIHBocmFzaW5nCiAgICAgIHNwZWNpZmljaXR5ICAgICAgIDAgIG5vIG51bWJlcnMgb3IgY29uY3JldGUgZmlndXJlcwogICAgICBhdWRpZW5jZSAgICAgICAgIDEwICBuYW1lcyBhIHNwZWNpZmljIGF1ZGllbmNlCiAgICAgIHRlbnNpb24gICAgICAgICAgIDAgIG5vIG5lZ2F0aW9uLCBtaXN0YWtlIG9yIGNvbnRyYXN0CiAgICAgIHBvd2VyX3dvcmRzICAgICAgIDAgIG5vIHBvd2VyIHdvcmRzCiAgICAgIGxlbmd0aCAgICAgICAgICAgMTAgIDYgd29yZHMg4oCUIGluIHRoZSA1LTEyIHN3ZWV0IHNwb3QKICAgICAgcXVlc3Rpb24gICAgICAgICAgMCAgc3RhdGVtZW50IGZvcm0KCiM5ICBbICA2LzEwMF0gIEhvdyB0byBlZGl0IHZpZGVvcwogICAgICBjdXJpb3NpdHlfZ2FwICAgICAwICBubyBvcGVuLWxvb3AgcGhyYXNpbmcKICAgICAgc3BlY2lmaWNpdHkgICAgICAgMCAgbm8gbnVtYmVycyBvciBjb25jcmV0ZSBmaWd1cmVzCiAgICAgIGF1ZGllbmNlICAgICAgICAgIDAgIGRvZXMgbm90IGFkZHJlc3MgdGhlIHZpZXdlciBvciBhIG5hbWVkIGF1ZGllbmNlCiAgICAgIHRlbnNpb24gICAgICAgICAgIDAgIG5vIG5lZ2F0aW9uLCBtaXN0YWtlIG9yIGNvbnRyYXN0CiAgICAgIHBvd2VyX3dvcmRzICAgICAgIDAgIG5vIHBvd2VyIHdvcmRzCiAgICAgIGxlbmd0aCAgICAgICAgICAgIDYgIDQgd29yZHMg4oCUIHdvcmthYmxlIGJ1dCBub3QgaWRlYWwKICAgICAgcXVlc3Rpb24gICAgICAgICAgMCAgc3RhdGVtZW50IGZvcm0KCiMxMCAgWyAgMS8xMDBdICBXZWxjb21lIGJhY2sgdG8gdGhlIGNoYW5uZWwsIGluIHRoaXMgdmlkZW8gd2Ugd2lsbCB0YWxrIGFib3V0IGVkaXRpbmcKICAgICAgY3VyaW9zaXR5X2dhcCAgICAgMCAgbm8gb3Blbi1sb29wIHBocmFzaW5nCiAgICAgIHNwZWNpZmljaXR5ICAgICAgIDAgIG5vIG51bWJlcnMgb3IgY29uY3JldGUgZmlndXJlcwogICAgICBhdWRpZW5jZSAgICAgICAgICAwICBkb2VzIG5vdCBhZGRyZXNzIHRoZSB2aWV3ZXIgb3IgYSBuYW1lZCBhdWRpZW5jZQogICAgICB0ZW5zaW9uICAgICAgICAgICAwICBubyBuZWdhdGlvbiwgbWlzdGFrZSBvciBjb250cmFzdAogICAgICBwb3dlcl93b3JkcyAgICAgICAwICBubyBwb3dlciB3b3JkcwogICAgICBsZW5ndGggICAgICAgICAgICA2ICAxMyB3b3JkcyDigJQgd29ya2FibGUgYnV0IG5vdCBpZGVhbAogICAgICBxdWVzdGlvbiAgICAgICAgICAwICBzdGF0ZW1lbnQgZm9ybQogICAgICBnZW5lcmljX3BlbmFsdHkgIC01ICBnZW5lcmljIGZpbGxlciB3b3JkczogWyd2aWRlbyddCgpUb3AgaG9vazogIkkgd2FzdGVkICQ0LDAwMCBvbiBGYWNlYm9vayBhZHMgYmVmb3JlIEkgbGVhcm5lZCB0aGlzIG9uZSB0aGluZyIgKDYxLzEwMCkK
+#1  [ 61/100]  I wasted $4,000 on Facebook ads before I learned this one thing
+      curiosity_gap    25  open-loop phrasing: ['this one thing', 'before i learned', 'learned this']
+      specificity      16  concrete figures: ['$4,000 ']
+      audience          0  does not address the viewer or a named audience
+      tension          10  tension words: ['waste', 'wasted']
+      power_words       0  no power words
+      length           10  12 words — in the 5-12 sweet spot
+      question          0  statement form
+
+#2  [ 59/100]  What happens when you upload every day for 30 days?
+      curiosity_gap    15  open-loop phrasing: ['what happens when']
+      specificity      12  concrete figures: ['30 days']
+      audience         15  speaks directly to the viewer ('you')
+      tension           0  no negation, mistake or contrast
+      power_words       2  power words: ['every']
+      length           10  10 words — in the 5-12 sweet spot
+      question          5  question form invites an answer
+
+#3  [ 53/100]  Stop making this mistake in your first 10 seconds
+      curiosity_gap     0  no open-loop phrasing
+      specificity      12  concrete figures: ['10 seconds']
+      audience         15  speaks directly to the viewer ('you')
+      tension          10  tension words: ['stop', 'mistake']
+      power_words       6  power words: ['first', 'mistake', 'stop']
+      length           10  9 words — in the 5-12 sweet spot
+      question          0  statement form
+
+#4  [ 42/100]  Why your titles fail — and the 10-second fix
+      curiosity_gap     0  no open-loop phrasing
+      specificity      12  concrete figures: ['10']
+      audience         15  speaks directly to the viewer ('you')
+      tension           5  tension words: ['fail']
+      power_words       0  no power words
+      length           10  9 words — in the 5-12 sweet spot
+      question          0  statement form
+
+#5  [ 37/100]  Nobody tells beginners the real reason their videos get no views
+      curiosity_gap    15  open-loop phrasing: ['the real reason']
+      specificity       0  no numbers or concrete figures
+      audience         10  names a specific audience
+      tension           0  no negation, mistake or contrast
+      power_words       2  power words: ['real']
+      length           10  11 words — in the 5-12 sweet spot
+      question          0  statement form
+
+#6  [ 32/100]  The truth about the algorithm nobody talks about
+      curiosity_gap    20  open-loop phrasing: ['the truth about', 'nobody talks about']
+      specificity       0  no numbers or concrete figures
+      audience          0  does not address the viewer or a named audience
+      tension           0  no negation, mistake or contrast
+      power_words       2  power words: ['truth']
+      length           10  8 words — in the 5-12 sweet spot
+      question          0  statement form
+
+#7  [ 28/100]  5 proven hooks that doubled my watch time in 2 weeks
+      curiosity_gap     0  no open-loop phrasing
+      specificity      16  concrete figures: ['5 ', '2 weeks']
+      audience          0  does not address the viewer or a named audience
+      tension           0  no negation, mistake or contrast
+      power_words       2  power words: ['proven']
+      length           10  11 words — in the 5-12 sweet spot
+      question          0  statement form
+
+#8  [ 20/100]  My morning routine as a creator
+      curiosity_gap     0  no open-loop phrasing
+      specificity       0  no numbers or concrete figures
+      audience         10  names a specific audience
+      tension           0  no negation, mistake or contrast
+      power_words       0  no power words
+      length           10  6 words — in the 5-12 sweet spot
+      question          0  statement form
+
+#9  [  6/100]  How to edit videos
+      curiosity_gap     0  no open-loop phrasing
+      specificity       0  no numbers or concrete figures
+      audience          0  does not address the viewer or a named audience
+      tension           0  no negation, mistake or contrast
+      power_words       0  no power words
+      length            6  4 words — workable but not ideal
+      question          0  statement form
+
+#10  [  1/100]  Welcome back to the channel, in this video we will talk about editing
+      curiosity_gap     0  no open-loop phrasing
+      specificity       0  no numbers or concrete figures
+      audience          0  does not address the viewer or a named audience
+      tension           0  no negation, mistake or contrast
+      power_words       0  no power words
+      length            6  13 words — workable but not ideal
+      question          0  statement form
+      generic_penalty  -5  generic filler words: ['video']
+
+Top hook: "I wasted $4,000 on Facebook ads before I learned this one thing" (61/100)
