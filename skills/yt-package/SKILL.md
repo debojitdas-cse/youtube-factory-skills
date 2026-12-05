@@ -1,1 +1,59 @@
-LS0tCm5hbWU6IHl0LXBhY2thZ2UKZGVzY3JpcHRpb246IFBhY2thZ2UgYSB2aWRlbyDigJQgdGl0bGUgYW5kIHRodW1ibmFpbCBkZXNpZ25lZCBhcyBvbmUgdW5pdCwgd2l0aCBkdXBsaWNhdGlvbiBjaGVja3MuIFVzZSB3aGVuIHRoZSB1c2VyIGhhcyBhIHZpZGVvIGlkZWEgb3Igc2NyaXB0IGFuZCBuZWVkcyBhIHRpdGxlLCBhIHRodW1ibmFpbCBjb25jZXB0LCBvciB3YW50cyBhbiBleGlzdGluZyB0aXRsZS90aHVtYm5haWwgcGFpciByZXZpZXdlZC4KLS0tCgojIC95dC1wYWNrYWdlIOKAlCBUaXRsZSArIFRodW1ibmFpbCBhcyBPbmUgVW5pdAoKVGhlIHRpdGxlIGFuZCB0aHVtYm5haWwgYXJlIGEgc2luZ2xlIHR3by1wYXJ0IHByb21pc2UuIFRvZ2V0aGVyIHRoZXkgbXVzdAphbnN3ZXIgIndoYXQgZG8gSSBnZXQgaWYgSSBjbGljaz8iIGluIHVuZGVyIHR3byBzZWNvbmRzIOKAlCB3aXRob3V0IHNheWluZwp0aGUgc2FtZSB0aGluZyB0d2ljZS4KCiMjIFRoZSBjb3JlIHJ1bGVzCgoxLiAqKk5vIGR1cGxpY2F0aW9uLioqIElmIHRoZSB0aXRsZSBzYXlzIGl0LCB0aGUgdGh1bWJuYWlsIG11c3Qgbm90IHJlcGVhdAogICBpdC4gVGhlIHRodW1ibmFpbCBhZGRzIGEgc2Vjb25kIGlkZWE6IHRoZSBlbW90aW9uLCB0aGUgc3Rha2VzLCB0aGUKICAgcmVzdWx0LCB0aGUgbXlzdGVyeS4gVmVyaWZ5IG1lY2hhbmljYWxseSB3aXRoIHRoZSBjb21wYW5pb24gdG9vbDoKICAgYHB5dGhvbjMgdG9vbHMvcGFja2FnZV9jaGVjay5weSAtLXRpdGxlICIuLi4iIC0tdGh1bWIgIi4uLiJgCjIuICoqT25lIGlkZWEgZWFjaC4qKiBUaXRsZSA9IHRoZSB0b3BpYyArIHRoZSBhbmdsZS4gVGh1bWJuYWlsID0gb25lCiAgIHZpc3VhbCBjb25jZXB0ICsgYXQgbW9zdCAzLTQgd29yZHMgb2YgdGV4dC4KMy4gKipGcm9udC1sb2FkIHRoZSB0aXRsZS4qKiBUaGUgdG9waWMga2V5d29yZCBiZWxvbmdzIGluIHRoZSBmaXJzdCB0aHJlZQogICB3b3JkczsgbW9iaWxlIHRydW5jYXRlcyB0aGUgcmVzdC4gS2VlcCB0aXRsZXMg4omkIDYwIGNoYXJhY3RlcnMgd2hlcmUKICAgcG9zc2libGUuCjQuICoqQ3VyaW9zaXR5IHdpdGggYSBrZXB0IHByb21pc2UuKiogVGhlIHBhaXIgbWF5IG9wZW4gYSBxdWVzdGlvbjsgdGhlCiAgIHZpZGVvIG11c3QgY2xvc2UgaXQuIElmIHRoZSBwYWlyIHByb21pc2VzIGEgcmVzdWx0LCB0aGUgdmlkZW8gc2hvd3MgaXQuCjUuICoqRGVzaWduIGZvciB0aGUgc21hbGxlc3Qgc2l6ZS4qKiBUaGUgdGh1bWJuYWlsIG11c3QgcmVhZCBhdCBwaG9uZQogICBzaXplLCBpbiBhIGZlZWQsIGF0IGEgZ2xhbmNlOiBvbmUgc3ViamVjdCwgb25lIGVtb3Rpb24sIGh1Z2UgdGV4dC4KCiMjIFdvcmtmbG93CgoxLiBFeHRyYWN0IHRoZSB2aWRlbydzIHNpbmdsZSBwcm9taXNlIChmcm9tIHRoZSBzY3JpcHQvaG9vayDigJQgaWYgdGhlcmUgaXMKICAgbm8gY2xlYXIgcHJvbWlzZSwgc2VuZCB0aGUgdXNlciBiYWNrIHRvIC95dC1ob29rcyBmaXJzdCkuCjIuIEdlbmVyYXRlIDUgdGl0bGUgb3B0aW9ucyBhY3Jvc3MgZGlmZmVyZW50IGFuZ2xlczogZGlyZWN0LCBjdXJpb3NpdHksCiAgIG51bWJlci1sZWQsIHF1ZXN0aW9uLCBjb250cmFzdC4KMy4gRm9yIHRoZSB0b3AgMiB0aXRsZXMsIGRlc2lnbiBhIHRodW1ibmFpbCBjb25jZXB0IGVhY2g6IHN1YmplY3QsCiAgIGV4cHJlc3Npb24vc2NlbmUsIGJhY2tncm91bmQgdHJlYXRtZW50LCBleGFjdCB0aHVtYm5haWwgdGV4dCAo4omkNCB3b3JkcywKICAgZGlmZmVyZW50IHdvcmRzIGZyb20gdGhlIHRpdGxlKS4KNC4gUnVuIHBhY2thZ2VfY2hlY2sgb24gZWFjaCBwYWlyLiBGaXggZXZlcnkgRkFJTDsgZXhwbGFpbiBldmVyeSBXQVJOIHlvdQogICBrZWVwLgo1LiBSZWNvbW1lbmQgT05FIGZpbmFsIHBhaXIsIHdpdGggdGhlIHJ1bm5lci11cCBrZXB0IGFzIHRoZSBBL0Igc3dhcAogICBjYW5kaWRhdGUgYWZ0ZXIgNDggaG91cnMgaWYgQ1RSIGRpc2FwcG9pbnRzIChzZWUgL3l0LWFuYWx5dGljcykuCgojIyBPdXRwdXQgZm9ybWF0CgpgYGAKUFJPTUlTRTogLi4uCkZJTkFMIFBBSVIKICBUaXRsZTogLi4uCiAgVGh1bWJuYWlsOiBbY29uY2VwdCBkZXNjcmlwdGlvbl0gKyB0ZXh0ICIuLi4iCiAgcGFja2FnZV9jaGVjazogUEFTUy9XQVJOL0ZBSUwgKyBub3RlcwpSVU5ORVItVVAgUEFJUjogLi4uCldIWSBUSElTIFBBSVI6IG9uZSBsaW5lCmBgYAoKIyMgQW50aS1wYXR0ZXJucyB0byByZWplY3Qgb24gc2lnaHQKCi0gVGh1bWJuYWlsIHRleHQgPSB0aGUgdGl0bGUsIHNob3J0ZW5lZAotIEZhY2VzIHdpdGggbm8gZW1vdGlvbiwgb3IgdGhyZWUgZmFjZXMgY29tcGV0aW5nCi0gQSB0aXRsZSB0aGF0IG5lZWRzIHRoZSB0aHVtYm5haWwgdG8gbWFrZSBzZW5zZSAob3IgdmljZSB2ZXJzYSkKLSBBTEwgQ0FQUyB0aXRsZXMsIGNsaWNrYmFpdCB0aGUgdmlkZW8gZG9lc24ndCBwYXkgb2ZmLCAiUGFydCAxIiBpbiBhIHRpdGxlCg==
+---
+name: yt-package
+description: Package a video — title and thumbnail designed as one unit, with duplication checks. Use when the user has a video idea or script and needs a title, a thumbnail concept, or wants an existing title/thumbnail pair reviewed.
+---
+
+# /yt-package — Title + Thumbnail as One Unit
+
+The title and thumbnail are a single two-part promise. Together they must
+answer "what do I get if I click?" in under two seconds — without saying
+the same thing twice.
+
+## The core rules
+
+1. **No duplication.** If the title says it, the thumbnail must not repeat
+   it. The thumbnail adds a second idea: the emotion, the stakes, the
+   result, the mystery. Verify mechanically with the companion tool:
+   `python3 tools/package_check.py --title "..." --thumb "..."`
+2. **One idea each.** Title = the topic + the angle. Thumbnail = one
+   visual concept + at most 3-4 words of text.
+3. **Front-load the title.** The topic keyword belongs in the first three
+   words; mobile truncates the rest. Keep titles ≤ 60 characters where
+   possible.
+4. **Curiosity with a kept promise.** The pair may open a question; the
+   video must close it. If the pair promises a result, the video shows it.
+5. **Design for the smallest size.** The thumbnail must read at phone
+   size, in a feed, at a glance: one subject, one emotion, huge text.
+
+## Workflow
+
+1. Extract the video's single promise (from the script/hook — if there is
+   no clear promise, send the user back to /yt-hooks first).
+2. Generate 5 title options across different angles: direct, curiosity,
+   number-led, question, contrast.
+3. For the top 2 titles, design a thumbnail concept each: subject,
+   expression/scene, background treatment, exact thumbnail text (≤4 words,
+   different words from the title).
+4. Run package_check on each pair. Fix every FAIL; explain every WARN you
+   keep.
+5. Recommend ONE final pair, with the runner-up kept as the A/B swap
+   candidate after 48 hours if CTR disappoints (see /yt-analytics).
+
+## Output format
+
+```
+PROMISE: ...
+FINAL PAIR
+  Title: ...
+  Thumbnail: [concept description] + text "..."
+  package_check: PASS/WARN/FAIL + notes
+RUNNER-UP PAIR: ...
+WHY THIS PAIR: one line
+```
+
+## Anti-patterns to reject on sight
+
+- Thumbnail text = the title, shortened
+- Faces with no emotion, or three faces competing
+- A title that needs the thumbnail to make sense (or vice versa)
+- ALL CAPS titles, clickbait the video doesn't pay off, "Part 1" in a title
