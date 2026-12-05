@@ -1,1 +1,140 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJwYWNrYWdlX2NoZWNrLnB5IOKAlCBjaGVjayBhIHRpdGxlICsgdGh1bWJuYWlsIHRleHQgcGFpciBiZWZvcmUgeW91IHB1Ymxpc2guCgoiUGFja2FnaW5nIiBpcyB0aGUgdGl0bGUgYW5kIHRodW1ibmFpbCB3b3JraW5nIGFzIE9ORSB1bml0LiBUaGUgY2xhc3NpYwptaXN0YWtlIGlzIGR1cGxpY2F0aW9uOiB0aGUgdGh1bWJuYWlsIHJlcGVhdHMgdGhlIHRpdGxlLCB3YXN0aW5nIHRoZSBvbmx5CnR3byBjaGFuY2VzIHlvdSBnZXQgdG8gbWFrZSBhIHByb21pc2UuIFRoaXMgdG9vbCBjaGVja3M6CgogICogRFVQTElDQVRJT04gIOKAlCBjb250ZW50LXdvcmQgb3ZlcmxhcCBiZXR3ZWVuIHRpdGxlIGFuZCB0aHVtYm5haWwgdGV4dAogICogTEVOR1RIICAgICAgIOKAlCB0aXRsZSA8PSA2MCBjaGFycyAodHJ1bmNhdGlvbi1zYWZlKSwgdGh1bWJuYWlsIDw9IDQgd29yZHMKICAqIEZST05ULUxPQUQgICDigJQgdGhlIHNoYXJlZCB0b3BpYyBrZXl3b3JkIHNob3VsZCBzaXQgaW4gdGhlIHRpdGxlJ3MgZmlyc3QKICAgICAgICAgICAgICAgICAgIHRocmVlIHdvcmRzLCB3aGVyZSBleWVzIGxhbmQgZmlyc3QKICAqIFJFQURBQklMSVRZICDigJQgdGh1bWJuYWlsIHRleHQgbXVzdCBiZSBsZWdpYmxlIGF0IHBob25lIHNpemU6IHNob3J0IHdvcmRzLAogICAgICAgICAgICAgICAgICAgbm8gc2VudGVuY2UtY2FzZSBwYXJhZ3JhcGhzCgpVc2FnZToKICAgIHB5dGhvbjMgcGFja2FnZV9jaGVjay5weSAtLXRpdGxlICJJIEJ1aWx0IGEgU3RhcnR1cCBpbiAyNCBIb3VycyIgLS10aHVtYiAiSVQgV09SS0VEPyEiCiAgICBweXRob24zIHBhY2thZ2VfY2hlY2sucHkgcGFpcnMuY3N2ICAgICAjIGNvbHVtbnM6IHRpdGxlLHRodW1iX3RleHQKCkV4aXQgY29kZTogMCA9IHBhc3MsIDEgPSBhdCBsZWFzdCBvbmUgRkFJTCwgMiA9IHVzYWdlL2lucHV0IGVycm9yLgoiIiIKCmZyb20gX19mdXR1cmVfXyBpbXBvcnQgYW5ub3RhdGlvbnMKCmltcG9ydCBhcmdwYXJzZQppbXBvcnQgY3N2CmltcG9ydCByZQppbXBvcnQgc3lzCgpTVE9QV09SRFMgPSB7CiAgICAidGhlIiwgImEiLCAiYW4iLCAiYW5kIiwgIm9yIiwgIm9mIiwgInRvIiwgImluIiwgIm9uIiwgImZvciIsICJ3aXRoIiwKICAgICJteSIsICJpIiwgIm1lIiwgInRoaXMiLCAidGhhdCIsICJpdCIsICJpcyIsICJ3YXMiLCAiaG93IiwgIndoeSIsICJ3aGF0IiwKICAgICJ3aGVuIiwgInlvdSIsICJ5b3VyIiwgIndlIiwgIm91ciIsICJ2cyIsICJhdCIsICJieSIsICJmcm9tIiwgImludG8iLAp9CgpUSVRMRV9NQVhfQ0hBUlMgPSA2MApUSFVNQl9NQVhfV09SRFMgPSA0Ck9WRVJMQVBfRkFJTCA9IDAuNTAgICAjID49NTAlIG9mIHRodW1ibmFpbCBjb250ZW50IHdvcmRzIGFscmVhZHkgaW4gdGhlIHRpdGxlCk9WRVJMQVBfV0FSTiA9IDAuMjUKCgpkZWYgY29udGVudF93b3Jkcyh0ZXh0OiBzdHIpIC0+IGxpc3Rbc3RyXToKICAgIHdvcmRzID0gcmUuZmluZGFsbChyIlthLXowLTknXSsiLCB0ZXh0Lmxvd2VyKCkpCiAgICByZXR1cm4gW3cgZm9yIHcgaW4gd29yZHMgaWYgdyBub3QgaW4gU1RPUFdPUkRTIGFuZCBsZW4odykgPiAxXQoKCmRlZiBjaGVja19wYWlyKHRpdGxlOiBzdHIsIHRodW1iOiBzdHIpIC0+IGRpY3Q6CiAgICAiIiJSZXR1cm4geyd0aXRsZScsICd0aHVtYicsICdjaGVja3MnOiBbKHN0YXR1cywgbmFtZSwgZGV0YWlsKV0sICd2ZXJkaWN0J30uIiIiCiAgICBjaGVja3M6IGxpc3RbdHVwbGVbc3RyLCBzdHIsIHN0cl1dID0gW10KICAgIHRfd29yZHMgPSBjb250ZW50X3dvcmRzKHRpdGxlKQogICAgaF93b3JkcyA9IGNvbnRlbnRfd29yZHModGh1bWIpCgogICAgIyBEdXBsaWNhdGlvbjogc2hhcmUgb2YgdGh1bWJuYWlsIGNvbnRlbnQgd29yZHMgYWxyZWFkeSBwcmVzZW50IGluIHRoZSB0aXRsZS4KICAgIGlmIGhfd29yZHM6CiAgICAgICAgc2hhcmVkID0gW3cgZm9yIHcgaW4gaF93b3JkcyBpZiB3IGluIHRfd29yZHNdCiAgICAgICAgb3ZlcmxhcCA9IGxlbihzaGFyZWQpIC8gbGVuKGhfd29yZHMpCiAgICAgICAgaWYgb3ZlcmxhcCA+PSBPVkVSTEFQX0ZBSUw6CiAgICAgICAgICAgIGNoZWNrcy5hcHBlbmQoKCJGQUlMIiwgImR1cGxpY2F0aW9uIiwKICAgICAgICAgICAgICAgICAgICAgICAgICAgZiJ7b3ZlcmxhcDouMCV9IG9mIHRodW1ibmFpbCB3b3JkcyByZXBlYXQgdGhlIHRpdGxlICh7JywgJy5qb2luKHNoYXJlZCl9KSDigJQgIgogICAgICAgICAgICAgICAgICAgICAgICAgICAidGhlIHRodW1ibmFpbCBzaG91bGQgYWRkIGEgTkVXIGlkZWEsIG5vdCBlY2hvIikpCiAgICAgICAgZWxpZiBvdmVybGFwID49IE9WRVJMQVBfV0FSTjoKICAgICAgICAgICAgY2hlY2tzLmFwcGVuZCgoIldBUk4iLCAiZHVwbGljYXRpb24iLAogICAgICAgICAgICAgICAgICAgICAgICAgICBmIntvdmVybGFwOi4wJX0gb2YgdGh1bWJuYWlsIHdvcmRzIHJlcGVhdCB0aGUgdGl0bGUgKHsnLCAnLmpvaW4oc2hhcmVkKX0pIikpCiAgICAgICAgZWxzZToKICAgICAgICAgICAgY2hlY2tzLmFwcGVuZCgoIlBBU1MiLCAiZHVwbGljYXRpb24iLAogICAgICAgICAgICAgICAgICAgICAgICAgICBmIm9ubHkge292ZXJsYXA6LjAlfSB3b3JkIG92ZXJsYXAg4oCUIHRpdGxlIGFuZCB0aHVtYm5haWwgY2FycnkgZGlmZmVyZW50IGlkZWFzIikpCiAgICBlbHNlOgogICAgICAgIGNoZWNrcy5hcHBlbmQoKCJXQVJOIiwgImR1cGxpY2F0aW9uIiwgInRodW1ibmFpbCB0ZXh0IGhhcyBubyBjb250ZW50IHdvcmRzIHRvIGNvbXBhcmUiKSkKCiAgICAjIExlbmd0aC4KICAgIGlmIGxlbih0aXRsZSkgPD0gVElUTEVfTUFYX0NIQVJTOgogICAgICAgIGNoZWNrcy5hcHBlbmQoKCJQQVNTIiwgInRpdGxlIGxlbmd0aCIsIGYie2xlbih0aXRsZSl9IGNoYXJzIChsaW1pdCB7VElUTEVfTUFYX0NIQVJTfSkiKSkKICAgIGVsc2U6CiAgICAgICAgY2hlY2tzLmFwcGVuZCgoIkZBSUwiLCAidGl0bGUgbGVuZ3RoIiwKICAgICAgICAgICAgICAgICAgICAgICBmIntsZW4odGl0bGUpfSBjaGFycyA+IHtUSVRMRV9NQVhfQ0hBUlN9IOKAlCBpdCB3aWxsIHRydW5jYXRlIG9uIG1vYmlsZSIpKQogICAgbl90aHVtYiA9IGxlbih0aHVtYi5zcGxpdCgpKQogICAgaWYgbl90aHVtYiA8PSBUSFVNQl9NQVhfV09SRFM6CiAgICAgICAgY2hlY2tzLmFwcGVuZCgoIlBBU1MiLCAidGh1bWJuYWlsIGxlbmd0aCIsIGYie25fdGh1bWJ9IHdvcmRzIChsaW1pdCB7VEhVTUJfTUFYX1dPUkRTfSkiKSkKICAgIGVsc2U6CiAgICAgICAgY2hlY2tzLmFwcGVuZCgoIkZBSUwiLCAidGh1bWJuYWlsIGxlbmd0aCIsCiAgICAgICAgICAgICAgICAgICAgICAgZiJ7bl90aHVtYn0gd29yZHMgPiB7VEhVTUJfTUFYX1dPUkRTfSDigJQgdW5yZWFkYWJsZSBhdCBwaG9uZSBzaXplIikpCgogICAgIyBGcm9udC1sb2FkOiBkb2VzIGEgdG9waWMga2V5d29yZCBhcHBlYXIgaW4gdGhlIHRpdGxlJ3MgZmlyc3QgdGhyZWUgd29yZHM/CiAgICBmaXJzdDMgPSByZS5maW5kYWxsKHIiW2EtejAtOSddKyIsIHRpdGxlLmxvd2VyKCkpWzozXQogICAgZnJvbnQgPSBbdyBmb3IgdyBpbiBmaXJzdDMgaWYgdyBpbiB0X3dvcmRzXQogICAgaWYgZnJvbnQ6CiAgICAgICAgY2hlY2tzLmFwcGVuZCgoIlBBU1MiLCAiZnJvbnQtbG9hZCIsIGYidG9waWMga2V5d29yZCAne2Zyb250WzBdfScgaW5zaWRlIHRoZSBmaXJzdCAzIHRpdGxlIHdvcmRzIikpCiAgICBlbHNlOgogICAgICAgIGNoZWNrcy5hcHBlbmQoKCJXQVJOIiwgImZyb250LWxvYWQiLCAibm8gdG9waWMga2V5d29yZCBpbiB0aGUgZmlyc3QgMyB0aXRsZSB3b3JkcyDigJQgY29uc2lkZXIgbW92aW5nIGl0IGVhcmxpZXIiKSkKCiAgICAjIFRodW1ibmFpbCByZWFkYWJpbGl0eTogbG9uZyB3b3JkcyBzaHJpbmsgYmFkbHkuCiAgICBsb25nX3dvcmRzID0gW3cgZm9yIHcgaW4gdGh1bWIuc3BsaXQoKSBpZiBsZW4ody5zdHJpcCgiIT8uLCciKSkgPiA5XQogICAgaWYgbG9uZ193b3JkczoKICAgICAgICBjaGVja3MuYXBwZW5kKCgiV0FSTiIsICJ0aHVtYm5haWwgcmVhZGFiaWxpdHkiLAogICAgICAgICAgICAgICAgICAgICAgIGYibG9uZyB3b3JkcyBzaHJpbmsgYmFkbHkgYXQgc21hbGwgc2l6ZTogeycsICcuam9pbihsb25nX3dvcmRzKX0iKSkKICAgIGVsc2U6CiAgICAgICAgY2hlY2tzLmFwcGVuZCgoIlBBU1MiLCAidGh1bWJuYWlsIHJlYWRhYmlsaXR5IiwgImFsbCB0aHVtYm5haWwgd29yZHMgYXJlIHNob3J0IikpCgogICAgdmVyZGljdCA9ICJGQUlMIiBpZiBhbnkocyA9PSAiRkFJTCIgZm9yIHMsIF8sIF8gaW4gY2hlY2tzKSBlbHNlIFwKICAgICAgICAgICAgICAiV0FSTiIgaWYgYW55KHMgPT0gIldBUk4iIGZvciBzLCBfLCBfIGluIGNoZWNrcykgZWxzZSAiUEFTUyIKICAgIHJldHVybiB7InRpdGxlIjogdGl0bGUsICJ0aHVtYiI6IHRodW1iLCAiY2hlY2tzIjogY2hlY2tzLCAidmVyZGljdCI6IHZlcmRpY3R9CgoKZGVmIGZvcm1hdF9yZXN1bHQocjogZGljdCkgLT4gc3RyOgogICAgbGluZXMgPSBbZiJUSVRMRSA6IHtyWyd0aXRsZSddfSIsIGYiVEhVTUIgOiB7clsndGh1bWInXX0iXQogICAgZm9yIHN0YXR1cywgbmFtZSwgZGV0YWlsIGluIHJbImNoZWNrcyJdOgogICAgICAgIGxpbmVzLmFwcGVuZChmIiAgW3tzdGF0dXN9XSB7bmFtZX06IHtkZXRhaWx9IikKICAgIGxpbmVzLmFwcGVuZChmIlZFUkRJQ1Q6IHtyWyd2ZXJkaWN0J119IikKICAgIHJldHVybiAiXG4iLmpvaW4obGluZXMpCgoKZGVmIG1haW4oYXJndjogbGlzdFtzdHJdIHwgTm9uZSA9IE5vbmUpIC0+IGludDoKICAgIGFwID0gYXJncGFyc2UuQXJndW1lbnRQYXJzZXIoZGVzY3JpcHRpb249IkNoZWNrIGEgdGl0bGUgKyB0aHVtYm5haWwgdGV4dCBwYWlyIGZvciBkdXBsaWNhdGlvbiBhbmQgcGFja2FnaW5nIHJ1bGVzLiIpCiAgICBhcC5hZGRfYXJndW1lbnQoIi0tdGl0bGUiLCBoZWxwPSJ2aWRlbyB0aXRsZSIpCiAgICBhcC5hZGRfYXJndW1lbnQoIi0tdGh1bWIiLCBoZWxwPSJ0aHVtYm5haWwgdGV4dCIpCiAgICBhcC5hZGRfYXJndW1lbnQoImNzdmZpbGUiLCBuYXJncz0iPyIsIGhlbHA9Im9wdGlvbmFsIENTViB3aXRoIHRpdGxlLHRodW1iX3RleHQgY29sdW1ucyAoYmF0Y2ggbW9kZSkiKQogICAgYXJncyA9IGFwLnBhcnNlX2FyZ3MoYXJndikKCiAgICBwYWlyczogbGlzdFt0dXBsZVtzdHIsIHN0cl1dID0gW10KICAgIGlmIGFyZ3MuY3N2ZmlsZToKICAgICAgICB3aXRoIG9wZW4oYXJncy5jc3ZmaWxlLCBuZXdsaW5lPSIiLCBlbmNvZGluZz0idXRmLTgiKSBhcyBmaDoKICAgICAgICAgICAgZm9yIHJvdyBpbiBjc3YuRGljdFJlYWRlcihmaCk6CiAgICAgICAgICAgICAgICBwYWlycy5hcHBlbmQoKHJvdy5nZXQoInRpdGxlIiwgIiIpLCByb3cuZ2V0KCJ0aHVtYl90ZXh0IiwgIiIpKSkKICAgIGVsaWYgYXJncy50aXRsZSBpcyBub3QgTm9uZSBhbmQgYXJncy50aHVtYiBpcyBub3QgTm9uZToKICAgICAgICBwYWlycy5hcHBlbmQoKGFyZ3MudGl0bGUsIGFyZ3MudGh1bWIpKQogICAgZWxzZToKICAgICAgICBhcC5lcnJvcigiZ2l2ZSAtLXRpdGxlIGFuZCAtLXRodW1iLCBvciBhIENTViBmaWxlIikKCiAgICB3b3JzdCA9IDAKICAgIGZvciB0aXRsZSwgdGh1bWIgaW4gcGFpcnM6CiAgICAgICAgaWYgbm90IHRpdGxlLnN0cmlwKCk6CiAgICAgICAgICAgIGNvbnRpbnVlCiAgICAgICAgciA9IGNoZWNrX3BhaXIodGl0bGUsIHRodW1iKQogICAgICAgIHByaW50KGZvcm1hdF9yZXN1bHQocikpCiAgICAgICAgcHJpbnQoKQogICAgICAgIHdvcnN0ID0gbWF4KHdvcnN0LCAxIGlmIHJbInZlcmRpY3QiXSA9PSAiRkFJTCIgZWxzZSAwKQogICAgcmV0dXJuIHdvcnN0CgoKaWYgX19uYW1lX18gPT0gIl9fbWFpbl9fIjoKICAgIHJhaXNlIFN5c3RlbUV4aXQobWFpbigpKQo=
+#!/usr/bin/env python3
+"""package_check.py — check a title + thumbnail text pair before you publish.
+
+"Packaging" is the title and thumbnail working as ONE unit. The classic
+mistake is duplication: the thumbnail repeats the title, wasting the only
+two chances you get to make a promise. This tool checks:
+
+  * DUPLICATION  — content-word overlap between title and thumbnail text
+  * LENGTH       — title <= 60 chars (truncation-safe), thumbnail <= 4 words
+  * FRONT-LOAD   — the shared topic keyword should sit in the title's first
+                   three words, where eyes land first
+  * READABILITY  — thumbnail text must be legible at phone size: short words,
+                   no sentence-case paragraphs
+
+Usage:
+    python3 package_check.py --title "I Built a Startup in 24 Hours" --thumb "IT WORKED?!"
+    python3 package_check.py pairs.csv     # columns: title,thumb_text
+
+Exit code: 0 = pass, 1 = at least one FAIL, 2 = usage/input error.
+"""
+
+from __future__ import annotations
+
+import argparse
+import csv
+import re
+import sys
+
+STOPWORDS = {
+    "the", "a", "an", "and", "or", "of", "to", "in", "on", "for", "with",
+    "my", "i", "me", "this", "that", "it", "is", "was", "how", "why", "what",
+    "when", "you", "your", "we", "our", "vs", "at", "by", "from", "into",
+}
+
+TITLE_MAX_CHARS = 60
+THUMB_MAX_WORDS = 4
+OVERLAP_FAIL = 0.50   # >=50% of thumbnail content words already in the title
+OVERLAP_WARN = 0.25
+
+
+def content_words(text: str) -> list[str]:
+    words = re.findall(r"[a-z0-9']+", text.lower())
+    return [w for w in words if w not in STOPWORDS and len(w) > 1]
+
+
+def check_pair(title: str, thumb: str) -> dict:
+    """Return {'title', 'thumb', 'checks': [(status, name, detail)], 'verdict'}."""
+    checks: list[tuple[str, str, str]] = []
+    t_words = content_words(title)
+    h_words = content_words(thumb)
+
+    # Duplication: share of thumbnail content words already present in the title.
+    if h_words:
+        shared = [w for w in h_words if w in t_words]
+        overlap = len(shared) / len(h_words)
+        if overlap >= OVERLAP_FAIL:
+            checks.append(("FAIL", "duplication",
+                           f"{overlap:.0%} of thumbnail words repeat the title ({', '.join(shared)}) — "
+                           "the thumbnail should add a NEW idea, not echo"))
+        elif overlap >= OVERLAP_WARN:
+            checks.append(("WARN", "duplication",
+                           f"{overlap:.0%} of thumbnail words repeat the title ({', '.join(shared)})"))
+        else:
+            checks.append(("PASS", "duplication",
+                           f"only {overlap:.0%} word overlap — title and thumbnail carry different ideas"))
+    else:
+        checks.append(("WARN", "duplication", "thumbnail text has no content words to compare"))
+
+    # Length.
+    if len(title) <= TITLE_MAX_CHARS:
+        checks.append(("PASS", "title length", f"{len(title)} chars (limit {TITLE_MAX_CHARS})"))
+    else:
+        checks.append(("FAIL", "title length",
+                       f"{len(title)} chars > {TITLE_MAX_CHARS} — it will truncate on mobile"))
+    n_thumb = len(thumb.split())
+    if n_thumb <= THUMB_MAX_WORDS:
+        checks.append(("PASS", "thumbnail length", f"{n_thumb} words (limit {THUMB_MAX_WORDS})"))
+    else:
+        checks.append(("FAIL", "thumbnail length",
+                       f"{n_thumb} words > {THUMB_MAX_WORDS} — unreadable at phone size"))
+
+    # Front-load: does a topic keyword appear in the title's first three words?
+    first3 = re.findall(r"[a-z0-9']+", title.lower())[:3]
+    front = [w for w in first3 if w in t_words]
+    if front:
+        checks.append(("PASS", "front-load", f"topic keyword '{front[0]}' inside the first 3 title words"))
+    else:
+        checks.append(("WARN", "front-load", "no topic keyword in the first 3 title words — consider moving it earlier"))
+
+    # Thumbnail readability: long words shrink badly.
+    long_words = [w for w in thumb.split() if len(w.strip("!?.,'")) > 9]
+    if long_words:
+        checks.append(("WARN", "thumbnail readability",
+                       f"long words shrink badly at small size: {', '.join(long_words)}"))
+    else:
+        checks.append(("PASS", "thumbnail readability", "all thumbnail words are short"))
+
+    verdict = "FAIL" if any(s == "FAIL" for s, _, _ in checks) else \
+              "WARN" if any(s == "WARN" for s, _, _ in checks) else "PASS"
+    return {"title": title, "thumb": thumb, "checks": checks, "verdict": verdict}
+
+
+def format_result(r: dict) -> str:
+    lines = [f"TITLE : {r['title']}", f"THUMB : {r['thumb']}"]
+    for status, name, detail in r["checks"]:
+        lines.append(f"  [{status}] {name}: {detail}")
+    lines.append(f"VERDICT: {r['verdict']}")
+    return "\n".join(lines)
+
+
+def main(argv: list[str] | None = None) -> int:
+    ap = argparse.ArgumentParser(description="Check a title + thumbnail text pair for duplication and packaging rules.")
+    ap.add_argument("--title", help="video title")
+    ap.add_argument("--thumb", help="thumbnail text")
+    ap.add_argument("csvfile", nargs="?", help="optional CSV with title,thumb_text columns (batch mode)")
+    args = ap.parse_args(argv)
+
+    pairs: list[tuple[str, str]] = []
+    if args.csvfile:
+        with open(args.csvfile, newline="", encoding="utf-8") as fh:
+            for row in csv.DictReader(fh):
+                pairs.append((row.get("title", ""), row.get("thumb_text", "")))
+    elif args.title is not None and args.thumb is not None:
+        pairs.append((args.title, args.thumb))
+    else:
+        ap.error("give --title and --thumb, or a CSV file")
+
+    worst = 0
+    for title, thumb in pairs:
+        if not title.strip():
+            continue
+        r = check_pair(title, thumb)
+        print(format_result(r))
+        print()
+        worst = max(worst, 1 if r["verdict"] == "FAIL" else 0)
+    return worst
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
