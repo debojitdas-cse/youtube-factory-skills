@@ -1,1 +1,69 @@
-LS0tCm5hbWU6IHl0LWhvb2tzCmRlc2NyaXB0aW9uOiBUaGUgaG9vayBsYWIg4oCUIGdlbmVyYXRlIG9wZW5pbmcgbGluZXMvdGl0bGVzIHdpdGggYSAyNS1mb3JtdWxhIGxpYnJhcnksIHRoZW4gc2NvcmUgYW5kIHJhbmsgdGhlbSB3aXRoIGEgcnVicmljLiBVc2Ugd2hlbiB0aGUgdXNlciBuZWVkcyBhIGhvb2ssIGEgZmlyc3QgbGluZSwgb3BlbmluZyBzZW50ZW5jZSBpZGVhcywgb3Igd2FudHMgaG9va3MgY29tcGFyZWQuCi0tLQoKIyAveXQtaG9va3Mg4oCUIEhvb2sgTGFiCgpUaGUgZmlyc3QgNS0zMCBzZWNvbmRzIGRlY2lkZSB0aGUgdmlkZW8uIFRoaXMgc2tpbGwgZ2VuZXJhdGVzIGhvb2tzIGZyb20KcHJvdmVuIGZvcm11bGFzLCB0aGVuIHNjb3JlcyB0aGVtIHNvIHRoZSBjaG9pY2UgaXMgZXZpZGVuY2UtYmFzZWQuCgojIyBTdGVwIDEg4oCUIEdlbmVyYXRlIHdpdGggZm9ybXVsYXMKCldyaXRlIGF0IGxlYXN0IDIgY2FuZGlkYXRlIGhvb2tzIHBlciByZWxldmFudCBmb3JtdWxhLiBBIGZvcm11bGEgaXMgYQpzZW50ZW5jZSBza2VsZXRvbjsgZmlsbCBpdCB3aXRoIHRoZSB2aWRlbydzIHNwZWNpZmljIG1hdGVyaWFsLgoKMS4gKipUaGUgTG9zcyoqIOKAlCAiSSB3YXN0ZWQgW2Ftb3VudC90aW1lXSBvbiBbWF0gYmVmb3JlIEkgbGVhcm5lZCBbWV0uIgoyLiAqKlRoZSBVbnRvbGQgVHJ1dGgqKiDigJQgIk5vYm9keSB0ZWxscyBbYXVkaWVuY2VdIHRoZSByZWFsIHJlYXNvbiBbcGFpbl0uIgozLiAqKlRoZSBFeHBlcmltZW50Kiog4oCUICJJIFtkaWQgWF0gZXZlcnkgZGF5IGZvciBbTl0gZGF5cy4gSGVyZSdzIHdoYXQgaGFwcGVuZWQuIgo0LiAqKlRoZSBRdWVzdGlvbiBOb2JvZHkgQXNrcyoqIOKAlCAiV2h5IGRvZXMgW3N1cnByaXNpbmcgb2JzZXJ2YXRpb25dPyIKNS4gKipTdG9wIERvaW5nIFRoaXMqKiDigJQgIlN0b3AgW2NvbW1vbiBwcmFjdGljZV0uIERvIFthbHRlcm5hdGl2ZV0gaW5zdGVhZC4iCjYuICoqVGhlIE51bWJlcmVkIFByb21pc2UqKiDigJQgIltOXSBbdGhpbmdzXSB0aGF0IFtvdXRjb21lXSBpbiBbdGltZWZyYW1lXS4iCjcuICoqVGhlIE1pc3Rha2UgQXV0b3BzeSoqIOKAlCAiVGhlIFtOXSBtaXN0YWtlcyBraWxsaW5nIHlvdXIgW2dvYWxdIChhbmQgdGhlIGZpeGVzKS4iCjguICoqQmVmb3JlIFlvdS4uLioqIOKAlCAiQmVmb3JlIHlvdSBbYmlnIGFjdGlvbl0sIHdhdGNoIHRoaXMuIgo5LiAqKlRoZSBDb25mZXNzaW9uKiog4oCUICJJIHdhcyB3cm9uZyBhYm91dCBbdG9waWNdLiBIZXJlJ3MgdGhlIHByb29mLiIKMTAuICoqVGhlIENvbnRyYXN0Kiog4oCUICJbRXZlcnlvbmUgZG9lcyBBXS4gW1RvcCBwZXJmb3JtZXJzXSBkbyBCLiIKMTEuICoqVGhlIENsb2NrKiog4oCUICJZb3UgaGF2ZSBbdGltZV0gdG8gW291dGNvbWVdLiBTdGFydCB3aXRoIHRoaXMuIgoxMi4gKipUaGUgSGlkZGVuIENvc3QqKiDigJQgIltDb21tb24gaGFiaXRdIGlzIHF1aWV0bHkgY29zdGluZyB5b3UgW3NwZWNpZmljIGxvc3NdLiIKMTMuICoqVGhlIE15dGggQnJlYWsqKiDigJQgIltQb3B1bGFyIGJlbGllZl0gaXMgYSBsaWUuIFRoZSBkYXRhIHNheXMgW29wcG9zaXRlXS4iCjE0LiAqKlRoZSBDaGFsbGVuZ2UqKiDigJQgIkdpdmUgbWUgW3Nob3J0IHRpbWVdIGFuZCBJJ2xsIFtib2xkIHByb21pc2VdLiIKMTUuICoqVGhlIFN0b3J5IENvbGQtT3BlbioqIOKAlCBzdGFydCBtaWQtc2NlbmU6ICJbVml2aWQgbW9tZW50XS4gTGV0IG1lIGV4cGxhaW4gaG93IEkgZ290IGhlcmUuIgoxNi4gKipUaGUgQ2hlY2tsaXN0IFRlYXNlKiog4oCUICJUaGVyZSBhcmUgW05dIHNpZ25zIHlvdXIgW1hdIGlzIGJyb2tlbi4gU2lnbiAzIGlzIHRoZSBzbmVha3kgb25lLiIKMTcuICoqVGhlIERpcmVjdCBBZGRyZXNzKiog4oCUICJJZiB5b3UncmUgW3NwZWNpZmljIHNpdHVhdGlvbl0sIHRoaXMgdmlkZW8gd2lsbCBbb3V0Y29tZV0uIgoxOC4gKipUaGUgUmVzdWx0IEZpcnN0Kiog4oCUICJbSW1wcmVzc2l2ZSByZXN1bHRdLiBJIGRpZG4ndCBbZXhwZWN0ZWQgbWV0aG9kXSB0byBnZXQgaXQuIgoxOS4gKipUaGUgV2FybmluZyoqIOKAlCAiVGhpcyBbbWlzdGFrZS90cmVuZF0gd2lsbCBbY29uc2VxdWVuY2VdIGluIFt0aW1lZnJhbWVdLiIKMjAuICoqVGhlIENvbXBhcmlzb24qKiDigJQgIltPcHRpb24gQV0gdnMgW09wdGlvbiBCXTogdGhlIGFuc3dlciBzdXJwcmlzZWQgbWUuIgoyMS4gKipUaGUgU2VjcmV0IFN5c3RlbSoqIOKAlCAiVGhlIGV4YWN0IFtzeXN0ZW0vcHJvY2Vzc10gSSB1c2UgdG8gW291dGNvbWVdLCBzdGVwIGJ5IHN0ZXAuIgoyMi4gKipUaGUgUmVncmV0Kiog4oCUICJJIHdpc2ggSSBrbmV3IFtpbnNpZ2h0XSB3aGVuIEkgc3RhcnRlZCBbam91cm5leV0uIgoyMy4gKipUaGUgVW5wb3B1bGFyIE9waW5pb24qKiDigJQgIltDb250cm92ZXJzaWFsIGNsYWltXS4gQW5kIEknbGwgcHJvdmUgaXQuIgoyNC4gKipUaGUgVHJhbnNmb3JtYXRpb24qKiDigJQgIkZyb20gW2JhZCBzdGF0ZV0gdG8gW2dvb2Qgc3RhdGVdIGluIFt0aW1lZnJhbWVdIOKAlCB0aGUgZnVsbCBzdG9yeS4iCjI1LiAqKlRoZSBPcGVuIExvb3AgUXVlc3Rpb24qKiDigJQgIldoYXQgaGFwcGVucyB3aGVuIFtleHRyZW1lL3VudXN1YWwgY29uZGl0aW9uXT8iCjI2LiAqKlRoZSBTcGVjaWZpYyBTdHJhbmdlcioqIOKAlCAiW1BlcnNvbiB0eXBlXSB0b2xkIG1lIFt1bmV4cGVjdGVkIHRoaW5nXS4gVGhleSB3ZXJlIHJpZ2h0LiIKCiMjIFN0ZXAgMiDigJQgU2NvcmUgd2l0aCB0aGUgcnVicmljCgpTY29yZSBlYWNoIGNhbmRpZGF0ZSAwLTEwMC4gUnVuIHRoZSBjb21wYW5pb24gdG9vbCB3aGVuIGhvb2tzIGFyZSBpbiBhIGZpbGU6CmBweXRob24zIHRvb2xzL2hvb2tfc2NvcmVyLnB5IGhvb2tzLnR4dGAKCnwgRmFjdG9yIHwgTWF4IHwgV2hhdCBlYXJucyBpdCB8CnwtLS18LS0tfC0tLXwKfCBDdXJpb3NpdHkgZ2FwIHwgMjUgfCBvcGVuLWxvb3AgcGhyYXNpbmcsIGFuIHVuYW5zd2VyZWQgcXVlc3Rpb24gdGhlIHZpZGVvIHdpbGwgY2xvc2UgfAp8IFNwZWNpZmljaXR5IHwgMjAgfCBudW1iZXJzLCBtb25leSwgdGltZWZyYW1lcywgbmFtZWQgdGhpbmdzIHwKfCBBdWRpZW5jZSBhZGRyZXNzIHwgMTUgfCAieW91Iiwgb3IgYSBuYW1lZCBhdWRpZW5jZSB8CnwgVGVuc2lvbi9jb250cmFzdCB8IDE1IHwgbmVnYXRpb24sIG1pc3Rha2VzLCBiZWZvcmUvYWZ0ZXIsIHN0YWtlcyB8CnwgUG93ZXIgd29yZHMgfCAxMCB8IHByb3ZlbiwgZXhhY3QsIG5ldmVyLCBmaXJzdCwgb25seS4uLiB8CnwgTGVuZ3RoIGZpdCB8IDEwIHwgNS0xMiB3b3JkcyBmb3IgYSBzcG9rZW4gaG9vayB8CnwgUXVlc3Rpb24gZm9ybSB8IDUgfCBlbmRzIHdpdGggYSBnZW51aW5lIHF1ZXN0aW9uIHwKCiMjIFN0ZXAgMyDigJQgRGVsaXZlcgoKUmV0dXJuIHRoZSB0b3AgNSBob29rcyByYW5rZWQsIGVhY2ggd2l0aCBpdHMgc2NvcmUgYW5kIGEgb25lLWxpbmUgbm90ZSBvbgppdHMgc3Ryb25nZXN0IGZhY3RvciwgcGx1cyB0aGUgc2luZ2xlIHJlY29tbWVuZGVkIHBpY2sgYW5kIHdoeS4gRmxhZyBhbnkKaG9vayB3aG9zZSBwcm9taXNlIHRoZSB2aWRlbyBjYW5ub3QgYWN0dWFsbHkga2VlcCDigJQgYW4gdW5rZXB0IHByb21pc2UgaXMKYSByZXRlbnRpb24ga2lsbGVyIGFuZCBhIHRydXN0IGtpbGxlci4KCiMjIFJ1bGVzCgotIEhvb2tzIG11c3QgYmUgVFJVRSB0byB0aGUgdmlkZW8ncyBjb250ZW50LiBTY29yZSBuZXZlciBleGN1c2VzIGNsaWNrYmFpdAogIHRoZSB2aWRlbyBkb2Vzbid0IHBheSBvZmYuCi0gT25lIGhvb2sgPSBvbmUgaWRlYS4gSWYgYSBjYW5kaWRhdGUgY29udGFpbnMgImFuZCBhbHNvIiwgc3BsaXQgaXQuCg==
+---
+name: yt-hooks
+description: The hook lab — generate opening lines/titles with a 25-formula library, then score and rank them with a rubric. Use when the user needs a hook, a first line, opening sentence ideas, or wants hooks compared.
+---
+
+# /yt-hooks — Hook Lab
+
+The first 5-30 seconds decide the video. This skill generates hooks from
+proven formulas, then scores them so the choice is evidence-based.
+
+## Step 1 — Generate with formulas
+
+Write at least 2 candidate hooks per relevant formula. A formula is a
+sentence skeleton; fill it with the video's specific material.
+
+1. **The Loss** — "I wasted [amount/time] on [X] before I learned [Y]."
+2. **The Untold Truth** — "Nobody tells [audience] the real reason [pain]."
+3. **The Experiment** — "I [did X] every day for [N] days. Here's what happened."
+4. **The Question Nobody Asks** — "Why does [surprising observation]?"
+5. **Stop Doing This** — "Stop [common practice]. Do [alternative] instead."
+6. **The Numbered Promise** — "[N] [things] that [outcome] in [timeframe]."
+7. **The Mistake Autopsy** — "The [N] mistakes killing your [goal] (and the fixes)."
+8. **Before You...** — "Before you [big action], watch this."
+9. **The Confession** — "I was wrong about [topic]. Here's the proof."
+10. **The Contrast** — "[Everyone does A]. [Top performers] do B."
+11. **The Clock** — "You have [time] to [outcome]. Start with this."
+12. **The Hidden Cost** — "[Common habit] is quietly costing you [specific loss]."
+13. **The Myth Break** — "[Popular belief] is a lie. The data says [opposite]."
+14. **The Challenge** — "Give me [short time] and I'll [bold promise]."
+15. **The Story Cold-Open** — start mid-scene: "[Vivid moment]. Let me explain how I got here."
+16. **The Checklist Tease** — "There are [N] signs your [X] is broken. Sign 3 is the sneaky one."
+17. **The Direct Address** — "If you're [specific situation], this video will [outcome]."
+18. **The Result First** — "[Impressive result]. I didn't [expected method] to get it."
+19. **The Warning** — "This [mistake/trend] will [consequence] in [timeframe]."
+20. **The Comparison** — "[Option A] vs [Option B]: the answer surprised me."
+21. **The Secret System** — "The exact [system/process] I use to [outcome], step by step."
+22. **The Regret** — "I wish I knew [insight] when I started [journey]."
+23. **The Unpopular Opinion** — "[Controversial claim]. And I'll prove it."
+24. **The Transformation** — "From [bad state] to [good state] in [timeframe] — the full story."
+25. **The Open Loop Question** — "What happens when [extreme/unusual condition]?"
+26. **The Specific Stranger** — "[Person type] told me [unexpected thing]. They were right."
+
+## Step 2 — Score with the rubric
+
+Score each candidate 0-100. Run the companion tool when hooks are in a file:
+`python3 tools/hook_scorer.py hooks.txt`
+
+| Factor | Max | What earns it |
+|---|---|---|
+| Curiosity gap | 25 | open-loop phrasing, an unanswered question the video will close |
+| Specificity | 20 | numbers, money, timeframes, named things |
+| Audience address | 15 | "you", or a named audience |
+| Tension/contrast | 15 | negation, mistakes, before/after, stakes |
+| Power words | 10 | proven, exact, never, first, only... |
+| Length fit | 10 | 5-12 words for a spoken hook |
+| Question form | 5 | ends with a genuine question |
+
+## Step 3 — Deliver
+
+Return the top 5 hooks ranked, each with its score and a one-line note on
+its strongest factor, plus the single recommended pick and why. Flag any
+hook whose promise the video cannot actually keep — an unkept promise is
+a retention killer and a trust killer.
+
+## Rules
+
+- Hooks must be TRUE to the video's content. Score never excuses clickbait
+  the video doesn't pay off.
+- One hook = one idea. If a candidate contains "and also", split it.
