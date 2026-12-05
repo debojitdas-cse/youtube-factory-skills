@@ -1,1 +1,39 @@
-MQowMDowMDowMCwwMDAgLS0+IDAwOjAwOjAzLDUwMApXZWxjb21lIGJhY2sgZXZlcnlvbmUsIHRvZGF5IHdlIGFyZSBsb29raW5nIGF0IGhvdyB0byBncm93IGEgY2hhbm5lbCBmcm9tIHplcm8uCgoyCjAwOjAwOjAzLDgwMCAtLT4gMDA6MDA6MDcsMDAwClVtLCBzbyBiYXNpY2FsbHkgdGhlIGZpcnN0IHRoaW5nIHlvdSBuZWVkIGlzLCB5b3Uga25vdywgYSBjbGVhciBuaWNoZS4KCjMKMDA6MDA6MDksNjAwIC0tPiAwMDowMDoxMywwMDAKTW9zdCBwZW9wbGUgcGljayBhIHRvcGljIHRoZXkgbGlrZSBhbmQgaG9wZSB0aGUgYWxnb3JpdGhtIGZpZ3VyZXMgaXQgb3V0LgoKNAowMDowMDoxMywyMDAgLS0+IDAwOjAwOjE2LDgwMApUaGUgYWxnb3JpdGhtIGRvZXMgbm90IGZpZ3VyZSBpdCBvdXQuIFlvdXIgcGFja2FnaW5nIGRvZXMgdGhhdCBqb2IgZm9yIHlvdS4KCjUKMDA6MDA6MTcsMDAwIC0tPiAwMDowMDoyMCw1MDAKTGV0IG1lIHNob3cgeW91IHRoZSB0aHJlZSBudW1iZXJzIEkgY2hlY2sgYmVmb3JlIEkgZmlsbSBhbnl0aGluZy4KCjYKMDA6MDA6MjAsNzAwIC0tPiAwMDowMDoyNCwwMDAKTGV0IG1lIHNob3cgeW91IHRoZSB0aHJlZSBudW1iZXJzIEkgY2hlY2sgYmVmb3JlIEkgZmlsbSBhbnl0aGluZyBhdCBhbGwuCgo3CjAwOjAwOjI0LDMwMCAtLT4gMDA6MDA6MjgsMDAwCkZpcnN0IGlzIGNsaWNrIHRocm91Z2ggcmF0ZSwgYW5kIGhvbmVzdGx5LCB1aCwgaXQgbWF0dGVycyBtb3JlIHRoYW4gdmlld3MgZWFybHkgb24uCgo4CjAwOjAwOjMyLDUwMCAtLT4gMDA6MDA6MzYsMDAwClNlY29uZCBpcyBhdmVyYWdlIHZpZXcgZHVyYXRpb24uIElmIHBlb3BsZSBsZWF2ZSBpbiB0aGUgZmlyc3QgdGhpcnR5IHNlY29uZHMsIG5vdGhpbmcgZWxzZSBtYXR0ZXJzLgoKOQowMDowMDozNiwyMDAgLS0+IDAwOjAwOjQwLDAwMApUaGlyZCBpcyByZXR1cm5pbmcgdmlld2VycywgYmVjYXVzZSwgbGlrZSwgYSBjaGFubmVsIGlzIGp1c3QgYSBoYWJpdCB5b3UgYnVpbGQgaW4gb3RoZXIgcGVvcGxlLgoKMTAKMDA6MDA6NDAsMzAwIC0tPiAwMDowMDo0NCwwMDAKU28gdG8gcmVjYXA6IHBhY2thZ2luZywgcmV0ZW50aW9uLCBhbmQgaGFiaXQuIFRoYXQgaXMgdGhlIHdob2xlIGdhbWUuCg==
+1
+00:00:00,000 --> 00:00:03,500
+Welcome back everyone, today we are looking at how to grow a channel from zero.
+
+2
+00:00:03,800 --> 00:00:07,000
+Um, so basically the first thing you need is, you know, a clear niche.
+
+3
+00:00:09,600 --> 00:00:13,000
+Most people pick a topic they like and hope the algorithm figures it out.
+
+4
+00:00:13,200 --> 00:00:16,800
+The algorithm does not figure it out. Your packaging does that job for you.
+
+5
+00:00:17,000 --> 00:00:20,500
+Let me show you the three numbers I check before I film anything.
+
+6
+00:00:20,700 --> 00:00:24,000
+Let me show you the three numbers I check before I film anything at all.
+
+7
+00:00:24,300 --> 00:00:28,000
+First is click through rate, and honestly, uh, it matters more than views early on.
+
+8
+00:00:32,500 --> 00:00:36,000
+Second is average view duration. If people leave in the first thirty seconds, nothing else matters.
+
+9
+00:00:36,200 --> 00:00:40,000
+Third is returning viewers, because, like, a channel is just a habit you build in other people.
+
+10
+00:00:40,300 --> 00:00:44,000
+So to recap: packaging, retention, and habit. That is the whole game.
