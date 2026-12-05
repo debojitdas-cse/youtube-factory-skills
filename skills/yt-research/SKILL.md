@@ -1,1 +1,56 @@
-LS0tCm5hbWU6IHl0LXJlc2VhcmNoCmRlc2NyaXB0aW9uOiBSZXNlYXJjaCBhIG5pY2hlIG9yIHRvcGljIGJlZm9yZSBjb21taXR0aW5nIHRvIGEgdmlkZW8g4oCUIGRlbWFuZCBzaWduYWxzLCBjb21wZXRpdGlvbiBnYXBzLCBhdWRpZW5jZSBxdWVzdGlvbnMgYW5kIGEgZ28vbm8tZ28gdmVyZGljdC4gVXNlIHdoZW4gdGhlIHVzZXIgaGFzIGEgdG9waWMgaWRlYSwgd2FudHMgdmlkZW8gaWRlYXMsIG9yIGFza3MgImlzIHRoaXMgd29ydGggbWFraW5nPyIKLS0tCgojIC95dC1yZXNlYXJjaCDigJQgVG9waWMgJiBOaWNoZSBSZXNlYXJjaAoKRGVjaWRlIHdpdGggZXZpZGVuY2UsIG5vdCB2aWJlcy4gVGhpcyBza2lsbCB0dXJucyBhIHZhZ3VlIGlkZWEgaW50byBhCnJlc2VhcmNoZWQsIHNjb3JlZCB0b3BpYyBicmllZi4KCiMjIElucHV0cyB0byBnYXRoZXIgKGFzayBvbmx5IGZvciB3aGF0J3MgbWlzc2luZykKCi0gVGhlIHRvcGljIG9yIG5pY2hlLCBpbiB0aGUgdXNlcidzIG93biB3b3JkcwotIENoYW5uZWwgY29udGV4dCBpZiBrbm93bjogbmljaGUsIHR5cGljYWwgdmlld3MsIHVwbG9hZCBsYW5ndWFnZSwgYXVkaWVuY2UKLSBUaW1lIGJ1ZGdldCBmb3IgdGhlIHZpZGVvIChzaG9ydCB2cyBsb25nLWZvcm0pCgojIyBXb3JrZmxvdwoKMS4gKipEZW1hbmQgc2lnbmFscy4qKiBMb29rIGZvciBwcm9vZiBwZW9wbGUgYWxyZWFkeSB3YW50IHRoaXM6CiAgIC0gU2VhcmNoIHZvbHVtZSAvIGF1dG9jb21wbGV0ZSBleHBhbnNpb25zIG9mIHRoZSBjb3JlIGtleXdvcmQKICAgLSBSZWNlbnQgdmlkZW9zIG9uIHRoZSB0b3BpYyBmcm9tIGNoYW5uZWxzIG9mIHNpbWlsYXIgc2l6ZSAodmlld3MgdnMKICAgICB0aGVpciBjaGFubmVsIGF2ZXJhZ2Ug4oCUIGEgc21hbGwgY2hhbm5lbCB3aXRoIGEgYmlnIHZpZGVvIGlzIHRoZQogICAgIHN0cm9uZ2VzdCBzaWduYWwgdGhlcmUgaXMpCiAgIC0gUmVjdXJyaW5nIHF1ZXN0aW9ucyBpbiBjb21tZW50cywgZm9ydW1zLCBSZWRkaXQsIFF1b3JhIG9uIHRoZSB0b3BpYwoyLiAqKkNvbXBldGl0aW9uIHNjYW4uKiogTGlzdCB0aGUgdG9wIDUgZXhpc3RpbmcgdmlkZW9zLiBGb3IgZWFjaDogdGl0bGUsCiAgIHZpZXdzLCBhZ2UsIGNoYW5uZWwgc2l6ZS4gTm90ZSB3aGF0IHRoZXkgYWxsIGNvdmVyIOKAlCBhbmQgd2hhdCBub25lIG9mCiAgIHRoZW0gY292ZXJzLiBUaGUgZ2FwIGlzIHlvdXIgYW5nbGUuCjMuICoqQXVkaWVuY2UgcXVlc3Rpb25zLioqIENvbGxlY3QgMTAgcmVhbCBxdWVzdGlvbnMgcGVvcGxlIGFzayBhYm91dCB0aGUKICAgdG9waWMgKGZyb20gY29tbWVudHMvZm9ydW1zL2F1dG9jb21wbGV0ZSAiaG93L3doeS93aGF0IiBleHBhbnNpb25zKS4KICAgVGhlc2UgYmVjb21lIHRoZSB2aWRlbydzIHNlY3Rpb25zIGFuZCBpdHMgc2VhcmNoIHN1cmZhY2UuCjQuICoqQW5nbGUgZ2VuZXJhdGlvbi4qKiBQcm9kdWNlIDMgZGlzdGluY3QgYW5nbGVzLCBlYWNoIGZyYW1lZCBhcwogICAqcHJvbWlzZSArIGZvciB3aG9tICsgcHJvb2YqOiBlLmcuIGEgdGVzdC9leHBlcmltZW50IGFuZ2xlLCBhIG1pc3Rha2VzCiAgIGFuZ2xlLCBhIHN0b3J5IGFuZ2xlLiBSZWplY3QgYW55IGFuZ2xlIHRoZSB0b3AtNSBhbHJlYWR5IGV4ZWN1dGVkIHdlbGwuCjUuICoqU2NvcmUgYW5kIHZlcmRpY3QuKiogU2NvcmUgdGhlIHRvcGljIDEtNSBvbjogZGVtYW5kLCBnYXAsIGZpdCB3aXRoIHRoZQogICBjaGFubmVsLCBwcm9kdWN0aW9uIGNvc3QsIGV2ZXJncmVlbiBsaWZlLiBHaXZlIGEgY2xlYXIgdmVyZGljdDoKICAgKipNYWtlIGl0IC8gTWFrZSBpdCBvbmx5IHdpdGggYW5nbGUgWCAvIFNraXAqKiwgd2l0aCB0aGUgcmVhc29uIGluIG9uZSBsaW5lLgoKIyMgT3V0cHV0IGZvcm1hdAoKYGBgClRPUElDIEJSSUVGOiA8dG9waWM+CkRlbWFuZCBldmlkZW5jZTogLi4uClRvcCBjb21wZXRpdGlvbjogKDUgcm93cykKVGhlIGdhcDogLi4uCkF1ZGllbmNlIHF1ZXN0aW9uczogKDEwKQpBbmdsZXM6IDEpIC4uLiAyKSAuLi4gMykgLi4uClNjb3JlczogZGVtYW5kIF8vNSwgZ2FwIF8vNSwgZml0IF8vNSwgY29zdCBfLzUsIGV2ZXJncmVlbiBfLzUKVkVSRElDVDogLi4uCmBgYAoKIyMgUXVhbGl0eSBiYXIKCi0gRXZlcnkgY2xhaW0gYWJvdXQgZGVtYW5kIG11c3QgY2l0ZSBhIGNvbmNyZXRlIHNpZ25hbCAoYSB2aWRlbywgYSBudW1iZXIsCiAgYSB0aHJlYWQpIOKAlCBuZXZlciAidGhpcyBpcyB0cmVuZGluZyIgd2l0aG91dCBldmlkZW5jZS4KLSBJZiBldmlkZW5jZSBpcyB0aGluLCBzYXkgc28gYW5kIGRvd25ncmFkZSB0aGUgdmVyZGljdC4gQSBob25lc3QgInNraXAiCiAgaXMgd29ydGggbW9yZSB0aGFuIGEgaG9wZWZ1bCAibWFrZSIuCg==
+---
+name: yt-research
+description: Research a niche or topic before committing to a video — demand signals, competition gaps, audience questions and a go/no-go verdict. Use when the user has a topic idea, wants video ideas, or asks "is this worth making?"
+---
+
+# /yt-research — Topic & Niche Research
+
+Decide with evidence, not vibes. This skill turns a vague idea into a
+researched, scored topic brief.
+
+## Inputs to gather (ask only for what's missing)
+
+- The topic or niche, in the user's own words
+- Channel context if known: niche, typical views, upload language, audience
+- Time budget for the video (short vs long-form)
+
+## Workflow
+
+1. **Demand signals.** Look for proof people already want this:
+   - Search volume / autocomplete expansions of the core keyword
+   - Recent videos on the topic from channels of similar size (views vs
+     their channel average — a small channel with a big video is the
+     strongest signal there is)
+   - Recurring questions in comments, forums, Reddit, Quora on the topic
+2. **Competition scan.** List the top 5 existing videos. For each: title,
+   views, age, channel size. Note what they all cover — and what none of
+   them covers. The gap is your angle.
+3. **Audience questions.** Collect 10 real questions people ask about the
+   topic (from comments/forums/autocomplete "how/why/what" expansions).
+   These become the video's sections and its search surface.
+4. **Angle generation.** Produce 3 distinct angles, each framed as
+   *promise + for whom + proof*: e.g. a test/experiment angle, a mistakes
+   angle, a story angle. Reject any angle the top-5 already executed well.
+5. **Score and verdict.** Score the topic 1-5 on: demand, gap, fit with the
+   channel, production cost, evergreen life. Give a clear verdict:
+   **Make it / Make it only with angle X / Skip**, with the reason in one line.
+
+## Output format
+
+```
+TOPIC BRIEF: <topic>
+Demand evidence: ...
+Top competition: (5 rows)
+The gap: ...
+Audience questions: (10)
+Angles: 1) ... 2) ... 3) ...
+Scores: demand _/5, gap _/5, fit _/5, cost _/5, evergreen _/5
+VERDICT: ...
+```
+
+## Quality bar
+
+- Every claim about demand must cite a concrete signal (a video, a number,
+  a thread) — never "this is trending" without evidence.
+- If evidence is thin, say so and downgrade the verdict. A honest "skip"
+  is worth more than a hopeful "make".
