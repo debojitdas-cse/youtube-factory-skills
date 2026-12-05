@@ -1,1 +1,60 @@
-LS0tCm5hbWU6IHl0LXJldGVudGlvbgpkZXNjcmlwdGlvbjogQXVkaXQgYSBzY3JpcHQgb3IgdmlkZW8gb3V0bGluZSBmb3IgcmV0ZW50aW9uIHJpc2tzIOKAlCBob29rIHdpbmRvdywgcGFjaW5nLCBvcGVuIGxvb3BzLCBkcm9wLW9mZiBwb2ludHMg4oCUIGFuZCBwcmVzY3JpYmUgZml4ZXMuIFVzZSB3aGVuIHRoZSB1c2VyIHNoYXJlcyBhIHNjcmlwdC9vdXRsaW5lIGZvciByZXZpZXcsIG9yIGEgcHVibGlzaGVkIHZpZGVvJ3MgcmV0ZW50aW9uIGRyb3BwZWQgYW5kIHRoZXkgd2FudCB0byBrbm93IHdoeS4KLS0tCgojIC95dC1yZXRlbnRpb24g4oCUIFJldGVudGlvbiBBdWRpdAoKQXZlcmFnZSB2aWV3IGR1cmF0aW9uIGlzIHRoZSBtZXRyaWMgdGhlIGFsZ29yaXRobSBmZWVscy4gVGhpcyBza2lsbCBhdWRpdHMKdGhlIG1lY2hhbmljcyBvZiBzdGF5aW5nIHZzIGxlYXZpbmcuCgojIyBTdGVwIDEg4oCUIE1lY2hhbmljYWwgYXVkaXQgKHJ1biB0aGUgdG9vbCkKCmBweXRob24zIHRvb2xzL3JldGVudGlvbl9hdWRpdC5weSBzY3JpcHQudHh0YApJdCBjaGVja3MgdGhlIGhvb2sgd2luZG93IChmaXJzdCB+NzUgd29yZHMpLCBzZWN0aW9uIHBhY2luZyAoYW55IHNlY3Rpb24KcnVubmluZyA+NDUgc3Bva2VuIHNlY29uZHMgd2l0aCBzcGFyc2UgcGF0dGVybiBpbnRlcnJ1cHRzKSwgb3Blbi1sb29wCmNvdW50LCBhbmQgdGhlIGF2ZXJhZ2UgZ2FwIGJldHdlZW4gcGF0dGVybiBpbnRlcnJ1cHRzLgoKIyMgU3RlcCAyIOKAlCBUaGUgZml2ZSBkcm9wLW9mZiBjbGlmZnMgKGNoZWNrIGVhY2ggYnkgaGFuZCkKCjEuICoqMDowMC0wOjMwIOKAlCB0aGUgcHJvbWlzZSBjbGlmZi4qKiBEb2VzIHRoZSBvcGVuaW5nIGNvbmZpcm0gdGhlCiAgIHRpdGxlL3RodW1ibmFpbCBwcm9taXNlIHdpdGhpbiBzZWNvbmRzPyBBIG1pc21hdGNoIGhlcmUgaXMgdGhlIHNpbmdsZQogICBiaWdnZXN0IGNhdXNlIG9mIHN1Yi0zMCUgcmV0ZW50aW9uLiBGaXg6IG1vdmUgcHJvb2Ygb2YgdGhlIHByb21pc2UgaW50bwogICB0aGUgZmlyc3QgMTUgc2Vjb25kcywgZXZlbiBpZiB0aGUgZnVsbCBwYXlvZmYgY29tZXMgbGF0ZXIuCjIuICoqVGhlIGludHJvIGNsaWZmLioqIEdyZWV0aW5ncywgY2hhbm5lbCBoaXN0b3J5LCBzcG9uc29yIHJlYWRzIGFuZAogICAiYmVmb3JlIHdlIHN0YXJ0IiBzZWdtZW50cyBiZWZvcmUgdmFsdWUgc3RhcnRzLiBGaXg6IHZhbHVlIGZpcnN0LAogICBob3VzZWtlZXBpbmcgYWZ0ZXIgdGhlIGZpcnN0IHBheW9mZi4KMy4gKipUaGUgbWlkZGxlIHNhZy4qKiBUaGUgbG9uZ2VzdCBleHBsYW5hdGlvbiBibG9jayBzaXRzIG1pZC12aWRlbyB3aXRoCiAgIG5vIHF1ZXN0aW9uLCBleGFtcGxlIG9yIHR1cm4uIEZpeDogc3BsaXQgaXQsIGFkZCBhIG1pbmktcGF5b2ZmIGhhbGZ3YXksCiAgIG9yIHBsYW50IGEgbG9vcCBqdXN0IGJlZm9yZSBpdCAoIi4uLmFuZCB0aGlzIGlzIGV4YWN0bHkgd2h5IHRoZSB0aGlyZAogICBtZXRob2QgZmFpbHMg4oCUIGhvbGQgdGhhdCB0aG91Z2h0IikuCjQuICoqVGhlIGxvb3AgZ3JhdmV5YXJkLioqIExvb3BzIG9wZW5lZCBhbmQgbmV2ZXIgY2xvc2VkLiBWaWV3ZXJzIGZlZWwKICAgY2hlYXRlZCBldmVuIGlmIHRoZXkgY2FuJ3QgbmFtZSB3aHkuIEZpeDogYSBsb29wIGxlZGdlciDigJQgZXZlcnkgbG9vcAogICBsaXN0ZWQsIHBsYW50ZWQgYXQgWCwgcGFpZCBhdCBZLgo1LiAqKlRoZSBkZWFkIGVuZGluZy4qKiBSZXRlbnRpb24gdGhhdCBzdXJ2aXZlcyB0aGUgcGF5b2ZmIGRpZXMgaW4gYSBsb25nCiAgIG91dHJvLiBGaXg6IHBheW9mZiDihpIgb25lLWxpbmUgcmVjYXAg4oaSIG9uZSBDVEEg4oaSIGVuZC1zY3JlZW4gYnJpZGdlLgogICBUYXJnZXQ6IHVuZGVyIDMwIHNlY29uZHMgYWZ0ZXIgdGhlIHBheW9mZi4KCiMjIFN0ZXAgMyDigJQgUHJlc2NyaXB0aW9uIGZvcm1hdAoKYGBgClJFVEVOVElPTiBBVURJVDogPHNjcmlwdC92aWRlbz4KU0NPUkVCT0FSRDogaG9vayB3aW5kb3cgXy8yIHwgcGFjaW5nIGZsYWdzOiBOIHwgbG9vcHM6IG9wZW5lZCBOLCBjbG9zZWQgTgpDTElGRiBDSEVDS1M6IDEpIC4uLiAyKSAuLi4gKHBhc3MgLyByaXNrICsgZXZpZGVuY2UpClRPUCAzIEZJWEVTIChpbiBpbXBhY3Qgb3JkZXIpOiBmaXggLT4gd2hlcmUgLT4gZXhwZWN0ZWQgZWZmZWN0CkxPT1AgTEVER0VSOiBsb29wIHwgcGxhbnRlZCB8IHBhaWQgb2ZmPwpgYGAKCiMjIEZvciBwdWJsaXNoZWQgdmlkZW9zCgpJZiB0aGUgdXNlciBzaGFyZXMgYSByZXRlbnRpb24gY3VydmUgZGVzY3JpcHRpb24gKGUuZy4gImRyb3BzIGF0IDI6MTAiKSwKbWFwIHRpbWVzdGFtcHMgdG8gc2NyaXB0IHNlY3Rpb25zIGFuZCBkaWFnbm9zZSB3aGljaCBjbGlmZiBpdCBpczsgdGhlIGZpeAphcHBsaWVzIHRvIHRoZSBORVhUIHZpZGVvIOKAlCBzYXkgc28gcGxhaW5seSBpbnN0ZWFkIG9mIHByZXRlbmRpbmcgdGhlCnB1Ymxpc2hlZCBvbmUgY2FuIGJlIHJlLWVkaXRlZCBpbnRvIGRpZmZlcmVudCBudW1iZXJzLgoKIyMgUnVsZXMKCi0gUmV0ZW50aW9uIGFkdmljZSBtdXN0IGJlIHNwZWNpZmljIHRvIFRISVMgc2NyaXB0J3MgbGluZXMsIG5ldmVyIGdlbmVyaWMKICB0aXBzLiBRdW90ZSB0aGUgd2VhayBsaW5lOyBwcm9wb3NlIHRoZSByZXBsYWNlbWVudC4KLSBBIHZpZGVvIGNhbiBiZSBzaG9ydCBiZWNhdXNlIGl0J3MgdGlnaHQsIG5vdCBiZWNhdXNlIGl0J3MgcGFkZGVkIOKAlCBuZXZlcgogIHByZXNjcmliZSBsZW5ndGgsIHByZXNjcmliZSBkZW5zaXR5Lgo=
+---
+name: yt-retention
+description: Audit a script or video outline for retention risks — hook window, pacing, open loops, drop-off points — and prescribe fixes. Use when the user shares a script/outline for review, or a published video's retention dropped and they want to know why.
+---
+
+# /yt-retention — Retention Audit
+
+Average view duration is the metric the algorithm feels. This skill audits
+the mechanics of staying vs leaving.
+
+## Step 1 — Mechanical audit (run the tool)
+
+`python3 tools/retention_audit.py script.txt`
+It checks the hook window (first ~75 words), section pacing (any section
+running >45 spoken seconds with sparse pattern interrupts), open-loop
+count, and the average gap between pattern interrupts.
+
+## Step 2 — The five drop-off cliffs (check each by hand)
+
+1. **0:00-0:30 — the promise cliff.** Does the opening confirm the
+   title/thumbnail promise within seconds? A mismatch here is the single
+   biggest cause of sub-30% retention. Fix: move proof of the promise into
+   the first 15 seconds, even if the full payoff comes later.
+2. **The intro cliff.** Greetings, channel history, sponsor reads and
+   "before we start" segments before value starts. Fix: value first,
+   housekeeping after the first payoff.
+3. **The middle sag.** The longest explanation block sits mid-video with
+   no question, example or turn. Fix: split it, add a mini-payoff halfway,
+   or plant a loop just before it ("...and this is exactly why the third
+   method fails — hold that thought").
+4. **The loop graveyard.** Loops opened and never closed. Viewers feel
+   cheated even if they can't name why. Fix: a loop ledger — every loop
+   listed, planted at X, paid at Y.
+5. **The dead ending.** Retention that survives the payoff dies in a long
+   outro. Fix: payoff → one-line recap → one CTA → end-screen bridge.
+   Target: under 30 seconds after the payoff.
+
+## Step 3 — Prescription format
+
+```
+RETENTION AUDIT: <script/video>
+SCOREBOARD: hook window _/2 | pacing flags: N | loops: opened N, closed N
+CLIFF CHECKS: 1) ... 2) ... (pass / risk + evidence)
+TOP 3 FIXES (in impact order): fix -> where -> expected effect
+LOOP LEDGER: loop | planted | paid off?
+```
+
+## For published videos
+
+If the user shares a retention curve description (e.g. "drops at 2:10"),
+map timestamps to script sections and diagnose which cliff it is; the fix
+applies to the NEXT video — say so plainly instead of pretending the
+published one can be re-edited into different numbers.
+
+## Rules
+
+- Retention advice must be specific to THIS script's lines, never generic
+  tips. Quote the weak line; propose the replacement.
+- A video can be short because it's tight, not because it's padded — never
+  prescribe length, prescribe density.
