@@ -1,1 +1,153 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJyZXRlbnRpb25fYXVkaXQucHkg4oCUIGF1ZGl0IGEgc2NyaXB0J3MgcGFjaW5nIGJlZm9yZSB5b3UgZmlsbSBpdC4KClJldGVudGlvbiBpcyBkZWNpZGVkIG9uIHBhcGVyLiBUaGlzIHRvb2wgcmVhZHMgYSBzY3JpcHQgKHBsYWluIHRleHQ7CnNlY3Rpb25zIHNlcGFyYXRlZCBieSBibGFuayBsaW5lcywgb3B0aW9uYWwgW21tOnNzXSBtYXJrZXJzIG9yIEFMTC1DQVBTCnNlY3Rpb24gaGVhZGVycykgYW5kIGNoZWNrcyB0aGUgbWVjaGFuaWNzIHRoYXQga2VlcCB2aWV3ZXJzIHdhdGNoaW5nOgoKICAqIEhPT0sgV0lORE9XICAg4oCUIHRoZSBmaXJzdCB+NzUgd29yZHMgKDMwIHNlY29uZHMgYXQgc3BlYWtpbmcgcGFjZSkgbXVzdAogICAgICAgICAgICAgICAgICAgIGNvbnRhaW4gYSBwcm9taXNlOiBhIHF1ZXN0aW9uLCBhIG51bWJlciwgYW4gb3BlbiBsb29wCiAgKiBTRUNUSU9OIFBBQ0UgIOKAlCBhbnkgc2VjdGlvbiBsb25nZXIgdGhhbiB+NDUgc3Bva2VuIHNlY29uZHMgd2l0aCBubwogICAgICAgICAgICAgICAgICAgIHBhdHRlcm4gaW50ZXJydXB0IChxdWVzdGlvbiwgdHVybiwgcmV2ZWFsLCBsaXN0LCBleGFtcGxlKQogICAgICAgICAgICAgICAgICAgIGlzIGEgZHJvcC1vZmYgcmlzawogICogT1BFTiBMT09QUyAgICDigJQgbG9vcHMgb3BlbmVkICgibGF0ZXIgSSdsbCBzaG93IHlvdS4uLiIpIHZzIGNsb3NlZDsKICAgICAgICAgICAgICAgICAgICBhIHNjcmlwdCB0aGF0IG9wZW5zIGxvb3BzIGFuZCBuZXZlciBwYXlzIHRoZW0gb2ZmCiAgICAgICAgICAgICAgICAgICAgdHJhaW5zIHZpZXdlcnMgdG8gbGVhdmUKICAqIElOVEVSUlVQVCBHQVAg4oCUIGF2ZXJhZ2Ugd29yZHMgYmV0d2VlbiBwYXR0ZXJuIGludGVycnVwdHMgYWNyb3NzIHRoZQogICAgICAgICAgICAgICAgICAgIHdob2xlIHNjcmlwdAoKU3BlYWtpbmcgcGFjZSBhc3N1bXB0aW9uOiAxNTAgd29yZHMgcGVyIG1pbnV0ZSAoYWRqdXN0YWJsZSB3aXRoIC0td3BtKS4KClVzYWdlOgogICAgcHl0aG9uMyByZXRlbnRpb25fYXVkaXQucHkgc2NyaXB0LnR4dAogICAgcHl0aG9uMyByZXRlbnRpb25fYXVkaXQucHkgc2NyaXB0LnR4dCAtLXdwbSAxNDAgLS1tYXgtc2VjdGlvbiA1MAoiIiIKCmZyb20gX19mdXR1cmVfXyBpbXBvcnQgYW5ub3RhdGlvbnMKCmltcG9ydCBhcmdwYXJzZQppbXBvcnQgcmUKaW1wb3J0IHN5cwoKSU5URVJSVVBUX1BBVFRFUk5TID0gWwogICAgciJcPyIsIHIiXGJidXRcYiIsIHIiXGJob3dldmVyXGIiLCByIlxiaGVyZSdzIHRoZVxiIiwgciJcYmhlcmUgaXMgdGhlXGIiLAogICAgciJcYndhdGNoXGIiLCByIlxibG9va1xiIiwgciJcYmZpcnN0XGIiLCByIlxic2Vjb25kXGIiLCByIlxidGhpcmRcYiIsCiAgICByIlxiZmluYWxseVxiIiwgciJcYmZvciBleGFtcGxlXGIiLCByIlxiaW1hZ2luZVxiIiwgciJcYnBsb3QgdHdpc3RcYiIsCiAgICByIlxidGhlIGNhdGNoXGIiLCByIlxic3VycHJpc2VcYiIsIHIiXGJtaXN0YWtlXGIiLCByIlxic2VjcmV0XGIiLApdCkxPT1BfT1BFTkVSUyA9IFsKICAgIHIiXGJsYXRlclxiIiwgciJcYmluIGEgKG1vbWVudHxzZWNvbmR8Yml0KVxiIiwgciJcYnN0aWNrIGFyb3VuZFxiIiwKICAgIHIiXGJjb21pbmcgdXBcYiIsIHIiXGJpJ2xsIHNob3cgeW91XGIiLCByIlxid2UnbGwgZ2V0IHRvXGIiLAogICAgciJcYndhaXQgKGZvcnx1bnRpbClcYiIsIHIiXGJieSB0aGUgZW5kXGIiLCByIlxiZmluZCBvdXRcYiIsCl0KSE9PS19NQVJLRVJTID0gSU5URVJSVVBUX1BBVFRFUk5TICsgTE9PUF9PUEVORVJTICsgW3IiXGQiXQoKCmRlZiBzcGxpdF9zZWN0aW9ucyh0ZXh0OiBzdHIpIC0+IGxpc3RbdHVwbGVbc3RyLCBzdHJdXToKICAgICIiIlNwbGl0IGludG8gKGxhYmVsLCBib2R5KSBzZWN0aW9ucyBvbiBibGFuayBsaW5lcyAvIGhlYWRlcnMgLyBbbW06c3NdLiIiIgogICAgcmF3ID0gcmUuc3BsaXQociJcblxzKlxuIiwgdGV4dC5zdHJpcCgpKQogICAgc2VjdGlvbnMgPSBbXQogICAgZm9yIGksIGJsb2NrIGluIGVudW1lcmF0ZShyYXcpOgogICAgICAgIGJsb2NrID0gYmxvY2suc3RyaXAoKQogICAgICAgIGlmIG5vdCBibG9jazoKICAgICAgICAgICAgY29udGludWUKICAgICAgICBmaXJzdCwgXywgcmVzdCA9IGJsb2NrLnBhcnRpdGlvbigiXG4iKQogICAgICAgIGZpcnN0ID0gZmlyc3Quc3RyaXAoKQogICAgICAgIHRzID0gcmUubWF0Y2gociJeXFtcZHsxLDJ9OlxkezJ9KD86OlxkezJ9KT9cXVxzKiguKikkIiwgZmlyc3QpCiAgICAgICAgaWYgdHMgYW5kIHJlc3Q6CiAgICAgICAgICAgIGxhYmVsID0gKGZpcnN0LnJlcGxhY2UoIlsiLCAiIikucmVwbGFjZSgiXSIsICIiKSkuc3RyaXAoKQogICAgICAgICAgICBzZWN0aW9ucy5hcHBlbmQoKGxhYmVsLCByZXN0LnN0cmlwKCkpKQogICAgICAgIGVsaWYgcmUubWF0Y2gociJeW0EtWl1bQS1aMC05IDpcLSddezMsfSQiLCBmaXJzdCkgYW5kIHJlc3Q6CiAgICAgICAgICAgIHNlY3Rpb25zLmFwcGVuZCgoZmlyc3QsIHJlc3Quc3RyaXAoKSkpCiAgICAgICAgZWxzZToKICAgICAgICAgICAgc2VjdGlvbnMuYXBwZW5kKChmIlNlY3Rpb24ge2kgKyAxfSIsIGJsb2NrKSkKICAgIHJldHVybiBzZWN0aW9ucwoKCmRlZiBfY291bnQocGF0dGVybnM6IGxpc3Rbc3RyXSwgdGV4dDogc3RyKSAtPiBpbnQ6CiAgICByZXR1cm4gc3VtKGxlbihyZS5maW5kYWxsKHAsIHRleHQsIGZsYWdzPXJlLklHTk9SRUNBU0UpKSBmb3IgcCBpbiBwYXR0ZXJucykKCgpkZWYgYXVkaXQodGV4dDogc3RyLCB3cG06IGludCA9IDE1MCwgbWF4X3NlY3Rpb25fczogZmxvYXQgPSA0NS4wKSAtPiBkaWN0OgogICAgd29yZHNfdG90YWwgPSBsZW4odGV4dC5zcGxpdCgpKQogICAgc2VjdGlvbnMgPSBzcGxpdF9zZWN0aW9ucyh0ZXh0KQogICAgZmluZGluZ3M6IGxpc3Rbc3RyXSA9IFtdCgogICAgIyBIb29rIHdpbmRvdzogZmlyc3QgNzUgd29yZHMuCiAgICBob29rX3RleHQgPSAiICIuam9pbih0ZXh0LnNwbGl0KClbOjc1XSkKICAgIGhvb2tfaGl0cyA9IF9jb3VudChIT09LX01BUktFUlMsIGhvb2tfdGV4dCkKICAgIGlmIGhvb2tfaGl0cyA9PSAwOgogICAgICAgIGZpbmRpbmdzLmFwcGVuZCgiSE9PSzogdGhlIGZpcnN0IDMwIHNlY29uZHMgY29udGFpbiBubyBxdWVzdGlvbiwgbnVtYmVyLCAiCiAgICAgICAgICAgICAgICAgICAgICAgICJvcGVuIGxvb3Agb3IgdHVybiDigJQgdGhlIHByb21pc2UgaXMgbWlzc2luZy4iKQogICAgZWxpZiBob29rX2hpdHMgPCAyOgogICAgICAgIGZpbmRpbmdzLmFwcGVuZCgiSE9PSzogb25seSBvbmUgaG9vayBtYXJrZXIgaW4gdGhlIGZpcnN0IDMwIHNlY29uZHMg4oCUICIKICAgICAgICAgICAgICAgICAgICAgICAgImNvbnNpZGVyIHN0YWNraW5nIGEgcXVlc3Rpb24gKyBhIHNwZWNpZmljIG51bWJlci4iKQoKICAgICMgU2VjdGlvbiBwYWNpbmcuCiAgICBzZWN0aW9uX3Jvd3MgPSBbXQogICAgZm9yIGxhYmVsLCBib2R5IGluIHNlY3Rpb25zOgogICAgICAgIG4gPSBsZW4oYm9keS5zcGxpdCgpKQogICAgICAgIHNlY3MgPSBuIC8gd3BtICogNjAKICAgICAgICBpbnRlcnJ1cHRzID0gX2NvdW50KElOVEVSUlVQVF9QQVRURVJOUywgYm9keSkKICAgICAgICAjIFJpc2sgPSBsb25nIHNlY3Rpb24gQU5EIHNwYXJzZSBpbnRlcnJ1cHRzIChvbmUgc3RyYXkgImJ1dCIgaW4gNDdzCiAgICAgICAgIyBvZiBmbGF0IGV4cG9zaXRpb24gZG9lcyBub3Qgc2F2ZSBhIHNlY3Rpb24pLgogICAgICAgIHJpc2sgPSBzZWNzID4gbWF4X3NlY3Rpb25fcyBhbmQgc2VjcyAvIG1heChpbnRlcnJ1cHRzLCAxKSA+IG1heF9zZWN0aW9uX3MKICAgICAgICBzZWN0aW9uX3Jvd3MuYXBwZW5kKHsibGFiZWwiOiBsYWJlbCwgIndvcmRzIjogbiwgInNlY29uZHMiOiByb3VuZChzZWNzKSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAiaW50ZXJydXB0cyI6IGludGVycnVwdHMsICJyaXNrIjogcmlza30pCiAgICAgICAgaWYgcmlzazoKICAgICAgICAgICAgZmluZGluZ3MuYXBwZW5kKGYiUEFDRTogJ3tsYWJlbH0nIHJ1bnMgfntzZWNzOi4wZn1zIHdpdGggb25seSB7aW50ZXJydXB0c30gIgogICAgICAgICAgICAgICAgICAgICAgICAgICAgInBhdHRlcm4gaW50ZXJydXB0KHMpIOKAlCBhZGQgYSBxdWVzdGlvbiwgdHVybiBvciBleGFtcGxlLiIpCgogICAgIyBJbnRlcnJ1cHQgZ2FwLgogICAgdG90YWxfaW50ZXJydXB0cyA9IF9jb3VudChJTlRFUlJVUFRfUEFUVEVSTlMsIHRleHQpCiAgICBnYXAgPSByb3VuZCh3b3Jkc190b3RhbCAvIHRvdGFsX2ludGVycnVwdHMpIGlmIHRvdGFsX2ludGVycnVwdHMgZWxzZSB3b3Jkc190b3RhbAogICAgaWYgZ2FwID4gMTIwOgogICAgICAgIGZpbmRpbmdzLmFwcGVuZChmIlJIWVRITTogcGF0dGVybiBpbnRlcnJ1cHRzIGNvbWUgZXZlcnkgfntnYXB9IHdvcmRzICIKICAgICAgICAgICAgICAgICAgICAgICAgIih0YXJnZXQ6IGV2ZXJ5IDYwLTEwMCkg4oCUIHRoZSBtaWRkbGUgd2lsbCBmZWVsIGZsYXQuIikKCiAgICAjIE9wZW4gbG9vcHMuCiAgICBsb29wcyA9IF9jb3VudChMT09QX09QRU5FUlMsIHRleHQpCiAgICBpZiBsb29wcyA9PSAwOgogICAgICAgIGZpbmRpbmdzLmFwcGVuZCgiTE9PUFM6IG5vIG9wZW4gbG9vcHMgYXQgYWxsIOKAlCBub3RoaW5nIHB1bGxzIHRoZSB2aWV3ZXIgZm9yd2FyZC4iKQogICAgZWxpZiBsb29wcyA+PSA0OgogICAgICAgIGZpbmRpbmdzLmFwcGVuZChmIkxPT1BTOiB7bG9vcHN9IG9wZW4gbG9vcHMg4oCUIG1ha2Ugc3VyZSBlYWNoIG9uZSBpcyB2aXNpYmx5ICIKICAgICAgICAgICAgICAgICAgICAgICAgInBhaWQgb2ZmLCBvciB2aWV3ZXJzIGxlYXJuIHRoZSBwcm9taXNlcyBhcmUgZW1wdHkuIikKCiAgICByZXR1cm4geyJ3b3JkcyI6IHdvcmRzX3RvdGFsLCAibWludXRlcyI6IHJvdW5kKHdvcmRzX3RvdGFsIC8gd3BtLCAxKSwKICAgICAgICAgICAgInNlY3Rpb25zIjogc2VjdGlvbl9yb3dzLCAiaW50ZXJydXB0X2dhcF93b3JkcyI6IGdhcCwKICAgICAgICAgICAgIm9wZW5fbG9vcHMiOiBsb29wcywgImZpbmRpbmdzIjogZmluZGluZ3N9CgoKZGVmIG1haW4oYXJndjogbGlzdFtzdHJdIHwgTm9uZSA9IE5vbmUpIC0+IGludDoKICAgIGFwID0gYXJncGFyc2UuQXJndW1lbnRQYXJzZXIoZGVzY3JpcHRpb249IkF1ZGl0IGEgc2NyaXB0J3MgcGFjaW5nLCBob29rIHdpbmRvdyBhbmQgb3BlbiBsb29wcy4iKQogICAgYXAuYWRkX2FyZ3VtZW50KCJzY3JpcHQiLCBoZWxwPSJwbGFpbi10ZXh0IHNjcmlwdCBmaWxlIikKICAgIGFwLmFkZF9hcmd1bWVudCgiLS13cG0iLCB0eXBlPWludCwgZGVmYXVsdD0xNTAsIGhlbHA9InNwZWFraW5nIHBhY2UsIHdvcmRzIHBlciBtaW51dGUgKGRlZmF1bHQgMTUwKSIpCiAgICBhcC5hZGRfYXJndW1lbnQoIi0tbWF4LXNlY3Rpb24iLCB0eXBlPWZsb2F0LCBkZWZhdWx0PTQ1LjAsCiAgICAgICAgICAgICAgICAgICAgaGVscD0ibWF4IHNlY29uZHMgYSBzZWN0aW9uIG1heSBydW4gd2l0aCBubyBwYXR0ZXJuIGludGVycnVwdCAoZGVmYXVsdCA0NSkiKQogICAgYXJncyA9IGFwLnBhcnNlX2FyZ3MoYXJndikKCiAgICB3aXRoIG9wZW4oYXJncy5zY3JpcHQsIGVuY29kaW5nPSJ1dGYtOCIpIGFzIGZoOgogICAgICAgIHRleHQgPSBmaC5yZWFkKCkKICAgIGlmIGxlbih0ZXh0LnNwbGl0KCkpIDwgNDA6CiAgICAgICAgcHJpbnQoIkVSUk9SOiBzY3JpcHQgdG9vIHNob3J0IHRvIGF1ZGl0ICg8IDQwIHdvcmRzKS4iLCBmaWxlPXN5cy5zdGRlcnIpCiAgICAgICAgcmV0dXJuIDIKCiAgICByID0gYXVkaXQodGV4dCwgYXJncy53cG0sIGFyZ3MubWF4X3NlY3Rpb24pCiAgICBwcmludChmIlNjcmlwdDoge3JbJ3dvcmRzJ119IHdvcmRzICAofntyWydtaW51dGVzJ119IG1pbiBhdCB7YXJncy53cG19IHdwbSkgICAiCiAgICAgICAgICBmIk9wZW4gbG9vcHM6IHtyWydvcGVuX2xvb3BzJ119ICAgSW50ZXJydXB0IGdhcDogfntyWydpbnRlcnJ1cHRfZ2FwX3dvcmRzJ119IHdvcmRzXG4iKQogICAgcHJpbnQoZiJ7J1NFQ1RJT04nOjwyOH17J1dPUkRTJzo+N317J35TRUNTJzo+N317J0lOVEVSUlVQVFMnOj4xMn0gIFJJU0siKQogICAgZm9yIHMgaW4gclsic2VjdGlvbnMiXToKICAgICAgICBwcmludChmIntzWydsYWJlbCddWzoyN106PDI4fXtzWyd3b3JkcyddOj43fXtzWydzZWNvbmRzJ106Pjd9e3NbJ2ludGVycnVwdHMnXTo+MTJ9ICAiCiAgICAgICAgICAgICAgZiJ7J0RST1AtT0ZGIFJJU0snIGlmIHNbJ3Jpc2snXSBlbHNlICcnfSIpCiAgICBwcmludCgpCiAgICBpZiByWyJmaW5kaW5ncyJdOgogICAgICAgIHByaW50KCJGSU5ESU5HUyIpCiAgICAgICAgZm9yIGYgaW4gclsiZmluZGluZ3MiXToKICAgICAgICAgICAgcHJpbnQoZiIgIC0ge2Z9IikKICAgIGVsc2U6CiAgICAgICAgcHJpbnQoIk5vIHN0cnVjdHVyYWwgcmV0ZW50aW9uIHJpc2tzIGZvdW5kLiBGaWxtIGl0LiIpCiAgICByZXR1cm4gMAoKCmlmIF9fbmFtZV9fID09ICJfX21haW5fXyI6CiAgICByYWlzZSBTeXN0ZW1FeGl0KG1haW4oKSkK
+#!/usr/bin/env python3
+"""retention_audit.py — audit a script's pacing before you film it.
+
+Retention is decided on paper. This tool reads a script (plain text;
+sections separated by blank lines, optional [mm:ss] markers or ALL-CAPS
+section headers) and checks the mechanics that keep viewers watching:
+
+  * HOOK WINDOW   — the first ~75 words (30 seconds at speaking pace) must
+                    contain a promise: a question, a number, an open loop
+  * SECTION PACE  — any section longer than ~45 spoken seconds with no
+                    pattern interrupt (question, turn, reveal, list, example)
+                    is a drop-off risk
+  * OPEN LOOPS    — loops opened ("later I'll show you...") vs closed;
+                    a script that opens loops and never pays them off
+                    trains viewers to leave
+  * INTERRUPT GAP — average words between pattern interrupts across the
+                    whole script
+
+Speaking pace assumption: 150 words per minute (adjustable with --wpm).
+
+Usage:
+    python3 retention_audit.py script.txt
+    python3 retention_audit.py script.txt --wpm 140 --max-section 50
+"""
+
+from __future__ import annotations
+
+import argparse
+import re
+import sys
+
+INTERRUPT_PATTERNS = [
+    r"\?", r"\bbut\b", r"\bhowever\b", r"\bhere's the\b", r"\bhere is the\b",
+    r"\bwatch\b", r"\blook\b", r"\bfirst\b", r"\bsecond\b", r"\bthird\b",
+    r"\bfinally\b", r"\bfor example\b", r"\bimagine\b", r"\bplot twist\b",
+    r"\bthe catch\b", r"\bsurprise\b", r"\bmistake\b", r"\bsecret\b",
+]
+LOOP_OPENERS = [
+    r"\blater\b", r"\bin a (moment|second|bit)\b", r"\bstick around\b",
+    r"\bcoming up\b", r"\bi'll show you\b", r"\bwe'll get to\b",
+    r"\bwait (for|until)\b", r"\bby the end\b", r"\bfind out\b",
+]
+HOOK_MARKERS = INTERRUPT_PATTERNS + LOOP_OPENERS + [r"\d"]
+
+
+def split_sections(text: str) -> list[tuple[str, str]]:
+    """Split into (label, body) sections on blank lines / headers / [mm:ss]."""
+    raw = re.split(r"\n\s*\n", text.strip())
+    sections = []
+    for i, block in enumerate(raw):
+        block = block.strip()
+        if not block:
+            continue
+        first, _, rest = block.partition("\n")
+        first = first.strip()
+        ts = re.match(r"^\[\d{1,2}:\d{2}(?::\d{2})?\]\s*(.*)$", first)
+        if ts and rest:
+            label = (first.replace("[", "").replace("]", "")).strip()
+            sections.append((label, rest.strip()))
+        elif re.match(r"^[A-Z][A-Z0-9 :\-']{3,}$", first) and rest:
+            sections.append((first, rest.strip()))
+        else:
+            sections.append((f"Section {i + 1}", block))
+    return sections
+
+
+def _count(patterns: list[str], text: str) -> int:
+    return sum(len(re.findall(p, text, flags=re.IGNORECASE)) for p in patterns)
+
+
+def audit(text: str, wpm: int = 150, max_section_s: float = 45.0) -> dict:
+    words_total = len(text.split())
+    sections = split_sections(text)
+    findings: list[str] = []
+
+    # Hook window: first 75 words.
+    hook_text = " ".join(text.split()[:75])
+    hook_hits = _count(HOOK_MARKERS, hook_text)
+    if hook_hits == 0:
+        findings.append("HOOK: the first 30 seconds contain no question, number, "
+                        "open loop or turn — the promise is missing.")
+    elif hook_hits < 2:
+        findings.append("HOOK: only one hook marker in the first 30 seconds — "
+                        "consider stacking a question + a specific number.")
+
+    # Section pacing.
+    section_rows = []
+    for label, body in sections:
+        n = len(body.split())
+        secs = n / wpm * 60
+        interrupts = _count(INTERRUPT_PATTERNS, body)
+        # Risk = long section AND sparse interrupts (one stray "but" in 47s
+        # of flat exposition does not save a section).
+        risk = secs > max_section_s and secs / max(interrupts, 1) > max_section_s
+        section_rows.append({"label": label, "words": n, "seconds": round(secs),
+                             "interrupts": interrupts, "risk": risk})
+        if risk:
+            findings.append(f"PACE: '{label}' runs ~{secs:.0f}s with only {interrupts} "
+                            "pattern interrupt(s) — add a question, turn or example.")
+
+    # Interrupt gap.
+    total_interrupts = _count(INTERRUPT_PATTERNS, text)
+    gap = round(words_total / total_interrupts) if total_interrupts else words_total
+    if gap > 120:
+        findings.append(f"RHYTHM: pattern interrupts come every ~{gap} words "
+                        "(target: every 60-100) — the middle will feel flat.")
+
+    # Open loops.
+    loops = _count(LOOP_OPENERS, text)
+    if loops == 0:
+        findings.append("LOOPS: no open loops at all — nothing pulls the viewer forward.")
+    elif loops >= 4:
+        findings.append(f"LOOPS: {loops} open loops — make sure each one is visibly "
+                        "paid off, or viewers learn the promises are empty.")
+
+    return {"words": words_total, "minutes": round(words_total / wpm, 1),
+            "sections": section_rows, "interrupt_gap_words": gap,
+            "open_loops": loops, "findings": findings}
+
+
+def main(argv: list[str] | None = None) -> int:
+    ap = argparse.ArgumentParser(description="Audit a script's pacing, hook window and open loops.")
+    ap.add_argument("script", help="plain-text script file")
+    ap.add_argument("--wpm", type=int, default=150, help="speaking pace, words per minute (default 150)")
+    ap.add_argument("--max-section", type=float, default=45.0,
+                    help="max seconds a section may run with no pattern interrupt (default 45)")
+    args = ap.parse_args(argv)
+
+    with open(args.script, encoding="utf-8") as fh:
+        text = fh.read()
+    if len(text.split()) < 40:
+        print("ERROR: script too short to audit (< 40 words).", file=sys.stderr)
+        return 2
+
+    r = audit(text, args.wpm, args.max_section)
+    print(f"Script: {r['words']} words  (~{r['minutes']} min at {args.wpm} wpm)   "
+          f"Open loops: {r['open_loops']}   Interrupt gap: ~{r['interrupt_gap_words']} words\n")
+    print(f"{'SECTION':<28}{'WORDS':>7}{'~SECS':>7}{'INTERRUPTS':>12}  RISK")
+    for s in r["sections"]:
+        print(f"{s['label'][:27]:<28}{s['words']:>7}{s['seconds']:>7}{s['interrupts']:>12}  "
+              f"{'DROP-OFF RISK' if s['risk'] else ''}")
+    print()
+    if r["findings"]:
+        print("FINDINGS")
+        for f in r["findings"]:
+            print(f"  - {f}")
+    else:
+        print("No structural retention risks found. Film it.")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
