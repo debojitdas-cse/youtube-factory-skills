@@ -1,1 +1,179 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJob29rX3Njb3Jlci5weSDigJQgc2NvcmUgYW5kIHJhbmsgdmlkZW8gaG9va3MgYWdhaW5zdCBhIHRyYW5zcGFyZW50IHJ1YnJpYy4KCkEgImhvb2siIGlzIHRoZSBmaXJzdCBsaW5lIG9mIGEgc2NyaXB0LCB0aGUgdGl0bGUncyBwcm9taXNlLCBvciB0aGUgb3BlbmluZwpzZW50ZW5jZSBzcG9rZW4gb24gY2FtZXJhLiBUaGlzIHRvb2wgc2NvcmVzIGVhY2ggaG9vayAwLTEwMCB1c2luZyBwdWJsaXNoZWQsCmluc3BlY3RhYmxlIHJ1bGVzIChubyBNTCwgbm8gQVBJIGtleSkgc28gYSBjcmVhdG9yIGNhbiBjb21wYXJlIGRyYWZ0cwpvYmplY3RpdmVseSBiZWZvcmUgZmlsbWluZy4KClVzYWdlOgogICAgcHl0aG9uMyBob29rX3Njb3Jlci5weSBob29rcy50eHQKICAgIHB5dGhvbjMgaG9va19zY29yZXIucHkgLS1ob29rICJJIHdhc3RlZCAkNCwwMDAgb24gYWRzIiAtLWhvb2sgIk15IG1vcm5pbmcgcm91dGluZSIKICAgIHB5dGhvbjMgaG9va19zY29yZXIucHkgaG9va3MudHh0IC0tbWluLXNjb3JlIDYwICAgIyBleGl0IDEgaWYgbm9uZSByZWFjaCBpdAoKSW5wdXQgZmlsZSBmb3JtYXQ6IG9uZSBob29rIHBlciBsaW5lOyBibGFuayBsaW5lcyBhbmQgbGluZXMgc3RhcnRpbmcKd2l0aCAnIycgYXJlIGlnbm9yZWQuCgpSdWJyaWMgKG1heCAxMDApOgogICAgQ3VyaW9zaXR5IGdhcCAuLi4uLi4gdXAgdG8gMjUgIG9wZW4tbG9vcCBwaHJhc2luZyAoInRoZSByZWFsIHJlYXNvbiIsICJub2JvZHkgdGVsbHMgeW91IikKICAgIFNwZWNpZmljaXR5IC4uLi4uLi4uIHVwIHRvIDIwICBjb25jcmV0ZSBudW1iZXJzLCBtb25leSwgdGltZWZyYW1lcywgbmFtZWQgdGhpbmdzCiAgICBBdWRpZW5jZSBhZGRyZXNzIC4uLiB1cCB0byAxNSAgc2Vjb25kIHBlcnNvbiAoInlvdSIsICJ5b3VyIikgb3IgYSBuYW1lZCBhdWRpZW5jZQogICAgVGVuc2lvbiAvIGNvbnRyYXN0IC4gdXAgdG8gMTUgIG5lZ2F0aW9uLCBtaXN0YWtlcywgYmVmb3JlL2FmdGVyLCAic3RvcCIsICJ2cyIKICAgIFBvd2VyIHdvcmRzIC4uLi4uLi4uIHVwIHRvIDEwICAyIHBvaW50cyBlYWNoLCBjYXBwZWQKICAgIExlbmd0aCBmaXQgLi4uLi4uLi4uIHVwIHRvIDEwICA1LTEyIHdvcmRzIGlzIHRoZSBzcG9rZW4taG9vayBzd2VldCBzcG90CiAgICBRdWVzdGlvbiBmb3JtIC4uLi4uLiB1cCB0byAgNSAgYSBnZW51aW5lIHF1ZXN0aW9uIGVhcm5zIGEgc21hbGwgYm9udXMKIiIiCgpmcm9tIF9fZnV0dXJlX18gaW1wb3J0IGFubm90YXRpb25zCgppbXBvcnQgYXJncGFyc2UKaW1wb3J0IHJlCmltcG9ydCBzeXMKCkNVUklPU0lUWV9QSFJBU0VTID0gWwogICAgIm5vYm9keSB0ZWxscyB5b3UiLCAibm8gb25lIHRlbGxzIHlvdSIsICJ0aGUgcmVhbCByZWFzb24iLCAidGhlIHRydXRoIGFib3V0IiwKICAgICJ3aGF0IG5vYm9keSIsICJ3aGF0IG5vIG9uZSIsICJzZWNyZXQiLCAiaGlkZGVuIiwgIm5vYm9keSB0YWxrcyBhYm91dCIsCiAgICAibm8gb25lIHRhbGtzIGFib3V0IiwgIndoYXQgaGFwcGVucyB3aGVuIiwgInRoZSBtaXN0YWtlIiwgImJlZm9yZSB5b3UiLAogICAgInlvdSB3b24ndCBiZWxpZXZlIiwgInlvdSB3b250IGJlbGlldmUiLCAidGhlIG9uZSB0aGluZyIsICJ3aHkgbm9ib2R5IiwKICAgICJ3aHkgbm8gb25lIiwgIm5vYm9keSBrbm93cyIsICJtb3N0IHBlb3BsZSBkb24ndCBrbm93IiwgIm1vc3QgcGVvcGxlIGRvbnQga25vdyIsCiAgICAidGhpcyBvbmUgdGhpbmciLCAiYmVmb3JlIGkgbGVhcm5lZCIsICJ3aXNoIGkga25ldyIsICJ0aGUgaGFyZCB3YXkiLAogICAgImkgd2FzIHdyb25nIiwgImxlYXJuZWQgdGhpcyIsCl0KClBPV0VSX1dPUkRTID0gWwogICAgImZyZWUiLCAicHJvdmVuIiwgImV4YWN0IiwgImV4YWN0bHkiLCAic3RlcC1ieS1zdGVwIiwgInN0ZXAgYnkgc3RlcCIsCiAgICAibmV2ZXIiLCAiYWx3YXlzIiwgImZpcnN0IiwgImxhc3QiLCAib25seSIsICJldmVyeSIsICJpbnN0YW50bHkiLAogICAgImZpbmFsbHkiLCAibmV3IiwgImJpZ2dlc3QiLCAid29yc3QiLCAiYmVzdCIsICJmYXN0ZXN0IiwgImVhc2llc3QiLAogICAgImNoZWFwZXN0IiwgIm1pc3Rha2UiLCAid3JvbmciLCAic3RvcCIsICJ3YXJuaW5nIiwgInRydXRoIiwgInJlYWwiLApdCgpURU5TSU9OX1dPUkRTID0gWwogICAgImRvbid0IiwgImRvbnQiLCAibmV2ZXIiLCAic3RvcCIsICJ3cm9uZyIsICJtaXN0YWtlIiwgImZhaWwiLCAiZmFpbGVkIiwKICAgICJ3YXN0ZSIsICJ3YXN0ZWQiLCAibG9zdCIsICJicm9rZSIsICJydWluZWQiLCAia2lsbGVkIiwgInZzIiwgInZlcnN1cyIsCiAgICAiYnV0IiwgImluc3RlYWQiLCAiYWxtb3N0IiwgIm5lYXJseSIsICJoYXRlIiwgInJlZ3JldCIsCl0KCkdFTkVSSUNfV09SRFMgPSB7InZpZGVvIiwgInZsb2ciLCAiZXBpc29kZSIsICJwYXJ0IiwgInVwZGF0ZSIsICJzdHVmZiIsICJ0aGluZ3MifQoKCmRlZiBfY29udGFpbnNfYW55KHRleHQ6IHN0ciwgcGhyYXNlczogbGlzdFtzdHJdKSAtPiBsaXN0W3N0cl06CiAgICByZXR1cm4gW3AgZm9yIHAgaW4gcGhyYXNlcyBpZiBwIGluIHRleHRdCgoKZGVmIHNjb3JlX2hvb2soaG9vazogc3RyKSAtPiBkaWN0OgogICAgIiIiUmV0dXJuIHsndG90YWwnOiBpbnQsICdwYXJ0cyc6IHtmYWN0b3I6IChwb2ludHMsIG5vdGUpfX0gZm9yIG9uZSBob29rLiIiIgogICAgdGV4dCA9IGhvb2suc3RyaXAoKQogICAgbG93ID0gdGV4dC5sb3dlcigpCiAgICB3b3JkcyA9IHJlLmZpbmRhbGwociJbQS1aYS16MC05JyQlLixdKyIsIHRleHQpCiAgICBuX3dvcmRzID0gbGVuKHdvcmRzKQogICAgcGFydHM6IGRpY3Rbc3RyLCB0dXBsZVtpbnQsIHN0cl1dID0ge30KCiAgICAjIC0tLSBDdXJpb3NpdHkgZ2FwICgwLTI1KSAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tCiAgICBoaXRzID0gX2NvbnRhaW5zX2FueShsb3csIENVUklPU0lUWV9QSFJBU0VTKQogICAgcHRzID0gbWluKDI1LCAxNSArIDUgKiAobGVuKGhpdHMpIC0gMSkpIGlmIGhpdHMgZWxzZSAwCiAgICBpZiBub3QgaGl0cyBhbmQgKCIuLi4iIGluIHRleHQgb3IgdGV4dC5lbmRzd2l0aCgi4oCUIikgb3IgdGV4dC5lbmRzd2l0aCgiLSIpKToKICAgICAgICBwdHMgPSA4CiAgICAgICAgaGl0cyA9IFsidHJhaWxpbmcgb3BlbiBsb29wIl0KICAgIHBhcnRzWyJjdXJpb3NpdHlfZ2FwIl0gPSAocHRzLCBmIm9wZW4tbG9vcCBwaHJhc2luZzoge2hpdHN9IiBpZiBoaXRzIGVsc2UgIm5vIG9wZW4tbG9vcCBwaHJhc2luZyIpCgogICAgIyAtLS0gU3BlY2lmaWNpdHkgKDAtMjApIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQogICAgbnVtYmVycyA9IHJlLmZpbmRhbGwociJcJD9cZFtcZCxdKig/OlwuXGQrKT9ccz8oPzolfGt8bXx4fGRheXM/fHdlZWtzP3xtb250aHM/fHllYXJzP3xob3Vycz98bWludXRlcz98c2Vjb25kcz8pPyIsIGxvdykKICAgIG51bWJlcnMgPSBbbiBmb3IgbiBpbiBudW1iZXJzIGlmIGFueShjaC5pc2RpZ2l0KCkgZm9yIGNoIGluIG4pXQogICAgcHRzID0gMAogICAgaWYgbnVtYmVyczoKICAgICAgICBwdHMgPSAxMiArIG1pbig4LCA0ICogKGxlbihudW1iZXJzKSAtIDEpKQogICAgICAgIGlmIGFueSgoIiQiIGluIG4gb3IgIiUiIGluIG4pIGZvciBuIGluIG51bWJlcnMpOgogICAgICAgICAgICBwdHMgPSBtaW4oMjAsIHB0cyArIDQpICAjIGEgbW9uZXkgb3IgcGVyY2VudGFnZSBmaWd1cmUgaXMgcGVhayBzcGVjaWZpY2l0eQogICAgcGFydHNbInNwZWNpZmljaXR5Il0gPSAocHRzLCBmImNvbmNyZXRlIGZpZ3VyZXM6IHtudW1iZXJzfSIgaWYgbnVtYmVycyBlbHNlICJubyBudW1iZXJzIG9yIGNvbmNyZXRlIGZpZ3VyZXMiKQoKICAgICMgLS0tIEF1ZGllbmNlIGFkZHJlc3MgKDAtMTUpIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0KICAgIGlmIHJlLnNlYXJjaChyIlxiKHlvdXx5b3VyfHlvdSdyZXx5b3Vyc2VsZilcYiIsIGxvdyk6CiAgICAgICAgcHRzLCBub3RlID0gMTUsICJzcGVha3MgZGlyZWN0bHkgdG8gdGhlIHZpZXdlciAoJ3lvdScpIgogICAgZWxpZiByZS5zZWFyY2gociJcYihiZWdpbm5lcnM/fGNyZWF0b3JzP3xzdHVkZW50cz98ZGV2ZWxvcGVycz98Z2FtZXJzP3xjb29rcz98cGFyZW50cz98ZnJlZWxhbmNlcnM/fG1hcmtldGVycz8pXGIiLCBsb3cpOgogICAgICAgIHB0cywgbm90ZSA9IDEwLCAibmFtZXMgYSBzcGVjaWZpYyBhdWRpZW5jZSIKICAgIGVsc2U6CiAgICAgICAgcHRzLCBub3RlID0gMCwgImRvZXMgbm90IGFkZHJlc3MgdGhlIHZpZXdlciBvciBhIG5hbWVkIGF1ZGllbmNlIgogICAgcGFydHNbImF1ZGllbmNlIl0gPSAocHRzLCBub3RlKQoKICAgICMgLS0tIFRlbnNpb24gLyBjb250cmFzdCAoMC0xNSkgLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0KICAgIGhpdHMgPSBfY29udGFpbnNfYW55KGxvdywgVEVOU0lPTl9XT1JEUykKICAgIHB0cyA9IG1pbigxNSwgNSAqIGxlbihoaXRzKSkKICAgIHBhcnRzWyJ0ZW5zaW9uIl0gPSAocHRzLCBmInRlbnNpb24gd29yZHM6IHtoaXRzfSIgaWYgaGl0cyBlbHNlICJubyBuZWdhdGlvbiwgbWlzdGFrZSBvciBjb250cmFzdCIpCgogICAgIyAtLS0gUG93ZXIgd29yZHMgKDAtMTApIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tCiAgICBoaXRzID0gX2NvbnRhaW5zX2FueShsb3csIFBPV0VSX1dPUkRTKQogICAgcHRzID0gbWluKDEwLCAyICogbGVuKGhpdHMpKQogICAgcGFydHNbInBvd2VyX3dvcmRzIl0gPSAocHRzLCBmInBvd2VyIHdvcmRzOiB7aGl0c30iIGlmIGhpdHMgZWxzZSAibm8gcG93ZXIgd29yZHMiKQoKICAgICMgLS0tIExlbmd0aCBmaXQgKDAtMTApIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQogICAgaWYgNSA8PSBuX3dvcmRzIDw9IDEyOgogICAgICAgIHB0cywgbm90ZSA9IDEwLCBmIntuX3dvcmRzfSB3b3JkcyDigJQgaW4gdGhlIDUtMTIgc3dlZXQgc3BvdCIKICAgIGVsaWYgMyA8PSBuX3dvcmRzIDw9IDE2OgogICAgICAgIHB0cywgbm90ZSA9IDYsIGYie25fd29yZHN9IHdvcmRzIOKAlCB3b3JrYWJsZSBidXQgbm90IGlkZWFsIgogICAgZWxzZToKICAgICAgICBwdHMsIG5vdGUgPSAyLCBmIntuX3dvcmRzfSB3b3JkcyDigJQgdG9vIHsnc2hvcnQgdG8gcHJvbWlzZSBhbnl0aGluZycgaWYgbl93b3JkcyA8IDMgZWxzZSAnbG9uZyB0byBzYXkgaW4gb25lIGJyZWF0aCd9IgogICAgcGFydHNbImxlbmd0aCJdID0gKHB0cywgbm90ZSkKCiAgICAjIC0tLSBRdWVzdGlvbiBmb3JtICgwLTUpIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0KICAgIGlmIHRleHQucnN0cmlwKCkuZW5kc3dpdGgoIj8iKToKICAgICAgICBwdHMsIG5vdGUgPSA1LCAicXVlc3Rpb24gZm9ybSBpbnZpdGVzIGFuIGFuc3dlciIKICAgIGVsc2U6CiAgICAgICAgcHRzLCBub3RlID0gMCwgInN0YXRlbWVudCBmb3JtIgogICAgcGFydHNbInF1ZXN0aW9uIl0gPSAocHRzLCBub3RlKQoKICAgICMgLS0tIEdlbmVyaWMtd29yZCBwZW5hbHR5IC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQogICAgZ2VuZXJpYyA9IFt3IGZvciB3IGluICh3ZC5zdHJpcCgiLiwnIikubG93ZXIoKSBmb3Igd2QgaW4gd29yZHMpIGlmIHcgaW4gR0VORVJJQ19XT1JEU10KICAgIHBlbmFsdHkgPSBtaW4oMTAsIDUgKiBsZW4oZ2VuZXJpYykpCiAgICBpZiBwZW5hbHR5OgogICAgICAgIHBhcnRzWyJnZW5lcmljX3BlbmFsdHkiXSA9ICgtcGVuYWx0eSwgZiJnZW5lcmljIGZpbGxlciB3b3Jkczoge2dlbmVyaWN9IikKCiAgICB0b3RhbCA9IG1heCgwLCBtaW4oMTAwLCBzdW0ocCBmb3IgcCwgXyBpbiBwYXJ0cy52YWx1ZXMoKSkpKQogICAgcmV0dXJuIHsiaG9vayI6IHRleHQsICJ0b3RhbCI6IHRvdGFsLCAicGFydHMiOiBwYXJ0c30KCgpkZWYgcmFua19ob29rcyhob29rczogbGlzdFtzdHJdKSAtPiBsaXN0W2RpY3RdOgogICAgc2NvcmVkID0gW3Njb3JlX2hvb2soaCkgZm9yIGggaW4gaG9va3MgaWYgaC5zdHJpcCgpXQogICAgc2NvcmVkLnNvcnQoa2V5PWxhbWJkYSBzOiBzWyJ0b3RhbCJdLCByZXZlcnNlPVRydWUpCiAgICByZXR1cm4gc2NvcmVkCgoKZGVmIGZvcm1hdF9yZXBvcnQoc2NvcmVkOiBsaXN0W2RpY3RdKSAtPiBzdHI6CiAgICBsaW5lcyA9IFtdCiAgICBmb3IgaSwgcyBpbiBlbnVtZXJhdGUoc2NvcmVkLCAxKToKICAgICAgICBsaW5lcy5hcHBlbmQoZiIje2l9ICBbe3NbJ3RvdGFsJ106M2R9LzEwMF0gIHtzWydob29rJ119IikKICAgICAgICBmb3IgZmFjdG9yLCAocHRzLCBub3RlKSBpbiBzWyJwYXJ0cyJdLml0ZW1zKCk6CiAgICAgICAgICAgIHNpZ24gPSBmIntwdHM6K2R9IiBpZiBmYWN0b3IuZW5kc3dpdGgoInBlbmFsdHkiKSBlbHNlIGYie3B0czoyZH0iCiAgICAgICAgICAgIGxpbmVzLmFwcGVuZChmIiAgICAgIHtmYWN0b3I6PDE2fSB7c2lnbn0gIHtub3RlfSIpCiAgICAgICAgbGluZXMuYXBwZW5kKCIiKQogICAgaWYgc2NvcmVkOgogICAgICAgIGxpbmVzLmFwcGVuZChmIlRvcCBob29rOiBcIntzY29yZWRbMF1bJ2hvb2snXX1cIiAoe3Njb3JlZFswXVsndG90YWwnXX0vMTAwKSIpCiAgICByZXR1cm4gIlxuIi5qb2luKGxpbmVzKQoKCmRlZiBtYWluKGFyZ3Y6IGxpc3Rbc3RyXSB8IE5vbmUgPSBOb25lKSAtPiBpbnQ6CiAgICBhcCA9IGFyZ3BhcnNlLkFyZ3VtZW50UGFyc2VyKGRlc2NyaXB0aW9uPSJTY29yZSBhbmQgcmFuayB2aWRlbyBob29rcyBhZ2FpbnN0IGEgdHJhbnNwYXJlbnQgcnVicmljLiIpCiAgICBhcC5hZGRfYXJndW1lbnQoImZpbGUiLCBuYXJncz0iPyIsIGhlbHA9InRleHQgZmlsZSB3aXRoIG9uZSBob29rIHBlciBsaW5lIikKICAgIGFwLmFkZF9hcmd1bWVudCgiLS1ob29rIiwgYWN0aW9uPSJhcHBlbmQiLCBkZWZhdWx0PVtdLCBoZWxwPSJzY29yZSBhIHNpbmdsZSBob29rIChyZXBlYXRhYmxlKSIpCiAgICBhcC5hZGRfYXJndW1lbnQoIi0tbWluLXNjb3JlIiwgdHlwZT1pbnQsIGRlZmF1bHQ9Tm9uZSwKICAgICAgICAgICAgICAgICAgICBoZWxwPSJleGl0IDEgaWYgdGhlIGJlc3QgaG9vayBzY29yZXMgYmVsb3cgdGhpcyIpCiAgICBhcmdzID0gYXAucGFyc2VfYXJncyhhcmd2KQoKICAgIGhvb2tzOiBsaXN0W3N0cl0gPSBsaXN0KGFyZ3MuaG9vaykKICAgIGlmIGFyZ3MuZmlsZToKICAgICAgICB3aXRoIG9wZW4oYXJncy5maWxlLCBlbmNvZGluZz0idXRmLTgiKSBhcyBmaDoKICAgICAgICAgICAgaG9va3MgKz0gW2xuIGZvciBsbiBpbiBmaC5yZWFkKCkuc3BsaXRsaW5lcygpCiAgICAgICAgICAgICAgICAgICAgICBpZiBsbi5zdHJpcCgpIGFuZCBub3QgbG4ubHN0cmlwKCkuc3RhcnRzd2l0aCgiIyIpXQogICAgaWYgbm90IGhvb2tzOgogICAgICAgIGFwLmVycm9yKCJubyBob29rcyBnaXZlbiAocGFzcyBhIGZpbGUgb3IgLS1ob29rKSIpCgogICAgc2NvcmVkID0gcmFua19ob29rcyhob29rcykKICAgIHByaW50KGZvcm1hdF9yZXBvcnQoc2NvcmVkKSkKCiAgICBpZiBhcmdzLm1pbl9zY29yZSBpcyBub3QgTm9uZSBhbmQgc2NvcmVkWzBdWyJ0b3RhbCJdIDwgYXJncy5taW5fc2NvcmU6CiAgICAgICAgcHJpbnQoZiJGQUlMOiBiZXN0IGhvb2sge3Njb3JlZFswXVsndG90YWwnXX0gPCAtLW1pbi1zY29yZSB7YXJncy5taW5fc2NvcmV9IiwgZmlsZT1zeXMuc3RkZXJyKQogICAgICAgIHJldHVybiAxCiAgICByZXR1cm4gMAoKCmlmIF9fbmFtZV9fID09ICJfX21haW5fXyI6CiAgICByYWlzZSBTeXN0ZW1FeGl0KG1haW4oKSkK
+#!/usr/bin/env python3
+"""hook_scorer.py — score and rank video hooks against a transparent rubric.
+
+A "hook" is the first line of a script, the title's promise, or the opening
+sentence spoken on camera. This tool scores each hook 0-100 using published,
+inspectable rules (no ML, no API key) so a creator can compare drafts
+objectively before filming.
+
+Usage:
+    python3 hook_scorer.py hooks.txt
+    python3 hook_scorer.py --hook "I wasted $4,000 on ads" --hook "My morning routine"
+    python3 hook_scorer.py hooks.txt --min-score 60   # exit 1 if none reach it
+
+Input file format: one hook per line; blank lines and lines starting
+with '#' are ignored.
+
+Rubric (max 100):
+    Curiosity gap ...... up to 25  open-loop phrasing ("the real reason", "nobody tells you")
+    Specificity ........ up to 20  concrete numbers, money, timeframes, named things
+    Audience address ... up to 15  second person ("you", "your") or a named audience
+    Tension / contrast . up to 15  negation, mistakes, before/after, "stop", "vs"
+    Power words ........ up to 10  2 points each, capped
+    Length fit ......... up to 10  5-12 words is the spoken-hook sweet spot
+    Question form ...... up to  5  a genuine question earns a small bonus
+"""
+
+from __future__ import annotations
+
+import argparse
+import re
+import sys
+
+CURIOSITY_PHRASES = [
+    "nobody tells you", "no one tells you", "the real reason", "the truth about",
+    "what nobody", "what no one", "secret", "hidden", "nobody talks about",
+    "no one talks about", "what happens when", "the mistake", "before you",
+    "you won't believe", "you wont believe", "the one thing", "why nobody",
+    "why no one", "nobody knows", "most people don't know", "most people dont know",
+    "this one thing", "before i learned", "wish i knew", "the hard way",
+    "i was wrong", "learned this",
+]
+
+POWER_WORDS = [
+    "free", "proven", "exact", "exactly", "step-by-step", "step by step",
+    "never", "always", "first", "last", "only", "every", "instantly",
+    "finally", "new", "biggest", "worst", "best", "fastest", "easiest",
+    "cheapest", "mistake", "wrong", "stop", "warning", "truth", "real",
+]
+
+TENSION_WORDS = [
+    "don't", "dont", "never", "stop", "wrong", "mistake", "fail", "failed",
+    "waste", "wasted", "lost", "broke", "ruined", "killed", "vs", "versus",
+    "but", "instead", "almost", "nearly", "hate", "regret",
+]
+
+GENERIC_WORDS = {"video", "vlog", "episode", "part", "update", "stuff", "things"}
+
+
+def _contains_any(text: str, phrases: list[str]) -> list[str]:
+    return [p for p in phrases if p in text]
+
+
+def score_hook(hook: str) -> dict:
+    """Return {'total': int, 'parts': {factor: (points, note)}} for one hook."""
+    text = hook.strip()
+    low = text.lower()
+    words = re.findall(r"[A-Za-z0-9'$%.,]+", text)
+    n_words = len(words)
+    parts: dict[str, tuple[int, str]] = {}
+
+    # --- Curiosity gap (0-25) -------------------------------------------------
+    hits = _contains_any(low, CURIOSITY_PHRASES)
+    pts = min(25, 15 + 5 * (len(hits) - 1)) if hits else 0
+    if not hits and ("..." in text or text.endswith("—") or text.endswith("-")):
+        pts = 8
+        hits = ["trailing open loop"]
+    parts["curiosity_gap"] = (pts, f"open-loop phrasing: {hits}" if hits else "no open-loop phrasing")
+
+    # --- Specificity (0-20) ---------------------------------------------------
+    numbers = re.findall(r"\$?\d[\d,]*(?:\.\d+)?\s?(?:%|k|m|x|days?|weeks?|months?|years?|hours?|minutes?|seconds?)?", low)
+    numbers = [n for n in numbers if any(ch.isdigit() for ch in n)]
+    pts = 0
+    if numbers:
+        pts = 12 + min(8, 4 * (len(numbers) - 1))
+        if any(("$" in n or "%" in n) for n in numbers):
+            pts = min(20, pts + 4)  # a money or percentage figure is peak specificity
+    parts["specificity"] = (pts, f"concrete figures: {numbers}" if numbers else "no numbers or concrete figures")
+
+    # --- Audience address (0-15) ----------------------------------------------
+    if re.search(r"\b(you|your|you're|yourself)\b", low):
+        pts, note = 15, "speaks directly to the viewer ('you')"
+    elif re.search(r"\b(beginners?|creators?|students?|developers?|gamers?|cooks?|parents?|freelancers?|marketers?)\b", low):
+        pts, note = 10, "names a specific audience"
+    else:
+        pts, note = 0, "does not address the viewer or a named audience"
+    parts["audience"] = (pts, note)
+
+    # --- Tension / contrast (0-15) --------------------------------------------
+    hits = _contains_any(low, TENSION_WORDS)
+    pts = min(15, 5 * len(hits))
+    parts["tension"] = (pts, f"tension words: {hits}" if hits else "no negation, mistake or contrast")
+
+    # --- Power words (0-10) -----------------------------------------------------
+    hits = _contains_any(low, POWER_WORDS)
+    pts = min(10, 2 * len(hits))
+    parts["power_words"] = (pts, f"power words: {hits}" if hits else "no power words")
+
+    # --- Length fit (0-10) ------------------------------------------------------
+    if 5 <= n_words <= 12:
+        pts, note = 10, f"{n_words} words — in the 5-12 sweet spot"
+    elif 3 <= n_words <= 16:
+        pts, note = 6, f"{n_words} words — workable but not ideal"
+    else:
+        pts, note = 2, f"{n_words} words — too {'short to promise anything' if n_words < 3 else 'long to say in one breath'}"
+    parts["length"] = (pts, note)
+
+    # --- Question form (0-5) ----------------------------------------------------
+    if text.rstrip().endswith("?"):
+        pts, note = 5, "question form invites an answer"
+    else:
+        pts, note = 0, "statement form"
+    parts["question"] = (pts, note)
+
+    # --- Generic-word penalty ---------------------------------------------------
+    generic = [w for w in (wd.strip(".,'").lower() for wd in words) if w in GENERIC_WORDS]
+    penalty = min(10, 5 * len(generic))
+    if penalty:
+        parts["generic_penalty"] = (-penalty, f"generic filler words: {generic}")
+
+    total = max(0, min(100, sum(p for p, _ in parts.values())))
+    return {"hook": text, "total": total, "parts": parts}
+
+
+def rank_hooks(hooks: list[str]) -> list[dict]:
+    scored = [score_hook(h) for h in hooks if h.strip()]
+    scored.sort(key=lambda s: s["total"], reverse=True)
+    return scored
+
+
+def format_report(scored: list[dict]) -> str:
+    lines = []
+    for i, s in enumerate(scored, 1):
+        lines.append(f"#{i}  [{s['total']:3d}/100]  {s['hook']}")
+        for factor, (pts, note) in s["parts"].items():
+            sign = f"{pts:+d}" if factor.endswith("penalty") else f"{pts:2d}"
+            lines.append(f"      {factor:<16} {sign}  {note}")
+        lines.append("")
+    if scored:
+        lines.append(f"Top hook: \"{scored[0]['hook']}\" ({scored[0]['total']}/100)")
+    return "\n".join(lines)
+
+
+def main(argv: list[str] | None = None) -> int:
+    ap = argparse.ArgumentParser(description="Score and rank video hooks against a transparent rubric.")
+    ap.add_argument("file", nargs="?", help="text file with one hook per line")
+    ap.add_argument("--hook", action="append", default=[], help="score a single hook (repeatable)")
+    ap.add_argument("--min-score", type=int, default=None,
+                    help="exit 1 if the best hook scores below this")
+    args = ap.parse_args(argv)
+
+    hooks: list[str] = list(args.hook)
+    if args.file:
+        with open(args.file, encoding="utf-8") as fh:
+            hooks += [ln for ln in fh.read().splitlines()
+                      if ln.strip() and not ln.lstrip().startswith("#")]
+    if not hooks:
+        ap.error("no hooks given (pass a file or --hook)")
+
+    scored = rank_hooks(hooks)
+    print(format_report(scored))
+
+    if args.min_score is not None and scored[0]["total"] < args.min_score:
+        print(f"FAIL: best hook {scored[0]['total']} < --min-score {args.min_score}", file=sys.stderr)
+        return 1
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
