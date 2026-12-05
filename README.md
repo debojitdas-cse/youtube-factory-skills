@@ -1,1 +1,167 @@
-IyDwn46sIFlvdVR1YmUgRmFjdG9yeSBTa2lsbHMKCioqQW4gQUkgY3JlYXRvciB0ZWFtIGZvciB5b3VyIGNoYW5uZWwg4oCUIDE1IGFnZW50IHNraWxscyArIDUgcmVhbCB0b29scyB0aGF0IGRvIHRoZSBtYXRocy4qKgoKWyFbTGljZW5zZTogTUlUXShodHRwczovL2ltZy5zaGllbGRzLmlvL2JhZGdlL0xpY2Vuc2UtTUlULWdyZWVuLnN2ZyldKExJQ0VOU0UpClshW1B5dGhvbiAzLjEwK10oaHR0cHM6Ly9pbWcuc2hpZWxkcy5pby9iYWRnZS9weXRob24tMy4xMCUyQi1ibHVlLnN2ZyldKHRvb2xzLykKWyFbVGVzdHNdKGh0dHBzOi8vaW1nLnNoaWVsZHMuaW8vYmFkZ2UvdGVzdHMtMTIlMjBwYXNzaW5nLWJyaWdodGdyZWVuLnN2ZyldKHRlc3RzLykKWyFbUFJzIFdlbGNvbWVdKGh0dHBzOi8vaW1nLnNoaWVsZHMuaW8vYmFkZ2UvUFJzLXdlbGNvbWUtb3JhbmdlLnN2ZyldKENPTlRSSUJVVElORy5tZCkKCk1vc3QgIkFJIGZvciBZb3VUdWJlcnMiIHBhY2tzIGFyZSBwcm9tcHRzIGFuZCB2aWJlcy4gVGhpcyBvbmUgaXMgYSB3b3JraW5nCnRlYW06ICoqMTUgQ2xhdWRlIGFnZW50IHNraWxscyoqIHRoYXQgY292ZXIgdGhlIHdob2xlIGxpZmUgb2YgYSB2aWRlbyDigJQKcmVzZWFyY2gsIGhvb2tzLCBzY3JpcHRpbmcsIHBhY2thZ2luZywgZWRpdGluZywgcmV0ZW50aW9uLCBTRU8sIHBsYW5uaW5nLApyZXB1cnBvc2luZywgYW5hbHl0aWNzLCBjb21tdW5pdHkgYW5kIHNhZmV0eSDigJQgYmFja2VkIGJ5ICoqNSBkZXBlbmRlbmN5LWZyZWUKUHl0aG9uIHRvb2xzKiogdGhhdCBhY3R1YWxseSBjb21wdXRlIHRoZSBudW1iZXJzIHRoZSBza2lsbHMgdGFsayBhYm91dC4KTm8gQVBJIGtleXMuIE5vIGF1dG8tcG9zdGluZy4gRXZlcnl0aGluZyBpcyBhIGRyYWZ0ICp5b3UqIGFwcHJvdmUuCgo+IFdvcmtzIHdpdGggQ2xhdWRlIENvZGUgYW5kIGFueSBhZ2VudCB0aGF0IHJlYWRzIGBTS0lMTC5tZGAgZmlsZXMuCj4gVGhlIHRvb2xzIHJ1biBhbnl3aGVyZSBQeXRob24gMy4xMCsgcnVucyDigJQgbm8gcGlwIGluc3RhbGxzLCBwdXJlIHN0ZGxpYi4KCi0tLQoKIyMg4pqhIEluc3RhbGwgKDMgc3RlcHMpCgpgYGBiYXNoCiMgMS4gQ2xvbmUKZ2l0IGNsb25lIGh0dHBzOi8vZ2l0aHViLmNvbS9kZWJvaml0ZGFzLWNzZS95b3V0dWJlLWZhY3Rvcnktc2tpbGxzLmdpdAoKIyAyLiBDb3B5IHRoZSBza2lsbHMgaW50byB5b3VyIGFnZW50J3Mgc2tpbGwgZm9sZGVyCmNwIC1yIHlvdXR1YmUtZmFjdG9yeS1za2lsbHMvc2tpbGxzLyogfi8uY2xhdWRlL3NraWxscy8gICAgICMgZ2xvYmFsCiMg4oCmb3IgcGVyLXByb2plY3Q6ICBjcCAtciB5b3V0dWJlLWZhY3Rvcnktc2tpbGxzL3NraWxscy8qIC5jbGF1ZGUvc2tpbGxzLwoKIyAzLiBVc2UgdGhlbQojIEluIENsYXVkZTogIC95dC1ob29rcyAibXkgdmlkZW8gYWJvdXQgcXVpdHRpbmcgc29jaWFsIG1lZGlhIgpgYGAKClRoZSB0b29scyBuZWVkIG5vIGluc3RhbGwgYXQgYWxsOgoKYGBgYmFzaApweXRob24zIHRvb2xzL2hvb2tfc2NvcmVyLnB5IGV4YW1wbGVzL2hvb2tzLnR4dApgYGAKCiMjIPCfp5HigI3wn6Sd4oCN8J+nkSBUaGUgdGVhbSDigJQgMTUgc2tpbGxzCgp8IENvbW1hbmQgfCBXaGF0IGl0IGRvZXMgfAp8LS0tfC0tLXwKfCBgL3l0LXJlc2VhcmNoYCB8IFRvcGljICYgbmljaGUgcmVzZWFyY2g6IGRlbWFuZCBzaWduYWxzLCBjb21wZXRpdGlvbiBnYXBzLCBhIGdvL25vLWdvIHZlcmRpY3QgfAp8IGAveXQtdmlyYWxgIHwgT3V0bGllciBhbmFseXNpcyDigJQgd2h5IHlvdXIgKG9yIGEgcml2YWwncykgYmlnZ2VzdCB2aWRlb3MgYmVhdCB0aGUgY2hhbm5lbCBhdmVyYWdlIHwKfCBgL3l0LWhvb2tzYCB8IEhvb2sgbGFiOiBhIDI2LWZvcm11bGEgbGlicmFyeSArIGEgMTAwLXBvaW50IHNjb3JpbmcgcnVicmljIHwKfCBgL3l0LXNjcmlwdGAgfCBGdWxsIGxvbmctZm9ybSBzY3JpcHRzOiBob29rLCBvcGVuIGxvb3BzLCBwYXlvZmYsIHByb2R1Y3Rpb24gbm90ZXMgfAp8IGAveXQtc2hvcnRzYCB8IFN1Yi02MHMgc2NyaXB0cyBlbmdpbmVlcmVkIGZvciBjb21wbGV0aW9uIGFuZCBsb29waW5nIHwKfCBgL3l0LXBhY2thZ2VgIHwgVGl0bGUgKyB0aHVtYm5haWwgYXMgT05FIHVuaXQg4oCUIHdpdGggYSBkdXBsaWNhdGlvbiBjaGVjayB8CnwgYC95dC10aHVtYm5haWxgIHwgRXhlY3V0YWJsZSB0aHVtYm5haWwgYnJpZWZzOiBzdWJqZWN0LCBlbW90aW9uLCB0ZXh0LCBjb2xvdXIsIHRoZSAxMCUgdGVzdCB8CnwgYC95dC1lZGl0YCB8IFRyYW5zY3JpcHQg4oaSIHRpbWVzdGFtcGVkIGVkaXQgcGxhbjogY3V0cywgQi1yb2xsLCBwaWNrdXBzIHwKfCBgL3l0LXJldGVudGlvbmAgfCBTY3JpcHQgcGFjaW5nIGF1ZGl0OiBob29rIHdpbmRvdywgZHJvcC1vZmYgY2xpZmZzLCBsb29wIGxlZGdlciB8CnwgYC95dC1zZW9gIHwgVGhlIGZ1bGwgbWV0YWRhdGEgcGFjazogdGl0bGUsIGRlc2NyaXB0aW9uLCB0YWdzLCBjaGFwdGVycywgcGlubmVkIGNvbW1lbnQgfAp8IGAveXQtcGxhbmAgfCBBIHdlZWtseSBwbGFuIGJ1aWx0IGZyb20geW91ciAqYWN0dWFsKiBhdmFpbGFibGUgaG91cnMsIHdpdGggYSBidWZmZXIgcnVsZSB8CnwgYC95dC1yZXB1cnBvc2VgIHwgT25lIGxvbmcgdmlkZW8g4oaSIHNob3J0cywgcG9zdHMgYW5kIGEgc2VxdWVsIGJyaWVmIHwKfCBgL3l0LWFuYWx5dGljc2AgfCBQZXJmb3JtYW5jZSByZXZpZXcgbG9vcDogZnVubmVsIGRpYWdub3NpcyDihpIgb25lIGV4cGVyaW1lbnQgcGVyIHZpZGVvIHwKfCBgL3l0LWNvbW11bml0eWAgfCBDb21tdW5pdHkgcG9zdHMsIHBvbGxzIGFuZCByZXBseSBzdHJhdGVneSBiZXR3ZWVuIHVwbG9hZHMgfAp8IGAveXQtc2FmZXR5YCB8IFByZS1wdWJsaXNoIGNoZWNrbGlzdDogY29weXJpZ2h0LCByZXVzZWQgY29udGVudCwgQUkgZGlzY2xvc3VyZSwgcG9saWN5IHwKCiMjIPCfm6DvuI8gVGhlIHRvb2xzIOKAlCByZWFsIG91dHB1dCwgbm90IG1vY2stdXBzCgpFdmVyeSBvdXRwdXQgYmVsb3cgaXMgcGFzdGVkIGZyb20gYW4gYWN0dWFsIHJ1biBvbiB0aGUgc2FtcGxlIGRhdGEgaW4KW2BleGFtcGxlcy9gXShleGFtcGxlcy8pLgoKIyMjIDEuIEhvb2sgc2NvcmVyIOKAlCByYW5rIGhvb2tzIGFnYWluc3QgYSB0cmFuc3BhcmVudCBydWJyaWMKCmBgYGJhc2gKJCBweXRob24zIHRvb2xzL2hvb2tfc2NvcmVyLnB5IGV4YW1wbGVzL2hvb2tzLnR4dAojMSAgWyA1OS8xMDBdICBXaGF0IGhhcHBlbnMgd2hlbiB5b3UgdXBsb2FkIGV2ZXJ5IGRheSBmb3IgMzAgZGF5cz8KICAgICAgY3VyaW9zaXR5X2dhcCAgICAxNSAgb3Blbi1sb29wIHBocmFzaW5nOiBbJ3doYXQgaGFwcGVucyB3aGVuJ10KICAgICAgc3BlY2lmaWNpdHkgICAgICAxMiAgY29uY3JldGUgZmlndXJlczogWyczMCBkYXlzJ10KICAgICAgYXVkaWVuY2UgICAgICAgICAxNSAgc3BlYWtzIGRpcmVjdGx5IHRvIHRoZSB2aWV3ZXIgKCd5b3UnKQogICAgICAuLi4KIzEwIFsgIDEvMTAwXSAgV2VsY29tZSBiYWNrIHRvIHRoZSBjaGFubmVsLCBpbiB0aGlzIHZpZGVvIHdlIHdpbGwgdGFsayBhYm91dCBlZGl0aW5nCmBgYAoKIyMjIDIuIERlYWQtYWlyIGZpbmRlciDigJQgdHJhbnNjcmlwdCBpbiwgY3V0IGxpc3Qgb3V0CgpgYGBiYXNoCiQgcHl0aG9uMyB0b29scy9kZWFkX2Fpci5weSBleGFtcGxlcy90cmFuc2NyaXB0LnNydApDVVQgTElTVAotLS0tLS0tLQpbRklMTEVSICBdIDAwOjAwICA0LjEgZmlsbGVycyBwZXIgMTAwIHdvcmRzICg2IHRvdGFsOyB3b3JzdDogbGlrZSB4MiwgdW0geDEsIC4uLikKW0RFQUQgQUlSXSAwMDowNyAgMi42cyBzaWxlbmNlIGZyb20gMDA6MDcgdG8gMDA6MDkg4oCUIHRyaW0gdG8gfjAuM3MKW1JFVEFLRSAgXSAwMDoxNyAgbGluZSBhdCAwMDoxNyByZXBlYXRzIGF0IDAwOjIwIChzaW1pbGFyaXR5IDk1JSkg4oCUIGN1dCB0aGUgZmlyc3QgdGFrZQpbREVBRCBBSVJdIDAwOjI4ICA0LjVzIHNpbGVuY2UgZnJvbSAwMDoyOCB0byAwMDozMiDigJQgdHJpbSB0byB+MC4zcwoKU1VNTUFSWQotLS0tLS0tCkRlYWQgYWlyOiAyIGdhcHMsIDcuMXMgdG90YWwgICBSZXRha2VzOiAxICAgRmlsbGVyOiA0LjEgcGVyIDEwMCB3b3JkcwpgYGAKCiMjIyAzLiBQYWNrYWdlIGNoZWNrZXIg4oCUIGNhdGNoIHRpdGxlL3RodW1ibmFpbCBkdXBsaWNhdGlvbiBiZWZvcmUgcHVibGlzaGluZwoKYGBgYmFzaAokIHB5dGhvbjMgdG9vbHMvcGFja2FnZV9jaGVjay5weSAtLXRpdGxlICJJIEJ1aWx0IGEgU3RhcnR1cCBpbiAyNCBIb3VycyIgLS10aHVtYiAiSSBCVUlMVCBBIFNUQVJUVVAiCiAgW0ZBSUxdIGR1cGxpY2F0aW9uOiAxMDAlIG9mIHRodW1ibmFpbCB3b3JkcyByZXBlYXQgdGhlIHRpdGxlIChidWlsdCwgc3RhcnR1cCkg4oCUCiAgICAgICAgIHRoZSB0aHVtYm5haWwgc2hvdWxkIGFkZCBhIE5FVyBpZGVhLCBub3QgZWNobwpWRVJESUNUOiBGQUlMCmBgYAoKIyMjIDQuIE91dGxpZXIgZmluZGVyIOKAlCB5b3VyIHByb3ZlbiBkZW1hbmQgc2lnbmFscywgcmFua2VkIHZzIHlvdXIgbWVkaWFuCgpgYGBiYXNoCiQgcHl0aG9uMyB0b29scy9vdXRsaWVyX2ZpbmRlci5weSBleGFtcGxlcy92aWRlb3MuY3N2CkNoYW5uZWwgc2l6ZTogMTQgdmlkZW9zICAgTWVkaWFuIHZpZXdzOiAxNSwwNzUgICBNZWFuIHZpZXdzOiAyMCwxMzIKT3V0bGllcnMgKD49IDN4IG1lZGlhbik6IDIKCiMxICA0LjF4IG1lZGlhbiAgNjEsNTAwIHZpZXdzCiAgICBXaHkgbm9ib2R5IHdhdGNoZXMgeW91ciB2aWRlb3MgKHRoZSByZWFsIHJlYXNvbikKICAgIGZhY3RvcnM6IG5lZ2F0aW9uL2N1cmlvc2l0eSB3b3JkLCBob3cvd2h5IGZyYW1pbmcKIzIgIDMuMnggbWVkaWFuICA0OCwyMDAgdmlld3MKICAgIEkgdHJpZWQgdXBsb2FkaW5nIGV2ZXJ5IGRheSBmb3IgMzAgZGF5cwogICAgZmFjdG9yczogbnVtYmVyIGluIHRpdGxlLCBzaG9ydCB0aXRsZSAoPD00MCBjaGFycykKYGBgCgojIyMgNS4gUmV0ZW50aW9uIGF1ZGl0IOKAlCBmaW5kIHRoZSBkcm9wLW9mZiBiZWZvcmUgeW91ciB2aWV3ZXJzIGRvCgpgYGBiYXNoCiQgcHl0aG9uMyB0b29scy9yZXRlbnRpb25fYXVkaXQucHkgZXhhbXBsZXMvc2NyaXB0LnR4dApTRUNUSU9OICAgICAgICAgICAgICAgICAgICAgICBXT1JEUyAgflNFQ1MgIElOVEVSUlVQVFMgIFJJU0sKMDA6MDAgSE9PSyAgICAgICAgICAgICAgICAgICAgICAgNDUgICAgIDE4ICAgICAgICAgICAxCjAzOjIwIFRIRSBMT05HIE1JRERMRSAgICAgICAgICAgMTE0ICAgICA0NiAgICAgICAgICAgMSAgRFJPUC1PRkYgUklTSwoKRklORElOR1MKICAtIFBBQ0U6ICcwMzoyMCBUSEUgTE9ORyBNSURETEUnIHJ1bnMgfjQ2cyB3aXRoIG9ubHkgMSBwYXR0ZXJuIGludGVycnVwdChzKSDigJQKICAgIGFkZCBhIHF1ZXN0aW9uLCB0dXJuIG9yIGV4YW1wbGUuCmBgYAoKIyMg8J+Xgu+4jyBSZXBvIHN0cnVjdHVyZQoKYGBgCnNraWxscy8gICAgIDE1IGFnZW50IHNraWxscyAoU0tJTEwubWQgZWFjaCkg4oCUIHRoZSBwbGF5Ym9va3MKdG9vbHMvICAgICAgNSBwdXJlLXN0ZGxpYiBQeXRob24gQ0xJcyDigJQgdGhlIGNhbGN1bGF0b3JzCmV4YW1wbGVzLyAgIHNhbXBsZSBpbnB1dHMgKyB0aGUgcmVhbCBvdXRwdXRzIHRoZXkgcHJvZHVjZQp0ZXN0cy8gICAgICBweXRlc3Qgc3VpdGUgZm9yIHRoZSB0b29scyAoMTIgdGVzdHMpCmBgYAoKIyMg4pyFIFRlc3RzCgpgYGBiYXNoCnB5dGhvbjMgLW0gcHl0ZXN0IHRlc3RzLyAtcSAgICAgIyAxMiBwYXNzZWQKYGBgCgojIyDwn5e677iPIFJvYWRtYXAKCi0gWyBdIGB5dC1zcG9uc29yYCDigJQgc3BvbnNvcnNoaXAgcmVhZCBzY3JpcHRzICsgcmF0ZSBzYW5pdHkgY2hlY2tzCi0gWyBdIGB5dC1saXZlYCDigJQgbGl2ZSBzdHJlYW0gcnVuLW9mLXNob3cgcGxhbm5lcgotIFsgXSBDVFIvQVZEIENTViBpbXBvcnRlciBmb3IgYG91dGxpZXJfZmluZGVyLnB5YCAoU3R1ZGlvIGV4cG9ydHMpCi0gWyBdIEhvb2sgc2NvcmVyOiBwZXItbmljaGUgcnVicmljIHByb2ZpbGVzCgojIyDwn6SdIENvbnRyaWJ1dGluZwoKTmV3IGhvb2sgZm9ybXVsYXMsIHNoYXJwZXIgcnVicmljcywgZXh0cmEgdG9vbHMg4oCUIHNlZQpbQ09OVFJJQlVUSU5HLm1kXShDT05UUklCVVRJTkcubWQpLiBUb29scyBtdXN0IHN0YXkgZGVwZW5kZW5jeS1mcmVlOwpza2lsbHMgbXVzdCBzdGF5IG9yaWdpbmFsIGFuZCBkcmFmdC1vbmx5IChub3RoaW5nIGF1dG8tcG9zdHMsIGV2ZXIpLgoKIyMg8J+ThCBMaWNlbnNlCgpbTUlUXShMSUNFTlNFKSDigJQgdXNlIGl0LCBmb3JrIGl0LCBzaGlwIHlvdXIgY2hhbm5lbCB3aXRoIGl0LgoKLS0tCgoqQnVpbHQgYnkgYSBjcmVhdG9yLCBmb3IgY3JlYXRvcnMuIElmIHRoaXMgc2F2ZWQgeW91IG9uZSBiYWQgdXBsb2FkLAphIOKtkCBoZWxwcyB0aGUgbmV4dCBjcmVhdG9yIGZpbmQgaXQuKgo=
+# 🎬 YouTube Factory Skills
+
+**An AI creator team for your channel — 15 agent skills + 5 real tools that do the maths.**
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](tools/)
+[![Tests](https://img.shields.io/badge/tests-12%20passing-brightgreen.svg)](tests/)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-orange.svg)](CONTRIBUTING.md)
+
+Most "AI for YouTubers" packs are prompts and vibes. This one is a working
+team: **15 Claude agent skills** that cover the whole life of a video —
+research, hooks, scripting, packaging, editing, retention, SEO, planning,
+repurposing, analytics, community and safety — backed by **5 dependency-free
+Python tools** that actually compute the numbers the skills talk about.
+No API keys. No auto-posting. Everything is a draft *you* approve.
+
+> Works with Claude Code and any agent that reads `SKILL.md` files.
+> The tools run anywhere Python 3.10+ runs — no pip installs, pure stdlib.
+
+---
+
+## ⚡ Install (3 steps)
+
+```bash
+# 1. Clone
+git clone https://github.com/debojitdas-cse/youtube-factory-skills.git
+
+# 2. Copy the skills into your agent's skill folder
+cp -r youtube-factory-skills/skills/* ~/.claude/skills/     # global
+# …or per-project:  cp -r youtube-factory-skills/skills/* .claude/skills/
+
+# 3. Use them
+# In Claude:  /yt-hooks "my video about quitting social media"
+```
+
+The tools need no install at all:
+
+```bash
+python3 tools/hook_scorer.py examples/hooks.txt
+```
+
+## 🧑‍🤝‍🧑 The team — 15 skills
+
+| Command | What it does |
+|---|---|
+| `/yt-research` | Topic & niche research: demand signals, competition gaps, a go/no-go verdict |
+| `/yt-viral` | Outlier analysis — why your (or a rival's) biggest videos beat the channel average |
+| `/yt-hooks` | Hook lab: a 26-formula library + a 100-point scoring rubric |
+| `/yt-script` | Full long-form scripts: hook, open loops, payoff, production notes |
+| `/yt-shorts` | Sub-60s scripts engineered for completion and looping |
+| `/yt-package` | Title + thumbnail as ONE unit — with a duplication check |
+| `/yt-thumbnail` | Executable thumbnail briefs: subject, emotion, text, colour, the 10% test |
+| `/yt-edit` | Transcript → timestamped edit plan: cuts, B-roll, pickups |
+| `/yt-retention` | Script pacing audit: hook window, drop-off cliffs, loop ledger |
+| `/yt-seo` | The full metadata pack: title, description, tags, chapters, pinned comment |
+| `/yt-plan` | A weekly plan built from your *actual* available hours, with a buffer rule |
+| `/yt-repurpose` | One long video → shorts, posts and a sequel brief |
+| `/yt-analytics` | Performance review loop: funnel diagnosis → one experiment per video |
+| `/yt-community` | Community posts, polls and reply strategy between uploads |
+| `/yt-safety` | Pre-publish checklist: copyright, reused content, AI disclosure, policy |
+
+## 🛠️ The tools — real output, not mock-ups
+
+Every output below is pasted from an actual run on the sample data in
+[`examples/`](examples/).
+
+### 1. Hook scorer — rank hooks against a transparent rubric
+
+```bash
+$ python3 tools/hook_scorer.py examples/hooks.txt
+#1  [ 59/100]  What happens when you upload every day for 30 days?
+      curiosity_gap    15  open-loop phrasing: ['what happens when']
+      specificity      12  concrete figures: ['30 days']
+      audience         15  speaks directly to the viewer ('you')
+      ...
+#10 [  1/100]  Welcome back to the channel, in this video we will talk about editing
+```
+
+### 2. Dead-air finder — transcript in, cut list out
+
+```bash
+$ python3 tools/dead_air.py examples/transcript.srt
+CUT LIST
+--------
+[FILLER  ] 00:00  4.1 fillers per 100 words (6 total; worst: like x2, um x1, ...)
+[DEAD AIR] 00:07  2.6s silence from 00:07 to 00:09 — trim to ~0.3s
+[RETAKE  ] 00:17  line at 00:17 repeats at 00:20 (similarity 95%) — cut the first take
+[DEAD AIR] 00:28  4.5s silence from 00:28 to 00:32 — trim to ~0.3s
+
+SUMMARY
+-------
+Dead air: 2 gaps, 7.1s total   Retakes: 1   Filler: 4.1 per 100 words
+```
+
+### 3. Package checker — catch title/thumbnail duplication before publishing
+
+```bash
+$ python3 tools/package_check.py --title "I Built a Startup in 24 Hours" --thumb "I BUILT A STARTUP"
+  [FAIL] duplication: 100% of thumbnail words repeat the title (built, startup) —
+         the thumbnail should add a NEW idea, not echo
+VERDICT: FAIL
+```
+
+### 4. Outlier finder — your proven demand signals, ranked vs your median
+
+```bash
+$ python3 tools/outlier_finder.py examples/videos.csv
+Channel size: 14 videos   Median views: 15,075   Mean views: 20,132
+Outliers (>= 3x median): 2
+
+#1  4.1x median  61,500 views
+    Why nobody watches your videos (the real reason)
+    factors: negation/curiosity word, how/why framing
+#2  3.2x median  48,200 views
+    I tried uploading every day for 30 days
+    factors: number in title, short title (<=40 chars)
+```
+
+### 5. Retention audit — find the drop-off before your viewers do
+
+```bash
+$ python3 tools/retention_audit.py examples/script.txt
+SECTION                       WORDS  ~SECS  INTERRUPTS  RISK
+00:00 HOOK                       45     18           1
+03:20 THE LONG MIDDLE           114     46           1  DROP-OFF RISK
+
+FINDINGS
+  - PACE: '03:20 THE LONG MIDDLE' runs ~46s with only 1 pattern interrupt(s) —
+    add a question, turn or example.
+```
+
+## 🗂️ Repo structure
+
+```
+skills/     15 agent skills (SKILL.md each) — the playbooks
+tools/      5 pure-stdlib Python CLIs — the calculators
+examples/   sample inputs + the real outputs they produce
+tests/      pytest suite for the tools (12 tests)
+```
+
+## ✅ Tests
+
+```bash
+python3 -m pytest tests/ -q     # 12 passed
+```
+
+## 🗺️ Roadmap
+
+- [ ] `yt-sponsor` — sponsorship read scripts + rate sanity checks
+- [ ] `yt-live` — live stream run-of-show planner
+- [ ] CTR/AVD CSV importer for `outlier_finder.py` (Studio exports)
+- [ ] Hook scorer: per-niche rubric profiles
+
+## 🤝 Contributing
+
+New hook formulas, sharper rubrics, extra tools — see
+[CONTRIBUTING.md](CONTRIBUTING.md). Tools must stay dependency-free;
+skills must stay original and draft-only (nothing auto-posts, ever).
+
+## 📄 License
+
+[MIT](LICENSE) — use it, fork it, ship your channel with it.
+
+---
+
+*Built by a creator, for creators. If this saved you one bad upload,
+a ⭐ helps the next creator find it.*
