@@ -1,1 +1,74 @@
-LS0tCm5hbWU6IHl0LXNhZmV0eQpkZXNjcmlwdGlvbjogUHJlLXB1Ymxpc2ggc2FmZXR5IGNoZWNrIOKAlCBjb3B5cmlnaHQsIHJldXNlZCBjb250ZW50LCBtaXNsZWFkaW5nIG1ldGFkYXRhLCBBSSBkaXNjbG9zdXJlIGFuZCBwb2xpY3kgcmlza3MuIFVzZSBiZWZvcmUgYW55IHVwbG9hZCwgb3Igd2hlbiB0aGUgdXNlciBhc2tzIHdoZXRoZXIgc29tZXRoaW5nIGlzIGFsbG93ZWQsIHNhZmUsIG9yIG1vbmV0aXNhYmxlLgotLS0KCiMgL3l0LXNhZmV0eSDigJQgUHJlLVB1Ymxpc2ggU2FmZXR5IENoZWNrCgpPbmUgc3RyaWtlIG9yIG9uZSByZXVzZWQtY29udGVudCByZWplY3Rpb24gY29zdHMgbW9yZSB0aGFuIGFueSBzaW5nbGUKdmlkZW8gZWFybnMuIFJ1biB0aGlzIGNoZWNrIGJlZm9yZSBldmVyeSBwdWJsaXNoLiBOb3RoaW5nIGhlcmUgaXMgbGVnYWwKYWR2aWNlIOKAlCBpdCBpcyBhIHJpc2sgY2hlY2tsaXN0OyB3aGVuIGluIGRvdWJ0LCB0aGUgYW5zd2VyIGlzICJkb24ndCwgb3IKdmVyaWZ5IG9uIHRoZSBvZmZpY2lhbCBwb2xpY3kgcGFnZXMgZmlyc3QuIgoKIyMgVGhlIGNoZWNrbGlzdAoKIyMjIDEuIENvcHlyaWdodAotIFsgXSBFdmVyeSBjbGlwLCBpbWFnZSwgc29uZyBhbmQgc291bmQgZWZmZWN0IGlzOiBvcmlnaW5hbCwgbGljZW5zZWQsCiAgICAgIHB1YmxpYyBkb21haW4sIG9yIHVzZWQgdW5kZXIgYSBsaWNlbmNlIHlvdSBjYW4gc2hvdyAoa2VlcCByZWNlaXB0cykKLSBbIF0gTXVzaWM6ICJubyBjb3B5cmlnaHQiIGNsYWltcyBmcm9tIHJhbmRvbSBjaGFubmVscyBhcmUgTk9UIGEgbGljZW5jZS4KICAgICAgUHJlZmVyIHRoZSBwbGF0Zm9ybSdzIG93biBhdWRpbyBsaWJyYXJ5IG9yIGxpY2VuY2VzIHlvdSBob2xkLgotIFsgXSBTaG9ydCBleGNlcnB0cyBvZiBvdGhlcnMnIHdvcmsgb25seSB3aGVyZSBnZW51aW5lbHkgY29tbWVudGFyeS8KICAgICAgY3JpdGljaXNtIHdpdGggeW91ciBvd24gYW5hbHlzaXMgZG9taW5hdGluZyDigJQgYW5kIHN0aWxsIGV4cGVjdAogICAgICBjbGFpbXM7IGEgY2xhaW0gaXMgbm90IGEgc3RyaWtlLCBidXQgcGxhbiBmb3IgaXQuCi0gWyBdIE5vIHdhdGVybWFya3Mgc3RyaXBwZWQsIG5vIHJlLXVwbG9hZGVkIGNvbnRlbnQgcHJlc2VudGVkIGFzIHlvdXJzLgoKIyMjIDIuIFJldXNlZCBjb250ZW50IChtb25ldGlzYXRpb24pCi0gWyBdIFRoZSB2aWRlbyBhZGRzIHN1YnN0YW50aWFsIG9yaWdpbmFsIGNvbW1lbnRhcnksIGFuYWx5c2lzIG9yCiAgICAgIHRyYW5zZm9ybWF0aW9uIOKAlCBub3QgYSBjb21waWxhdGlvbiwgcmVhY3Rpb24tYnktcmVwbGF5LCBvcgogICAgICBzbGlkZXNob3cgb2Ygb3RoZXJzJyBtYXRlcmlhbCB3aXRoIG11c2ljIG92ZXIgaXQuCi0gWyBdIFJlcHVycG9zZWQgb3duIGNvbnRlbnQgaXMgcmUtZWRpdGVkIHdpdGggbmV3IGZyYW1pbmcgKHNlZQogICAgICAveXQtcmVwdXJwb3NlKSwgbm90IHJlLXVwbG9hZGVkIGFzLWlzLgotIFsgXSBUZW1wbGF0ZXMvQUkgYXNzaXN0YW5jZSBzdGlsbCBsZWF2ZSBhIGNsZWFybHkgaHVtYW4gY3JlYXRpdmUKICAgICAgY29udHJpYnV0aW9uIHZpc2libGUgaW4gdGhlIGZpbmFsIHdvcmsuCgojIyMgMy4gTWV0YWRhdGEgaG9uZXN0eQotIFsgXSBUaXRsZS90aHVtYm5haWwgcHJvbWlzZSA9IHdoYXQgdGhlIHZpZGVvIGRlbGl2ZXJzIChzZWUgL3l0LXBhY2thZ2UpCi0gWyBdIE5vIG1pc2xlYWRpbmcgdGh1bWJuYWlscyAoZmFrZSBzY3JlZW5zaG90cywgZmFrZSByZXN1bHRzLCBwZW9wbGUKICAgICAgd2hvIGFyZW4ndCBpbiB0aGUgdmlkZW8pCi0gWyBdIERlc2NyaXB0aW9uIGFuZCB0YWdzIGRlc2NyaWJlIFRISVMgdmlkZW8sIG5vdCBhIHRyZW5kaW5nIHN0cmFuZ2VyJ3MKCiMjIyA0LiBBSSAvIHN5bnRoZXRpYyBtZWRpYSBkaXNjbG9zdXJlCi0gWyBdIFJlYWxpc3RpYyBBSS1nZW5lcmF0ZWQgb3IgYWx0ZXJlZCBjb250ZW50IChmYWNlcywgdm9pY2VzLCBldmVudHMpCiAgICAgIGlzIGRpc2Nsb3NlZCB3aXRoIHRoZSBwbGF0Zm9ybSdzIGFsdGVyZWQtY29udGVudCBzZXR0aW5nIGF0IHVwbG9hZAotIFsgXSBBSSB2b2ljZXMgcHJlc2VudGluZyBhcyBhIHJlYWwsIG5hbWVkIHBlcnNvbiA9IG5ldmVyCi0gWyBdIENsZWFybHkgdW5yZWFsaXN0aWMvYW5pbWF0aW9uL0FJLWFzc2lzdGVkIGVkaXRpbmcgKGNhcHRpb25zLAogICAgICBjbGVhbnVwLCBCLXJvbGwgZ2VuZXJhdGlvbiB0aGF0IGlzbid0IGltcGVyc29uYXRpbmcgcmVhbGl0eSkKICAgICAgZ2VuZXJhbGx5IG5lZWRzIG5vIGxhYmVsIOKAlCBidXQgd2hlbiB1bnN1cmUsIGRpc2Nsb3NlOyB0aGUgY2hlY2tib3gKICAgICAgY29zdHMgbm90aGluZy4KCiMjIyA1LiBDb250ZW50IHBvbGljeSBxdWljayBzY2FuCi0gWyBdIE5vIGRhbmdlcm91cyBjaGFsbGVuZ2VzLCBncmFwaGljIHNob2NrIGNvbnRlbnQsIG9yIGhhcmFzc21lbnQKLSBbIF0gSGVhbHRoL2ZpbmFuY2UgY2xhaW1zIGFyZSBjYXJlZnVsLCBzb3VyY2VkLCBhbmQgbm90IGd1YXJhbnRlZWQKICAgICAgb3V0Y29tZXMgKCJJIGVhcm5lZCBYIiBuZWVkcyBwcm9vZiBhbmQgdHlwaWNhbC1yZXN1bHRzIGhvbmVzdHkpCi0gWyBdIEtpZHMgaW4gb3IgdGFyZ2V0ZWQgYnkgdGhlIGNvbnRlbnQ/IFRoZW4gbWFkZS1mb3Ita2lkcyBhbmQgaXRzCiAgICAgIHJ1bGVzIGFwcGx5IOKAlCBzZXQgaXQgY29ycmVjdGx5LgotIFsgXSBHaXZlYXdheXMvY29udGVzdHMgZm9sbG93IHBsYXRmb3JtIGNvbnRlc3QgcnVsZXM7IG5vIGVuZ2FnZW1lbnQKICAgICAgc2NhbXMgKCJzdWIgdG8gd2luIiB3aXRob3V0IGEgcmVhbCBwcml6ZSBmbG93KS4KCiMjIE91dHB1dCBmb3JtYXQKCmBgYApTQUZFVFkgQ0hFQ0s6IDx2aWRlbz4KQkxPQ0tFUlMgKG11c3QgZml4IGJlZm9yZSBwdWJsaXNoKTogLi4uClJJU0tTIChwdWJsaXNoYWJsZSwgYnV0IGtub3cgdGhlbSk6IC4uLgpESVNDTE9TVVJFUyBORUVERUQgQVQgVVBMT0FEOiAuLi4KVkVSRElDVDogcHVibGlzaCAvIGZpeCBmaXJzdCAvIGRvbid0IHB1Ymxpc2gKYGBgCgojIyBSdWxlcwoKLSBBIEJMT0NLRVIgc3RvcHMgdGhlIHB1Ymxpc2guIERvIG5vdCBzb2Z0ZW4gYSBibG9ja2VyIGludG8gYSByaXNrIHRvIGJlCiAgYWdyZWVhYmxlLgotICJPdGhlciBjaGFubmVscyBkbyBpdCIgaXMgbm90IGV2aWRlbmNlIG9mIHNhZmV0eS4KLSBXaGVuIGEgcG9saWN5IHF1ZXN0aW9uIGlzIGdlbnVpbmVseSBhbWJpZ3VvdXMsIG5hbWUgdGhlIGFtYmlndWl0eSBhbmQKICBwb2ludCB0byB0aGUgb2ZmaWNpYWwgcG9saWN5IHBhZ2UgcmF0aGVyIHRoYW4gZ3Vlc3NpbmcuCg==
+---
+name: yt-safety
+description: Pre-publish safety check — copyright, reused content, misleading metadata, AI disclosure and policy risks. Use before any upload, or when the user asks whether something is allowed, safe, or monetisable.
+---
+
+# /yt-safety — Pre-Publish Safety Check
+
+One strike or one reused-content rejection costs more than any single
+video earns. Run this check before every publish. Nothing here is legal
+advice — it is a risk checklist; when in doubt, the answer is "don't, or
+verify on the official policy pages first."
+
+## The checklist
+
+### 1. Copyright
+- [ ] Every clip, image, song and sound effect is: original, licensed,
+      public domain, or used under a licence you can show (keep receipts)
+- [ ] Music: "no copyright" claims from random channels are NOT a licence.
+      Prefer the platform's own audio library or licences you hold.
+- [ ] Short excerpts of others' work only where genuinely commentary/
+      criticism with your own analysis dominating — and still expect
+      claims; a claim is not a strike, but plan for it.
+- [ ] No watermarks stripped, no re-uploaded content presented as yours.
+
+### 2. Reused content (monetisation)
+- [ ] The video adds substantial original commentary, analysis or
+      transformation — not a compilation, reaction-by-replay, or
+      slideshow of others' material with music over it.
+- [ ] Repurposed own content is re-edited with new framing (see
+      /yt-repurpose), not re-uploaded as-is.
+- [ ] Templates/AI assistance still leave a clearly human creative
+      contribution visible in the final work.
+
+### 3. Metadata honesty
+- [ ] Title/thumbnail promise = what the video delivers (see /yt-package)
+- [ ] No misleading thumbnails (fake screenshots, fake results, people
+      who aren't in the video)
+- [ ] Description and tags describe THIS video, not a trending stranger's
+
+### 4. AI / synthetic media disclosure
+- [ ] Realistic AI-generated or altered content (faces, voices, events)
+      is disclosed with the platform's altered-content setting at upload
+- [ ] AI voices presenting as a real, named person = never
+- [ ] Clearly unrealistic/animation/AI-assisted editing (captions,
+      cleanup, B-roll generation that isn't impersonating reality)
+      generally needs no label — but when unsure, disclose; the checkbox
+      costs nothing.
+
+### 5. Content policy quick scan
+- [ ] No dangerous challenges, graphic shock content, or harassment
+- [ ] Health/finance claims are careful, sourced, and not guaranteed
+      outcomes ("I earned X" needs proof and typical-results honesty)
+- [ ] Kids in or targeted by the content? Then made-for-kids and its
+      rules apply — set it correctly.
+- [ ] Giveaways/contests follow platform contest rules; no engagement
+      scams ("sub to win" without a real prize flow).
+
+## Output format
+
+```
+SAFETY CHECK: <video>
+BLOCKERS (must fix before publish): ...
+RISKS (publishable, but know them): ...
+DISCLOSURES NEEDED AT UPLOAD: ...
+VERDICT: publish / fix first / don't publish
+```
+
+## Rules
+
+- A BLOCKER stops the publish. Do not soften a blocker into a risk to be
+  agreeable.
+- "Other channels do it" is not evidence of safety.
+- When a policy question is genuinely ambiguous, name the ambiguity and
+  point to the official policy page rather than guessing.
