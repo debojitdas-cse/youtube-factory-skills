@@ -1,1 +1,195 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJkZWFkX2Fpci5weSDigJQgdHVybiBhIHJhdyB0cmFuc2NyaXB0IGludG8gYW4gZWRpdCBjdXQgbGlzdC4KClJlYWRzIGEgdHJhbnNjcmlwdCBhbmQgZmxhZ3MgdGhlIHRocmVlIHRoaW5ncyB0aGF0IHNsb3cgYSB2aWRlbyBkb3duOgoKICAqIERFQUQgQUlSICDigJQgc2lsZW5jZSBnYXBzIGJldHdlZW4gY3VlcyBsb25nZXIgdGhhbiAtLWdhcCBzZWNvbmRzCiAgKiBSRVRBS0VTICAg4oCUIGNvbnNlY3V0aXZlIGxpbmVzIHRoYXQgc2F5IGFsbW9zdCB0aGUgc2FtZSB0aGluZyB0d2ljZQogICAgICAgICAgICAgICAgKHRoZSBzcGVha2VyIHJlc3RhcnRlZCB0aGUgc2VudGVuY2UpOyBrZWVwIHRoZSBsYXRlciB0YWtlCiAgKiBGSUxMRVIgICAg4oCUICJ1bSIsICJ1aCIsICJ5b3Uga25vdyIsICJiYXNpY2FsbHkiLi4uIGRlbnNpdHkgcGVyIDEwMCB3b3JkcwoKU3VwcG9ydGVkIGlucHV0OgogICogLnNydCBzdWJ0aXRsZSBmaWxlcyAoMDA6MDA6MDEsMDAwIC0tPiAwMDowMDowNCwwMDAgYmxvY2tzKQogICogcGxhaW4gdGV4dCB3aXRoIFttbTpzc10gb3IgW2hoOm1tOnNzXSBwcmVmaXhlcyBwZXIgbGluZQoKVXNhZ2U6CiAgICBweXRob24zIGRlYWRfYWlyLnB5IHRyYW5zY3JpcHQuc3J0CiAgICBweXRob24zIGRlYWRfYWlyLnB5IHRyYW5zY3JpcHQuc3J0IC0tZ2FwIDEuMiAtLXNpbWlsYXJpdHkgMC43NQogICAgcHl0aG9uMyBkZWFkX2Fpci5weSB0cmFuc2NyaXB0LnNydCAtLWZvcm1hdCBqc29uCiIiIgoKZnJvbSBfX2Z1dHVyZV9fIGltcG9ydCBhbm5vdGF0aW9ucwoKaW1wb3J0IGFyZ3BhcnNlCmltcG9ydCBkaWZmbGliCmltcG9ydCBqc29uCmltcG9ydCByZQppbXBvcnQgc3lzCmZyb20gZGF0YWNsYXNzZXMgaW1wb3J0IGRhdGFjbGFzcywgZmllbGQKCkZJTExFUlMgPSBbCiAgICAidW0iLCAidWgiLCAiZXJtIiwgImhtbSIsICJsaWtlIiwgInlvdSBrbm93IiwgImJhc2ljYWxseSIsICJhY3R1YWxseSIsCiAgICAibGl0ZXJhbGx5IiwgInJpZ2h0PyIsICJva2F5IHNvIiwgInNvIHllYWgiLCAiaSBtZWFuIiwKXQoKCkBkYXRhY2xhc3MKY2xhc3MgQ3VlOgogICAgc3RhcnQ6IGZsb2F0CiAgICBlbmQ6IGZsb2F0CiAgICB0ZXh0OiBzdHIKCgpAZGF0YWNsYXNzCmNsYXNzIEZpbmRpbmc6CiAgICBraW5kOiBzdHIKICAgIGF0OiBmbG9hdAogICAgZGV0YWlsOiBzdHIKCgpkZWYgX3RzX3RvX3NlY29uZHModHM6IHN0cikgLT4gZmxvYXQ6CiAgICB0cyA9IHRzLnN0cmlwKCkucmVwbGFjZSgiLCIsICIuIikKICAgIHBhcnRzID0gW2Zsb2F0KHApIGZvciBwIGluIHRzLnNwbGl0KCI6IildCiAgICB3aGlsZSBsZW4ocGFydHMpIDwgMzoKICAgICAgICBwYXJ0cy5pbnNlcnQoMCwgMC4wKQogICAgaCwgbSwgcyA9IHBhcnRzCiAgICByZXR1cm4gaCAqIDM2MDAgKyBtICogNjAgKyBzCgoKZGVmIF9mbXQoc2Vjb25kczogZmxvYXQpIC0+IHN0cjoKICAgIG0sIHMgPSBkaXZtb2QoaW50KHNlY29uZHMpLCA2MCkKICAgIGgsIG0gPSBkaXZtb2QobSwgNjApCiAgICByZXR1cm4gZiJ7aDowMmR9OnttOjAyZH06e3M6MDJkfSIgaWYgaCBlbHNlIGYie206MDJkfTp7czowMmR9IgoKCmRlZiBwYXJzZV9zcnQocmF3OiBzdHIpIC0+IGxpc3RbQ3VlXToKICAgIGN1ZXM6IGxpc3RbQ3VlXSA9IFtdCiAgICBibG9ja3MgPSByZS5zcGxpdChyIlxuXHMqXG4iLCByYXcuc3RyaXAoKSkKICAgIGZvciBibG9jayBpbiBibG9ja3M6CiAgICAgICAgbGluZXMgPSBbbG4uc3RyaXAoKSBmb3IgbG4gaW4gYmxvY2suc3BsaXRsaW5lcygpIGlmIGxuLnN0cmlwKCldCiAgICAgICAgdHNfbGluZSA9IG5leHQoKGxuIGZvciBsbiBpbiBsaW5lcyBpZiAiLS0+IiBpbiBsbiksIE5vbmUpCiAgICAgICAgaWYgbm90IHRzX2xpbmU6CiAgICAgICAgICAgIGNvbnRpbnVlCiAgICAgICAgc3RhcnRfcywgZW5kX3MgPSB0c19saW5lLnNwbGl0KCItLT4iLCAxKQogICAgICAgIHRleHQgPSAiICIuam9pbihsbiBmb3IgbG4gaW4gbGluZXMgaWYgIi0tPiIgbm90IGluIGxuIGFuZCBub3QgbG4uaXNkaWdpdCgpKQogICAgICAgIGN1ZXMuYXBwZW5kKEN1ZShfdHNfdG9fc2Vjb25kcyhzdGFydF9zKSwgX3RzX3RvX3NlY29uZHMoZW5kX3MpLCB0ZXh0LnN0cmlwKCkpKQogICAgcmV0dXJuIGN1ZXMKCgpkZWYgcGFyc2VfdGltZXN0YW1wZWQocmF3OiBzdHIpIC0+IGxpc3RbQ3VlXToKICAgIGN1ZXM6IGxpc3RbQ3VlXSA9IFtdCiAgICBwYXQgPSByZS5jb21waWxlKHIiXFsoXGR7MSwyfTpcZHsyfSg/OjpcZHsyfSk/KVxdXHMqKC4qKSIpCiAgICBmb3IgbGluZSBpbiByYXcuc3BsaXRsaW5lcygpOgogICAgICAgIG0gPSBwYXQubWF0Y2gobGluZS5zdHJpcCgpKQogICAgICAgIGlmIG06CiAgICAgICAgICAgIGN1ZXMuYXBwZW5kKEN1ZShfdHNfdG9fc2Vjb25kcyhtLmdyb3VwKDEpKSwgMC4wLCBtLmdyb3VwKDIpLnN0cmlwKCkpKQogICAgZm9yIGksIGN1ZSBpbiBlbnVtZXJhdGUoY3Vlcyk6ICAjIGVuZCA9IG5leHQgc3RhcnQgKG9yICszcyBmb3IgdGhlIGxhc3QgbGluZSkKICAgICAgICBjdWUuZW5kID0gY3Vlc1tpICsgMV0uc3RhcnQgaWYgaSArIDEgPCBsZW4oY3VlcykgZWxzZSBjdWUuc3RhcnQgKyAzLjAKICAgIHJldHVybiBjdWVzCgoKZGVmIGxvYWRfdHJhbnNjcmlwdChwYXRoOiBzdHIpIC0+IGxpc3RbQ3VlXToKICAgIHdpdGggb3BlbihwYXRoLCBlbmNvZGluZz0idXRmLTgiKSBhcyBmaDoKICAgICAgICByYXcgPSBmaC5yZWFkKCkKICAgIGlmIHBhdGgubG93ZXIoKS5lbmRzd2l0aCgiLnNydCIpIG9yICItLT4iIGluIHJhdzoKICAgICAgICByZXR1cm4gcGFyc2Vfc3J0KHJhdykKICAgIHJldHVybiBwYXJzZV90aW1lc3RhbXBlZChyYXcpCgoKZGVmIF9ub3JtYWxpc2UodGV4dDogc3RyKSAtPiBzdHI6CiAgICByZXR1cm4gcmUuc3ViKHIiW15hLXowLTkgXSIsICIiLCB0ZXh0Lmxvd2VyKCkpLnN0cmlwKCkKCgpkZWYgYW5hbHlzZShjdWVzOiBsaXN0W0N1ZV0sIGdhcF90aHJlc2hvbGQ6IGZsb2F0ID0gMS41LAogICAgICAgICAgICBzaW1pbGFyaXR5OiBmbG9hdCA9IDAuNzgpIC0+IHR1cGxlW2xpc3RbRmluZGluZ10sIGRpY3RdOgogICAgZmluZGluZ3M6IGxpc3RbRmluZGluZ10gPSBbXQogICAgZGVhZF90b3RhbCA9IDAuMAoKICAgIGZvciBwcmV2LCBjdXIgaW4gemlwKGN1ZXMsIGN1ZXNbMTpdKToKICAgICAgICBnYXAgPSBjdXIuc3RhcnQgLSBwcmV2LmVuZAogICAgICAgIGlmIGdhcCA+PSBnYXBfdGhyZXNob2xkOgogICAgICAgICAgICBkZWFkX3RvdGFsICs9IGdhcAogICAgICAgICAgICBmaW5kaW5ncy5hcHBlbmQoRmluZGluZygKICAgICAgICAgICAgICAgICJERUFEIEFJUiIsIHByZXYuZW5kLAogICAgICAgICAgICAgICAgZiJ7Z2FwOi4xZn1zIHNpbGVuY2UgZnJvbSB7X2ZtdChwcmV2LmVuZCl9IHRvIHtfZm10KGN1ci5zdGFydCl9IOKAlCB0cmltIHRvIH4wLjNzIikpCgogICAgZm9yIGkgaW4gcmFuZ2UoMSwgbGVuKGN1ZXMpKToKICAgICAgICBhLCBiID0gX25vcm1hbGlzZShjdWVzW2kgLSAxXS50ZXh0KSwgX25vcm1hbGlzZShjdWVzW2ldLnRleHQpCiAgICAgICAgaWYgYSBhbmQgYjoKICAgICAgICAgICAgcmF0aW8gPSBkaWZmbGliLlNlcXVlbmNlTWF0Y2hlcihOb25lLCBhLCBiKS5yYXRpbygpCiAgICAgICAgICAgIGlmIHJhdGlvID49IHNpbWlsYXJpdHk6CiAgICAgICAgICAgICAgICBmaW5kaW5ncy5hcHBlbmQoRmluZGluZygKICAgICAgICAgICAgICAgICAgICAiUkVUQUtFIiwgY3Vlc1tpIC0gMV0uc3RhcnQsCiAgICAgICAgICAgICAgICAgICAgZiJsaW5lIGF0IHtfZm10KGN1ZXNbaSAtIDFdLnN0YXJ0KX0gcmVwZWF0cyBhdCB7X2ZtdChjdWVzW2ldLnN0YXJ0KX0gIgogICAgICAgICAgICAgICAgICAgIGYiKHNpbWlsYXJpdHkge3JhdGlvOi4wJX0pIOKAlCBjdXQgdGhlIGZpcnN0IHRha2UiKSkKCiAgICB0b3RhbF93b3JkcyA9IHN1bShsZW4oYy50ZXh0LnNwbGl0KCkpIGZvciBjIGluIGN1ZXMpCiAgICBmaWxsZXJfaGl0czogZGljdFtzdHIsIGludF0gPSB7fQogICAgZm9yIGMgaW4gY3VlczoKICAgICAgICBsb3cgPSBmIiB7Yy50ZXh0Lmxvd2VyKCl9ICIKICAgICAgICBmb3IgZiBpbiBGSUxMRVJTOgogICAgICAgICAgICBuID0gbG93LmNvdW50KGYiIHtmfSAiKSArIGxvdy5jb3VudChmIiB7Zn0sIikgKyBsb3cuY291bnQoZiIge2Z9LiIpCiAgICAgICAgICAgIGlmIG46CiAgICAgICAgICAgICAgICBmaWxsZXJfaGl0c1tmXSA9IGZpbGxlcl9oaXRzLmdldChmLCAwKSArIG4KICAgIGZpbGxlcl90b3RhbCA9IHN1bShmaWxsZXJfaGl0cy52YWx1ZXMoKSkKICAgIHBlcl8xMDAgPSByb3VuZCgxMDAgKiBmaWxsZXJfdG90YWwgLyB0b3RhbF93b3JkcywgMSkgaWYgdG90YWxfd29yZHMgZWxzZSAwLjAKICAgIGlmIHBlcl8xMDAgPj0gMi4wOgogICAgICAgIHdvcnN0ID0gIiwgIi5qb2luKGYie2t9IHh7dn0iIGZvciBrLCB2IGluCiAgICAgICAgICAgICAgICAgICAgICAgICAgc29ydGVkKGZpbGxlcl9oaXRzLml0ZW1zKCksIGtleT1sYW1iZGEga3Y6IC1rdlsxXSlbOjRdKQogICAgICAgIGZpbmRpbmdzLmFwcGVuZChGaW5kaW5nKAogICAgICAgICAgICAiRklMTEVSIiwgMC4wLAogICAgICAgICAgICBmIntwZXJfMTAwfSBmaWxsZXJzIHBlciAxMDAgd29yZHMgKHtmaWxsZXJfdG90YWx9IHRvdGFsOyB3b3JzdDoge3dvcnN0fSkg4oCUICIKICAgICAgICAgICAgInRpZ2h0ZW4gZGVsaXZlcnkgb3IgY3V0IGluIGVkaXQiKSkKCiAgICBmaW5kaW5ncy5zb3J0KGtleT1sYW1iZGEgZjogKGYuYXQsIGYua2luZCkpCiAgICBkdXJhdGlvbiA9IGN1ZXNbLTFdLmVuZCBpZiBjdWVzIGVsc2UgMC4wCiAgICBzdGF0cyA9IHsKICAgICAgICAiY3VlcyI6IGxlbihjdWVzKSwKICAgICAgICAiZHVyYXRpb25fcyI6IHJvdW5kKGR1cmF0aW9uLCAxKSwKICAgICAgICAid29yZHMiOiB0b3RhbF93b3JkcywKICAgICAgICAiZGVhZF9haXJfdG90YWxfcyI6IHJvdW5kKGRlYWRfdG90YWwsIDEpLAogICAgICAgICJkZWFkX2Fpcl9ldmVudHMiOiBzdW0oMSBmb3IgZiBpbiBmaW5kaW5ncyBpZiBmLmtpbmQgPT0gIkRFQUQgQUlSIiksCiAgICAgICAgInJldGFrZXMiOiBzdW0oMSBmb3IgZiBpbiBmaW5kaW5ncyBpZiBmLmtpbmQgPT0gIlJFVEFLRSIpLAogICAgICAgICJmaWxsZXJfcGVyXzEwMF93b3JkcyI6IHBlcl8xMDAsCiAgICB9CiAgICByZXR1cm4gZmluZGluZ3MsIHN0YXRzCgoKZGVmIGZvcm1hdF90ZXh0KGZpbmRpbmdzOiBsaXN0W0ZpbmRpbmddLCBzdGF0czogZGljdCkgLT4gc3RyOgogICAgb3V0ID0gWyJDVVQgTElTVCIsICItLS0tLS0tLSJdCiAgICBpZiBub3QgZmluZGluZ3M6CiAgICAgICAgb3V0LmFwcGVuZCgiQ2xlYW4gdHJhbnNjcmlwdCDigJQgbm8gZGVhZCBhaXIsIHJldGFrZXMgb3IgZmlsbGVyIHByb2JsZW1zIGZvdW5kLiIpCiAgICBmb3IgZiBpbiBmaW5kaW5nczoKICAgICAgICBvdXQuYXBwZW5kKGYiW3tmLmtpbmQ6PDh9XSB7X2ZtdChmLmF0KX0gIHtmLmRldGFpbH0iKQogICAgb3V0ICs9IFsiIiwgIlNVTU1BUlkiLCAiLS0tLS0tLSIsCiAgICAgICAgICAgIGYiQ3Vlczoge3N0YXRzWydjdWVzJ119ICAgRHVyYXRpb246IHtfZm10KHN0YXRzWydkdXJhdGlvbl9zJ10pfSAgIFdvcmRzOiB7c3RhdHNbJ3dvcmRzJ119IiwKICAgICAgICAgICAgZiJEZWFkIGFpcjoge3N0YXRzWydkZWFkX2Fpcl9ldmVudHMnXX0gZ2Fwcywge3N0YXRzWydkZWFkX2Fpcl90b3RhbF9zJ119cyB0b3RhbCIsCiAgICAgICAgICAgIGYiUmV0YWtlczoge3N0YXRzWydyZXRha2VzJ119ICAgRmlsbGVyOiB7c3RhdHNbJ2ZpbGxlcl9wZXJfMTAwX3dvcmRzJ119IHBlciAxMDAgd29yZHMiXQogICAgcmV0dXJuICJcbiIuam9pbihvdXQpCgoKZGVmIG1haW4oYXJndjogbGlzdFtzdHJdIHwgTm9uZSA9IE5vbmUpIC0+IGludDoKICAgIGFwID0gYXJncGFyc2UuQXJndW1lbnRQYXJzZXIoZGVzY3JpcHRpb249IkZsYWcgZGVhZCBhaXIsIHJldGFrZXMgYW5kIGZpbGxlciBpbiBhIHRyYW5zY3JpcHQ7IHByaW50IGFuIGVkaXQgY3V0IGxpc3QuIikKICAgIGFwLmFkZF9hcmd1bWVudCgidHJhbnNjcmlwdCIsIGhlbHA9Ii5zcnQgZmlsZSBvciBbbW06c3NdLXByZWZpeGVkIHRleHQgdHJhbnNjcmlwdCIpCiAgICBhcC5hZGRfYXJndW1lbnQoIi0tZ2FwIiwgdHlwZT1mbG9hdCwgZGVmYXVsdD0xLjUsIGhlbHA9Im1pbmltdW0gc2lsZW5jZSAoc2Vjb25kcykgY291bnRlZCBhcyBkZWFkIGFpciAoZGVmYXVsdCAxLjUpIikKICAgIGFwLmFkZF9hcmd1bWVudCgiLS1zaW1pbGFyaXR5IiwgdHlwZT1mbG9hdCwgZGVmYXVsdD0wLjc4LCBoZWxwPSIwLTEgbGluZSBzaW1pbGFyaXR5IGNvdW50ZWQgYXMgYSByZXRha2UgKGRlZmF1bHQgMC43OCkiKQogICAgYXAuYWRkX2FyZ3VtZW50KCItLWZvcm1hdCIsIGNob2ljZXM9WyJ0ZXh0IiwgImpzb24iXSwgZGVmYXVsdD0idGV4dCIpCiAgICBhcmdzID0gYXAucGFyc2VfYXJncyhhcmd2KQoKICAgIGN1ZXMgPSBsb2FkX3RyYW5zY3JpcHQoYXJncy50cmFuc2NyaXB0KQogICAgaWYgbm90IGN1ZXM6CiAgICAgICAgcHJpbnQoIkVSUk9SOiBubyBjdWVzIHBhcnNlZCDigJQgaXMgdGhpcyBhbiAuc3J0IG9yIFttbTpzc10gdHJhbnNjcmlwdD8iLCBmaWxlPXN5cy5zdGRlcnIpCiAgICAgICAgcmV0dXJuIDIKICAgIGZpbmRpbmdzLCBzdGF0cyA9IGFuYWx5c2UoY3VlcywgYXJncy5nYXAsIGFyZ3Muc2ltaWxhcml0eSkKCiAgICBpZiBhcmdzLmZvcm1hdCA9PSAianNvbiI6CiAgICAgICAgcHJpbnQoanNvbi5kdW1wcyh7InN0YXRzIjogc3RhdHMsCiAgICAgICAgICAgICAgICAgICAgICAgICAgImZpbmRpbmdzIjogW3sia2luZCI6IGYua2luZCwgImF0X3MiOiBmLmF0LCAiZGV0YWlsIjogZi5kZXRhaWx9CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGZvciBmIGluIGZpbmRpbmdzXX0sIGluZGVudD0yKSkKICAgIGVsc2U6CiAgICAgICAgcHJpbnQoZm9ybWF0X3RleHQoZmluZGluZ3MsIHN0YXRzKSkKICAgIHJldHVybiAwCgoKaWYgX19uYW1lX18gPT0gIl9fbWFpbl9fIjoKICAgIHJhaXNlIFN5c3RlbUV4aXQobWFpbigpKQo=
+#!/usr/bin/env python3
+"""dead_air.py — turn a raw transcript into an edit cut list.
+
+Reads a transcript and flags the three things that slow a video down:
+
+  * DEAD AIR  — silence gaps between cues longer than --gap seconds
+  * RETAKES   — consecutive lines that say almost the same thing twice
+                (the speaker restarted the sentence); keep the later take
+  * FILLER    — "um", "uh", "you know", "basically"... density per 100 words
+
+Supported input:
+  * .srt subtitle files (00:00:01,000 --> 00:00:04,000 blocks)
+  * plain text with [mm:ss] or [hh:mm:ss] prefixes per line
+
+Usage:
+    python3 dead_air.py transcript.srt
+    python3 dead_air.py transcript.srt --gap 1.2 --similarity 0.75
+    python3 dead_air.py transcript.srt --format json
+"""
+
+from __future__ import annotations
+
+import argparse
+import difflib
+import json
+import re
+import sys
+from dataclasses import dataclass, field
+
+FILLERS = [
+    "um", "uh", "erm", "hmm", "like", "you know", "basically", "actually",
+    "literally", "right?", "okay so", "so yeah", "i mean",
+]
+
+
+@dataclass
+class Cue:
+    start: float
+    end: float
+    text: str
+
+
+@dataclass
+class Finding:
+    kind: str
+    at: float
+    detail: str
+
+
+def _ts_to_seconds(ts: str) -> float:
+    ts = ts.strip().replace(",", ".")
+    parts = [float(p) for p in ts.split(":")]
+    while len(parts) < 3:
+        parts.insert(0, 0.0)
+    h, m, s = parts
+    return h * 3600 + m * 60 + s
+
+
+def _fmt(seconds: float) -> str:
+    m, s = divmod(int(seconds), 60)
+    h, m = divmod(m, 60)
+    return f"{h:02d}:{m:02d}:{s:02d}" if h else f"{m:02d}:{s:02d}"
+
+
+def parse_srt(raw: str) -> list[Cue]:
+    cues: list[Cue] = []
+    blocks = re.split(r"\n\s*\n", raw.strip())
+    for block in blocks:
+        lines = [ln.strip() for ln in block.splitlines() if ln.strip()]
+        ts_line = next((ln for ln in lines if "-->" in ln), None)
+        if not ts_line:
+            continue
+        start_s, end_s = ts_line.split("-->", 1)
+        text = " ".join(ln for ln in lines if "-->" not in ln and not ln.isdigit())
+        cues.append(Cue(_ts_to_seconds(start_s), _ts_to_seconds(end_s), text.strip()))
+    return cues
+
+
+def parse_timestamped(raw: str) -> list[Cue]:
+    cues: list[Cue] = []
+    pat = re.compile(r"\[(\d{1,2}:\d{2}(?::\d{2})?)\]\s*(.*)")
+    for line in raw.splitlines():
+        m = pat.match(line.strip())
+        if m:
+            cues.append(Cue(_ts_to_seconds(m.group(1)), 0.0, m.group(2).strip()))
+    for i, cue in enumerate(cues):  # end = next start (or +3s for the last line)
+        cue.end = cues[i + 1].start if i + 1 < len(cues) else cue.start + 3.0
+    return cues
+
+
+def load_transcript(path: str) -> list[Cue]:
+    with open(path, encoding="utf-8") as fh:
+        raw = fh.read()
+    if path.lower().endswith(".srt") or "-->" in raw:
+        return parse_srt(raw)
+    return parse_timestamped(raw)
+
+
+def _normalise(text: str) -> str:
+    return re.sub(r"[^a-z0-9 ]", "", text.lower()).strip()
+
+
+def analyse(cues: list[Cue], gap_threshold: float = 1.5,
+            similarity: float = 0.78) -> tuple[list[Finding], dict]:
+    findings: list[Finding] = []
+    dead_total = 0.0
+
+    for prev, cur in zip(cues, cues[1:]):
+        gap = cur.start - prev.end
+        if gap >= gap_threshold:
+            dead_total += gap
+            findings.append(Finding(
+                "DEAD AIR", prev.end,
+                f"{gap:.1f}s silence from {_fmt(prev.end)} to {_fmt(cur.start)} — trim to ~0.3s"))
+
+    for i in range(1, len(cues)):
+        a, b = _normalise(cues[i - 1].text), _normalise(cues[i].text)
+        if a and b:
+            ratio = difflib.SequenceMatcher(None, a, b).ratio()
+            if ratio >= similarity:
+                findings.append(Finding(
+                    "RETAKE", cues[i - 1].start,
+                    f"line at {_fmt(cues[i - 1].start)} repeats at {_fmt(cues[i].start)} "
+                    f"(similarity {ratio:.0%}) — cut the first take"))
+
+    total_words = sum(len(c.text.split()) for c in cues)
+    filler_hits: dict[str, int] = {}
+    for c in cues:
+        low = f" {c.text.lower()} "
+        for f in FILLERS:
+            n = low.count(f" {f} ") + low.count(f" {f},") + low.count(f" {f}.")
+            if n:
+                filler_hits[f] = filler_hits.get(f, 0) + n
+    filler_total = sum(filler_hits.values())
+    per_100 = round(100 * filler_total / total_words, 1) if total_words else 0.0
+    if per_100 >= 2.0:
+        worst = ", ".join(f"{k} x{v}" for k, v in
+                          sorted(filler_hits.items(), key=lambda kv: -kv[1])[:4])
+        findings.append(Finding(
+            "FILLER", 0.0,
+            f"{per_100} fillers per 100 words ({filler_total} total; worst: {worst}) — "
+            "tighten delivery or cut in edit"))
+
+    findings.sort(key=lambda f: (f.at, f.kind))
+    duration = cues[-1].end if cues else 0.0
+    stats = {
+        "cues": len(cues),
+        "duration_s": round(duration, 1),
+        "words": total_words,
+        "dead_air_total_s": round(dead_total, 1),
+        "dead_air_events": sum(1 for f in findings if f.kind == "DEAD AIR"),
+        "retakes": sum(1 for f in findings if f.kind == "RETAKE"),
+        "filler_per_100_words": per_100,
+    }
+    return findings, stats
+
+
+def format_text(findings: list[Finding], stats: dict) -> str:
+    out = ["CUT LIST", "--------"]
+    if not findings:
+        out.append("Clean transcript — no dead air, retakes or filler problems found.")
+    for f in findings:
+        out.append(f"[{f.kind:<8}] {_fmt(f.at)}  {f.detail}")
+    out += ["", "SUMMARY", "-------",
+            f"Cues: {stats['cues']}   Duration: {_fmt(stats['duration_s'])}   Words: {stats['words']}",
+            f"Dead air: {stats['dead_air_events']} gaps, {stats['dead_air_total_s']}s total",
+            f"Retakes: {stats['retakes']}   Filler: {stats['filler_per_100_words']} per 100 words"]
+    return "\n".join(out)
+
+
+def main(argv: list[str] | None = None) -> int:
+    ap = argparse.ArgumentParser(description="Flag dead air, retakes and filler in a transcript; print an edit cut list.")
+    ap.add_argument("transcript", help=".srt file or [mm:ss]-prefixed text transcript")
+    ap.add_argument("--gap", type=float, default=1.5, help="minimum silence (seconds) counted as dead air (default 1.5)")
+    ap.add_argument("--similarity", type=float, default=0.78, help="0-1 line similarity counted as a retake (default 0.78)")
+    ap.add_argument("--format", choices=["text", "json"], default="text")
+    args = ap.parse_args(argv)
+
+    cues = load_transcript(args.transcript)
+    if not cues:
+        print("ERROR: no cues parsed — is this an .srt or [mm:ss] transcript?", file=sys.stderr)
+        return 2
+    findings, stats = analyse(cues, args.gap, args.similarity)
+
+    if args.format == "json":
+        print(json.dumps({"stats": stats,
+                          "findings": [{"kind": f.kind, "at_s": f.at, "detail": f.detail}
+                                       for f in findings]}, indent=2))
+    else:
+        print(format_text(findings, stats))
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
