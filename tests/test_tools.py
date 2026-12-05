@@ -1,1 +1,109 @@
-IiIiVGVzdHMgZm9yIHRoZSBZb3VUdWJlIEZhY3RvcnkgdG9vbHMuIFJ1bjogcHl0aG9uMyAtbSBweXRlc3QgdGVzdHMvIC1xIiIiCmltcG9ydCBzeXMKZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCgpzeXMucGF0aC5pbnNlcnQoMCwgc3RyKFBhdGgoX19maWxlX18pLnJlc29sdmUoKS5wYXJlbnQucGFyZW50IC8gInRvb2xzIikpCgppbXBvcnQgZGVhZF9haXIKaW1wb3J0IGhvb2tfc2NvcmVyCmltcG9ydCBvdXRsaWVyX2ZpbmRlcgppbXBvcnQgcGFja2FnZV9jaGVjawppbXBvcnQgcmV0ZW50aW9uX2F1ZGl0CgpFWEFNUExFUyA9IFBhdGgoX19maWxlX18pLnJlc29sdmUoKS5wYXJlbnQucGFyZW50IC8gImV4YW1wbGVzIgoKCiMgLS0tLS0tLS0tLS0tLS0tLSBob29rX3Njb3JlciAtLS0tLS0tLS0tLS0tLS0tCgpkZWYgdGVzdF9zcGVjaWZpY19ob29rX2JlYXRzX2dlbmVyaWNfaG9vaygpOgogICAgc3Ryb25nID0gaG9va19zY29yZXIuc2NvcmVfaG9vaygiSSB3YXN0ZWQgJDQsMDAwIG9uIGFkcyBiZWZvcmUgSSBsZWFybmVkIHRoaXMgb25lIHRoaW5nIikKICAgIHdlYWsgPSBob29rX3Njb3Jlci5zY29yZV9ob29rKCJXZWxjb21lIGJhY2sgdG8gdGhlIGNoYW5uZWwsIGluIHRoaXMgdmlkZW8gd2UgdGFsayBhYm91dCBzdHVmZiIpCiAgICBhc3NlcnQgc3Ryb25nWyJ0b3RhbCJdID4gd2Vha1sidG90YWwiXQogICAgYXNzZXJ0IHN0cm9uZ1sidG90YWwiXSA+PSA1MAoKCmRlZiB0ZXN0X3Njb3Jlc19hcmVfYm91bmRlZCgpOgogICAgZm9yIGggaW4gWyI/IiwgImEiLCAiV2h5IGRpZCBub2JvZHkgdGVsbCBtZSB0aGlzIHNlY3JldCA3IHllYXJzIGFnbz8gIiAqIDNdOgogICAgICAgIHMgPSBob29rX3Njb3Jlci5zY29yZV9ob29rKGgpCiAgICAgICAgYXNzZXJ0IDAgPD0gc1sidG90YWwiXSA8PSAxMDAKCgpkZWYgdGVzdF9yYW5rX2hvb2tzX3NvcnRzX2Rlc2NlbmRpbmcoKToKICAgIHJhbmtlZCA9IGhvb2tfc2NvcmVyLnJhbmtfaG9va3MoWyJNeSBtb3JuaW5nIHJvdXRpbmUiLCAiTm9ib2R5IHRlbGxzIHlvdSB0aGUgcmVhbCByZWFzb24geW91ciB2aWRlb3MgZmFpbCJdKQogICAgYXNzZXJ0IHJhbmtlZFswXVsidG90YWwiXSA+PSByYW5rZWRbMV1bInRvdGFsIl0KCgojIC0tLS0tLS0tLS0tLS0tLS0gZGVhZF9haXIgLS0tLS0tLS0tLS0tLS0tLQoKZGVmIHRlc3Rfc3J0X3BhcnNpbmdfYW5kX2ZpbmRpbmdzKCk6CiAgICBjdWVzID0gZGVhZF9haXIubG9hZF90cmFuc2NyaXB0KHN0cihFWEFNUExFUyAvICJ0cmFuc2NyaXB0LnNydCIpKQogICAgYXNzZXJ0IGxlbihjdWVzKSA9PSAxMAogICAgZmluZGluZ3MsIHN0YXRzID0gZGVhZF9haXIuYW5hbHlzZShjdWVzLCBnYXBfdGhyZXNob2xkPTEuNSwgc2ltaWxhcml0eT0wLjc4KQogICAga2luZHMgPSB7Zi5raW5kIGZvciBmIGluIGZpbmRpbmdzfQogICAgYXNzZXJ0ICJERUFEIEFJUiIgaW4ga2luZHMgICAgICAgICAgIyAyLjZzIGFuZCA0LjVzIGdhcHMgZXhpc3QgaW4gdGhlIHNhbXBsZQogICAgYXNzZXJ0ICJSRVRBS0UiIGluIGtpbmRzICAgICAgICAgICAgIyBjdWVzIDUgYW5kIDYgYXJlIG5lYXItZHVwbGljYXRlcwogICAgYXNzZXJ0IHN0YXRzWyJkZWFkX2Fpcl90b3RhbF9zIl0gPj0gNC4wCiAgICBhc3NlcnQgc3RhdHNbIndvcmRzIl0gPiAxMDAKCgpkZWYgdGVzdF90aW1lc3RhbXBlZF90ZXh0X3BhcnNpbmcoKToKICAgIGN1ZXMgPSBkZWFkX2Fpci5wYXJzZV90aW1lc3RhbXBlZCgiWzAwOjAxXSBoZWxsbyB0aGVyZVxuWzAwOjA1XSBzZWNvbmQgbGluZVxuIikKICAgIGFzc2VydCBsZW4oY3VlcykgPT0gMiBhbmQgY3Vlc1swXS5lbmQgPT0gNS4wCgoKIyAtLS0tLS0tLS0tLS0tLS0tIHBhY2thZ2VfY2hlY2sgLS0tLS0tLS0tLS0tLS0tLQoKZGVmIHRlc3RfZHVwbGljYXRpb25fZmFpbHMoKToKICAgIHIgPSBwYWNrYWdlX2NoZWNrLmNoZWNrX3BhaXIoIkkgQnVpbHQgYSBTdGFydHVwIGluIDI0IEhvdXJzIiwgIkkgQlVJTFQgQSBTVEFSVFVQIikKICAgIGFzc2VydCByWyJ2ZXJkaWN0Il0gPT0gIkZBSUwiCgoKZGVmIHRlc3RfY29tcGxlbWVudGFyeV9wYWlyX3Bhc3Nlc19kdXBsaWNhdGlvbigpOgogICAgciA9IHBhY2thZ2VfY2hlY2suY2hlY2tfcGFpcigiSSBCdWlsdCBhIFN0YXJ0dXAgaW4gMjQgSG91cnMiLCAiSVQgV09SS0VEPyEiKQogICAgZHVwID0gbmV4dChjIGZvciBjIGluIHJbImNoZWNrcyJdIGlmIGNbMV0gPT0gImR1cGxpY2F0aW9uIikKICAgIGFzc2VydCBkdXBbMF0gPT0gIlBBU1MiCgoKZGVmIHRlc3RfbG9uZ190aXRsZV9mYWlscygpOgogICAgciA9IHBhY2thZ2VfY2hlY2suY2hlY2tfcGFpcigiVGhpcyBJcyB0aGUgTG9uZ2VzdCBWaWRlbyBUaXRsZSBJIEhhdmUgRXZlciBXcml0dGVuIGZvciBUaGlzIENoYW5uZWwgRXZlciIsICJXT1ciKQogICAgYXNzZXJ0IHJbInZlcmRpY3QiXSA9PSAiRkFJTCIKCgojIC0tLS0tLS0tLS0tLS0tLS0gb3V0bGllcl9maW5kZXIgLS0tLS0tLS0tLS0tLS0tLQoKZGVmIHRlc3Rfb3V0bGllcnNfYWdhaW5zdF9tZWRpYW4oKToKICAgIHZpZGVvcyA9IG91dGxpZXJfZmluZGVyLmxvYWRfdmlkZW9zKHN0cihFWEFNUExFUyAvICJ2aWRlb3MuY3N2IikpCiAgICBtZWRpYW4sIG91dGxpZXJzID0gb3V0bGllcl9maW5kZXIuZmluZF9vdXRsaWVycyh2aWRlb3MsIG11bHRpcGxpZXI9My4wKQogICAgYXNzZXJ0IG1lZGlhbiA+IDAKICAgIGFzc2VydCBvdXRsaWVycywgInNhbXBsZSBkYXRhIGNvbnRhaW5zIGNsZWFyIG91dGxpZXJzIgogICAgYXNzZXJ0IGFsbChvWyJtdWx0aXBsaWVyIl0gPj0gMy4wIGZvciBvIGluIG91dGxpZXJzKQogICAgdG9wID0gb3V0bGllcnNbMF0KICAgIGFzc2VydCB0b3BbInZpZXdzIl0gPT0gbWF4KHZbInZpZXdzIl0gZm9yIHYgaW4gdmlkZW9zKQogICAgYXNzZXJ0IHRvcFsiZmFjdG9ycyJdLCAib3V0bGllcnMgc2hvdWxkIGxpc3QgdmlzaWJsZSBmYWN0b3JzIgoKCmRlZiB0ZXN0X25vX291dGxpZXJzX2luX2ZsYXRfY2hhbm5lbCgpOgogICAgZmxhdCA9IFt7InRpdGxlIjogZiJ2aWRlbyB7aX0iLCAidmlld3MiOiAxMDAgKyBpLCAiZHVyYXRpb25fcyI6IE5vbmUsICJwdWJsaXNoZWQiOiAiIn0KICAgICAgICAgICAgZm9yIGkgaW4gcmFuZ2UoMTApXQogICAgXywgb3V0bGllcnMgPSBvdXRsaWVyX2ZpbmRlci5maW5kX291dGxpZXJzKGZsYXQsIG11bHRpcGxpZXI9My4wKQogICAgYXNzZXJ0IG91dGxpZXJzID09IFtdCgoKIyAtLS0tLS0tLS0tLS0tLS0tIHJldGVudGlvbl9hdWRpdCAtLS0tLS0tLS0tLS0tLS0tCgpkZWYgdGVzdF9yZXRlbnRpb25fZmxhZ3NfbG9uZ19mbGF0X3NlY3Rpb24oKToKICAgIHRleHQgPSBvcGVuKEVYQU1QTEVTIC8gInNjcmlwdC50eHQiLCBlbmNvZGluZz0idXRmLTgiKS5yZWFkKCkKICAgIHIgPSByZXRlbnRpb25fYXVkaXQuYXVkaXQodGV4dCkKICAgIGFzc2VydCByWyJ3b3JkcyJdID4gMzAwCiAgICBsYWJlbHMgPSBbc1sibGFiZWwiXSBmb3IgcyBpbiByWyJzZWN0aW9ucyJdXQogICAgYXNzZXJ0IGFueSgiTE9ORyBNSURETEUiIGluIGxibCBmb3IgbGJsIGluIGxhYmVscykKICAgIG1pZGRsZSA9IG5leHQocyBmb3IgcyBpbiByWyJzZWN0aW9ucyJdIGlmICJMT05HIE1JRERMRSIgaW4gc1sibGFiZWwiXSkKICAgIGFzc2VydCBtaWRkbGVbInJpc2siXSBpcyBUcnVlICAgICAgICMgbG9uZyBzZWN0aW9uLCBmZXcgaW50ZXJydXB0cyBpbiB0aGUgc2FtcGxlCiAgICBhc3NlcnQgclsib3Blbl9sb29wcyJdID49IDEgICAgICAgICAjICJCeSB0aGUgZW5kIG9mIHRoaXMgdmlkZW8uLi4iIGluIHRoZSBob29rCgoKZGVmIHRlc3RfaG9va193aW5kb3dfd2FybmluZygpOgogICAgZmxhdCA9ICgiVGhpcyB2aWRlbyBpcyBhYm91dCBzY2hlZHVsaW5nLiBTY2hlZHVsaW5nIG1hdHRlcnMgZm9yIGNoYW5uZWxzLiAiCiAgICAgICAgICAgICJNYW55IHBlb3BsZSB0aGluayBhYm91dCBzY2hlZHVsaW5nIGEgbG90LiBJdCBpcyBhIHRvcGljLiAiKSAqIDYKICAgIHIgPSByZXRlbnRpb25fYXVkaXQuYXVkaXQoZmxhdCkKICAgIGFzc2VydCBhbnkoZi5zdGFydHN3aXRoKCJIT09LIikgZm9yIGYgaW4gclsiZmluZGluZ3MiXSkK
+"""Tests for the YouTube Factory tools. Run: python3 -m pytest tests/ -q"""
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "tools"))
+
+import dead_air
+import hook_scorer
+import outlier_finder
+import package_check
+import retention_audit
+
+EXAMPLES = Path(__file__).resolve().parent.parent / "examples"
+
+
+# ---------------- hook_scorer ----------------
+
+def test_specific_hook_beats_generic_hook():
+    strong = hook_scorer.score_hook("I wasted $4,000 on ads before I learned this one thing")
+    weak = hook_scorer.score_hook("Welcome back to the channel, in this video we talk about stuff")
+    assert strong["total"] > weak["total"]
+    assert strong["total"] >= 50
+
+
+def test_scores_are_bounded():
+    for h in ["?", "a", "Why did nobody tell me this secret 7 years ago? " * 3]:
+        s = hook_scorer.score_hook(h)
+        assert 0 <= s["total"] <= 100
+
+
+def test_rank_hooks_sorts_descending():
+    ranked = hook_scorer.rank_hooks(["My morning routine", "Nobody tells you the real reason your videos fail"])
+    assert ranked[0]["total"] >= ranked[1]["total"]
+
+
+# ---------------- dead_air ----------------
+
+def test_srt_parsing_and_findings():
+    cues = dead_air.load_transcript(str(EXAMPLES / "transcript.srt"))
+    assert len(cues) == 10
+    findings, stats = dead_air.analyse(cues, gap_threshold=1.5, similarity=0.78)
+    kinds = {f.kind for f in findings}
+    assert "DEAD AIR" in kinds          # 2.6s and 4.5s gaps exist in the sample
+    assert "RETAKE" in kinds            # cues 5 and 6 are near-duplicates
+    assert stats["dead_air_total_s"] >= 4.0
+    assert stats["words"] > 100
+
+
+def test_timestamped_text_parsing():
+    cues = dead_air.parse_timestamped("[00:01] hello there\n[00:05] second line\n")
+    assert len(cues) == 2 and cues[0].end == 5.0
+
+
+# ---------------- package_check ----------------
+
+def test_duplication_fails():
+    r = package_check.check_pair("I Built a Startup in 24 Hours", "I BUILT A STARTUP")
+    assert r["verdict"] == "FAIL"
+
+
+def test_complementary_pair_passes_duplication():
+    r = package_check.check_pair("I Built a Startup in 24 Hours", "IT WORKED?!")
+    dup = next(c for c in r["checks"] if c[1] == "duplication")
+    assert dup[0] == "PASS"
+
+
+def test_long_title_fails():
+    r = package_check.check_pair("This Is the Longest Video Title I Have Ever Written for This Channel Ever", "WOW")
+    assert r["verdict"] == "FAIL"
+
+
+# ---------------- outlier_finder ----------------
+
+def test_outliers_against_median():
+    videos = outlier_finder.load_videos(str(EXAMPLES / "videos.csv"))
+    median, outliers = outlier_finder.find_outliers(videos, multiplier=3.0)
+    assert median > 0
+    assert outliers, "sample data contains clear outliers"
+    assert all(o["multiplier"] >= 3.0 for o in outliers)
+    top = outliers[0]
+    assert top["views"] == max(v["views"] for v in videos)
+    assert top["factors"], "outliers should list visible factors"
+
+
+def test_no_outliers_in_flat_channel():
+    flat = [{"title": f"video {i}", "views": 100 + i, "duration_s": None, "published": ""}
+            for i in range(10)]
+    _, outliers = outlier_finder.find_outliers(flat, multiplier=3.0)
+    assert outliers == []
+
+
+# ---------------- retention_audit ----------------
+
+def test_retention_flags_long_flat_section():
+    text = open(EXAMPLES / "script.txt", encoding="utf-8").read()
+    r = retention_audit.audit(text)
+    assert r["words"] > 300
+    labels = [s["label"] for s in r["sections"]]
+    assert any("LONG MIDDLE" in lbl for lbl in labels)
+    middle = next(s for s in r["sections"] if "LONG MIDDLE" in s["label"])
+    assert middle["risk"] is True       # long section, few interrupts in the sample
+    assert r["open_loops"] >= 1         # "By the end of this video..." in the hook
+
+
+def test_hook_window_warning():
+    flat = ("This video is about scheduling. Scheduling matters for channels. "
+            "Many people think about scheduling a lot. It is a topic. ") * 6
+    r = retention_audit.audit(flat)
+    assert any(f.startswith("HOOK") for f in r["findings"])
