@@ -1,1 +1,9 @@
-Q2hhbm5lbCBzaXplOiAxNCB2aWRlb3MgICBNZWRpYW4gdmlld3M6IDE1LDA3NSAgIE1lYW4gdmlld3M6IDIwLDEzMgpPdXRsaWVycyAoPj0gM3ggbWVkaWFuKTogMgoKIzEgIDQuMXggbWVkaWFuICA2MSw1MDAgdmlld3MKICAgIFdoeSBub2JvZHkgd2F0Y2hlcyB5b3VyIHZpZGVvcyAodGhlIHJlYWwgcmVhc29uKQogICAgZmFjdG9yczogbmVnYXRpb24vY3VyaW9zaXR5IHdvcmQsIGhvdy93aHkgZnJhbWluZwojMiAgMy4yeCBtZWRpYW4gIDQ4LDIwMCB2aWV3cwogICAgSSB0cmllZCB1cGxvYWRpbmcgZXZlcnkgZGF5IGZvciAzMCBkYXlzCiAgICBmYWN0b3JzOiBudW1iZXIgaW4gdGl0bGUsIHNob3J0IHRpdGxlICg8PTQwIGNoYXJzKQo=
+Channel size: 14 videos   Median views: 15,075   Mean views: 20,132
+Outliers (>= 3x median): 2
+
+#1  4.1x median  61,500 views
+    Why nobody watches your videos (the real reason)
+    factors: negation/curiosity word, how/why framing
+#2  3.2x median  48,200 views
+    I tried uploading every day for 30 days
+    factors: number in title, short title (<=40 chars)
